@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:16:06.268Z",
+  "fetchedAt": "2026-11-28T20:30:58.500Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3574,7 +3574,8 @@
                   "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5.",
                   "spellId": 13732
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136189.jpg"
             },
             {
               "id": 113398,
@@ -3612,7 +3613,8 @@
                   "description": "Increases your Dodge chance by 5%.",
                   "spellId": 13712
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg"
             },
             {
               "id": 105719,
@@ -3640,7 +3642,8 @@
                   "description": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
                   "spellId": 1224716
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
             },
             {
               "id": 105738,
@@ -5862,8 +5865,7 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
+              ]
             },
             {
               "id": 105768,
@@ -6472,7 +6474,8 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
             },
             {
               "id": 105835,
@@ -6512,7 +6515,8 @@
                   "description": "Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain 10% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by 5 sec.",
                   "spellId": 425280
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135923.jpg"
             },
             {
               "id": 105840,
@@ -8854,8 +8858,7 @@
                   "description": "Increases the critical strike damage bonus of your Destruction spells by 100%.",
                   "spellId": 17959
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
+              ]
             },
             {
               "id": 105884,
@@ -9460,7 +9463,8 @@
                   "description": "Your next 5 melee attacks strike an additional nearby opponent.",
                   "spellId": 12292
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132306.jpg"
             },
             {
               "id": 105944,
@@ -9498,7 +9502,8 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
                   "spellId": 1290261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1085608.jpg"
             },
             {
               "id": 110858,
@@ -9521,7 +9526,8 @@
                   "description": "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing.",
                   "spellId": 12862
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
             },
             {
               "id": 105942,
@@ -12558,7 +12564,8 @@
                   "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
                   "spellId": 1222988
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
             },
             {
               "id": 104761,
@@ -12581,7 +12588,8 @@
                   "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
                   "spellId": 28999
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136099.jpg"
             },
             {
               "id": 104760,
@@ -12601,7 +12609,8 @@
                   "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
                   "spellId": 16120
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg"
             },
             {
               "id": 104759,
