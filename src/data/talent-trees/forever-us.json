@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T20:30:58.500Z",
+  "fetchedAt": "2026-11-28T20:46:11.404Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5865,7 +5865,8 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
             },
             {
               "id": 105768,
@@ -8858,7 +8859,8 @@
                   "description": "Increases the critical strike damage bonus of your Destruction spells by 100%.",
                   "spellId": 17959
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
             },
             {
               "id": 105884,
