@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T00:01:02.540Z",
+  "fetchedAt": "2026-11-29T00:16:10.278Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5801,7 +5801,8 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
             },
             {
               "id": 105767,
@@ -5821,7 +5822,8 @@
                   "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
                   "spellId": 1312002
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135844.jpg"
             },
             {
               "id": 105770,
@@ -11779,7 +11781,8 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
             },
             {
               "id": 104993,
@@ -11802,7 +11805,8 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
             },
             {
               "id": 104992,
