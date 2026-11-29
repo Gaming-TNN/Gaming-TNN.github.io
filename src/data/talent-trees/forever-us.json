@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T19:31:09.280Z",
+  "fetchedAt": "2026-11-29T19:46:03.329Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3377,8 +3377,7 @@
                   "description": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
                   "spellId": 14113
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132273.jpg"
+              ]
             },
             {
               "id": 113633,
@@ -3416,8 +3415,7 @@
                   "description": "Your finishing moves have a 20% chance per Combo Point to restore 25 Energy.",
                   "spellId": 14179
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
+              ]
             },
             {
               "id": 105712,
@@ -3437,8 +3435,7 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
+              ]
             },
             {
               "id": 105711,
@@ -9213,8 +9210,7 @@
                   "description": "Increases the Bleed damage done by your Rend ability by 35%.",
                   "spellId": 12286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
+              ]
             },
             {
               "id": 105955,
@@ -9268,8 +9264,7 @@
                   "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
                   "spellId": 12295
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105952,
@@ -9292,8 +9287,7 @@
                   "description": "Increases the critical strike chance of your Overpower ability by 50%.",
                   "spellId": 12290
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135275.jpg"
+              ]
             },
             {
               "id": 105951,
@@ -12318,8 +12312,7 @@
                   "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
                   "spellId": 16035
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136026.jpg"
+              ]
             },
             {
               "id": 104769,
@@ -12347,8 +12340,7 @@
                   "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec.",
                   "spellId": 30160
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135791.jpg"
+              ]
             },
             {
               "id": 104767,
@@ -12386,8 +12378,7 @@
                   "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
                   "spellId": 16040
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 104771,
