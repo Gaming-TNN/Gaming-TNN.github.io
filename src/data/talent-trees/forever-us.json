@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T10:17:17.747Z",
+  "fetchedAt": "2026-11-29T10:30:56.212Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3919,8 +3919,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 50%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -3940,8 +3939,7 @@
                   "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
                   "spellId": 13877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132350.jpg"
+              ]
             },
             {
               "id": 105727,
@@ -3979,8 +3977,7 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 5% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace: Your attacks ignore 15% of\r\n    your target's armor.",
                   "spellId": 13960
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135328.jpg"
+              ]
             },
             {
               "id": 105740,
@@ -6886,8 +6883,7 @@
                   "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
                   "spellId": 14912
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135916.jpg"
+              ]
             },
             {
               "id": 105857,
@@ -6912,8 +6908,7 @@
                   "description": "Increases your Holy damage done by 5%, and gives a 10% chance each time your Holy Fire spell deals periodic damage for your next Holy Nova to cost no Mana.",
                   "spellId": 14909
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135973.jpg"
+              ]
             },
             {
               "id": 105856,
@@ -6931,8 +6926,7 @@
                   "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
                   "spellId": 1328569
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135883.jpg"
+              ]
             },
             {
               "id": 105855,
@@ -9920,8 +9914,7 @@
                   "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
                   "spellId": 1329555
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132334.jpg"
+              ]
             },
             {
               "id": 105932,
@@ -9944,8 +9937,7 @@
                   "description": "Reduces the Rage cost of your Execute ability by 5.",
                   "spellId": 20502
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135358.jpg"
+              ]
             },
             {
               "id": 105978,
@@ -9968,8 +9960,7 @@
                   "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
                   "spellId": 20500
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136009.jpg"
+              ]
             },
             {
               "id": 105927,
@@ -12979,8 +12970,7 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 104746,
@@ -13018,8 +13008,7 @@
                   "description": "Increases your Stamina by 10%.",
                   "spellId": 16252
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg"
+              ]
             },
             {
               "id": 104747,
@@ -13059,8 +13048,7 @@
                   "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 16256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 104743,
