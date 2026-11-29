@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T14:00:56.187Z",
+  "fetchedAt": "2026-11-29T14:16:03.987Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3280,7 +3280,8 @@
                   "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
                   "spellId": 14128
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg"
             },
             {
               "id": 105714,
@@ -3318,7 +3319,8 @@
                   "description": "Increases the damage dealt by your poisons by 20% and gives your poisons an additional 40% chance to resist dispel effects.",
                   "spellId": 16513
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132293.jpg"
             },
             {
               "id": 105715,
@@ -3336,7 +3338,8 @@
                   "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%.",
                   "spellId": 14177
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg"
             },
             {
               "id": 105713,
@@ -9140,7 +9143,8 @@
                   "description": "Reduces the cost of your Heroic Strike ability by 3 Rage.",
                   "spellId": 12282
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg"
             },
             {
               "id": 105957,
