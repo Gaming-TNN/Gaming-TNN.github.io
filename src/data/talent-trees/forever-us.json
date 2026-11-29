@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-28T23:45:57.538Z",
+  "fetchedAt": "2026-11-29T00:01:02.540Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5743,7 +5743,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -5800,8 +5801,7 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
+              ]
             },
             {
               "id": 105767,
@@ -5821,8 +5821,7 @@
                   "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
                   "spellId": 1312002
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135844.jpg"
+              ]
             },
             {
               "id": 105770,
@@ -8673,7 +8672,8 @@
                   "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by 20% for 12 sec.",
                   "spellId": 17793
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136197.jpg"
             },
             {
               "id": 105888,
@@ -8711,7 +8711,8 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
             },
             {
               "id": 105885,
@@ -11739,7 +11740,8 @@
                   "description": "Increases your Parry chance by 5%.",
                   "spellId": 19295
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
             },
             {
               "id": 104994,
@@ -11777,8 +11779,7 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104993,
@@ -11801,8 +11802,7 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 104992,
