@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T23:31:01.393Z",
+  "fetchedAt": "2026-11-29T23:45:56.177Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4872,8 +4872,7 @@
                   "description": "Your Counterspell also Silences the target for 4 sec.",
                   "spellId": 11255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135856.jpg"
+              ]
             },
             {
               "id": 105803,
@@ -4903,8 +4902,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 18462
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 113627,
@@ -4924,8 +4922,7 @@
                   "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 440 to 462 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236222.jpg"
+              ]
             },
             {
               "id": 105801,
