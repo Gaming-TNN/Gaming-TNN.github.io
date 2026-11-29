@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-29T15:16:03.452Z",
+  "fetchedAt": "2026-11-29T15:31:03.683Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -21,7 +21,7 @@
               "id": 104923,
               "talentId": 134384,
               "spellId": 16814,
-              "name": "Improved Wrath",
+              "name": "Starlight Wrath",
               "maxRank": 5,
               "row": 1,
               "col": 2,
@@ -30,27 +30,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Reduces the cast time of your Wrath spell by 0.1 sec and its Mana cost by 10%.",
+                  "description": "Reduces the cast time of your Wrath and Starfire spells by 0.1 sec and the Mana cost of your Wrath spell by 10%.",
                   "spellId": 16814
                 },
                 {
                   "rank": 2,
-                  "description": "Reduces the cast time of your Wrath spell by 0.2 sec and its Mana cost by 20%.",
+                  "description": "Reduces the cast time of your Wrath and Starfire spells by 0.2 sec and the Mana cost of your Wrath spell by 20%.",
                   "spellId": 16814
                 },
                 {
                   "rank": 3,
-                  "description": "Reduces the cast time of your Wrath spell by 0.3 sec and its Mana cost by 30%.",
+                  "description": "Reduces the cast time of your Wrath and Starfire spells by 0.3 sec and the Mana cost of your Wrath spell by 30%.",
                   "spellId": 16814
                 },
                 {
                   "rank": 4,
-                  "description": "Reduces the cast time of your Wrath spell by 0.4 sec and its Mana cost by 40%.",
+                  "description": "Reduces the cast time of your Wrath and Starfire spells by 0.4 sec and the Mana cost of your Wrath spell by 40%.",
                   "spellId": 16814
                 },
                 {
                   "rank": 5,
-                  "description": "Reduces the cast time of your Wrath spell by 0.5 sec and its Mana cost by 50%.",
+                  "description": "Reduces the cast time of your Wrath and Starfire spells by 0.5 sec and the Mana cost of your Wrath spell by 50%.",
                   "spellId": 16814
                 }
               ],
@@ -128,7 +128,7 @@
               "id": 104931,
               "talentId": 134392,
               "spellId": 16821,
-              "name": "Improved Moonfire",
+              "name": "Moon and Stars",
               "maxRank": 2,
               "row": 2,
               "col": 2,
@@ -139,12 +139,12 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the damage and critical strike chance of your Moonfire spell by 5%.",
+                  "description": "Increases the damage and critical strike chance of your Moonfire spell by 5% and gives your Starfire spell a 50% chance not to lose casting time from taking damage.",
                   "spellId": 16821
                 },
                 {
                   "rank": 2,
-                  "description": "Increases the damage and critical strike chance of your Moonfire spell by 10%.",
+                  "description": "Increases the damage and critical strike chance of your Moonfire spell by 10% and gives your Starfire spell a 100% chance not to lose casting time from taking damage.",
                   "spellId": 16821
                 }
               ],
@@ -327,27 +327,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Reduces the cast time of Starfire by 0.1 sec and Starfire has a 3% chance to stun its target for 3 sec.\r\n",
+                  "description": "Your Starfire spell has a 8% chance to stun its target for 3 sec.\r\n",
                   "spellId": 16850
                 },
                 {
                   "rank": 2,
-                  "description": "Reduces the cast time of Starfire by 0.2 sec and Starfire has a 6% chance to stun its target for 3 sec.\r\n",
+                  "description": "Your Starfire spell has a 15% chance to stun its target for 3 sec.\r\n",
                   "spellId": 16850
                 },
                 {
                   "rank": 3,
-                  "description": "Reduces the cast time of Starfire by 0.3 sec and Starfire has a 9% chance to stun its target for 3 sec.\r\n",
+                  "description": "Your Starfire spell has a 15% chance to stun its target for 3 sec.\r\n",
                   "spellId": 16850
                 },
                 {
                   "rank": 4,
-                  "description": "Reduces the cast time of Starfire by 0.4 sec and Starfire has a 12% chance to stun its target for 3 sec.\r\n",
+                  "description": "Your Starfire spell has a 15% chance to stun its target for 3 sec.\r\n",
                   "spellId": 16850
                 },
                 {
                   "rank": 5,
-                  "description": "Reduces the cast time of Starfire by 0.5 sec and Starfire has a 15% chance to stun its target for 3 sec.\r\n",
+                  "description": "Your Starfire spell has a 15% chance to stun its target for 3 sec.\r\n",
                   "spellId": 16850
                 }
               ],
@@ -409,17 +409,17 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
+                  "description": "Increases the critical strike chance of your Wrath spell by 7%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.17 sec. Stores up to 4 charges. Lasts 15 sec.",
                   "spellId": 408248
                 },
                 {
                   "rank": 2,
-                  "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
+                  "description": "Increases the critical strike chance of your Wrath spell by 13%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.33 sec. Stores up to 4 charges. Lasts 15 sec.",
                   "spellId": 408248
                 },
                 {
                   "rank": 3,
-                  "description": "Your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
+                  "description": "Increases the critical strike chance of your Wrath spell by 20%, and your Wrath spell reduces the cast time of your next 2 Starfire spells by 0.50 sec. Stores up to 4 charges. Lasts 15 sec.",
                   "spellId": 408248
                 }
               ],
@@ -428,8 +428,8 @@
             {
               "id": 104936,
               "talentId": 134397,
-              "spellId": 16896,
-              "name": "Moonfury",
+              "spellId": 408258,
+              "name": "Dreamstate",
               "maxRank": 5,
               "row": 6,
               "col": 2,
@@ -438,31 +438,31 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the damage done by your Arcane and Nature spells by 2%.",
-                  "spellId": 16896
+                  "description": "When you cast Innervate on a target other than yourself, you gain 20% of the effect as well.",
+                  "spellId": 408258
                 },
                 {
                   "rank": 2,
-                  "description": "Increases the damage done by your Arcane and Nature spells by 4%.",
-                  "spellId": 16896
+                  "description": "When you cast Innervate on a target other than yourself, you gain 40% of the effect as well.",
+                  "spellId": 408258
                 },
                 {
                   "rank": 3,
-                  "description": "Increases the damage done by your Arcane and Nature spells by 6%.",
-                  "spellId": 16896
+                  "description": "When you cast Innervate on a target other than yourself, you gain 60% of the effect as well.",
+                  "spellId": 408258
                 },
                 {
                   "rank": 4,
-                  "description": "Increases the damage done by your Arcane and Nature spells by 8%.",
-                  "spellId": 16896
+                  "description": "When you cast Innervate on a target other than yourself, you gain 80% of the effect as well.",
+                  "spellId": 408258
                 },
                 {
                   "rank": 5,
-                  "description": "Increases the damage done by your Arcane and Nature spells by 10%.",
-                  "spellId": 16896
+                  "description": "When you cast Innervate on a target other than yourself, you gain 100% of the effect as well.",
+                  "spellId": 408258
                 }
               ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132123.jpg"
             },
             {
               "id": 104937,
@@ -477,7 +477,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Shapeshift into Moonkin Form, increasing Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
+                  "description": "Shapeshift into Moonkin Form, increasing Arcane and Nature damage done by 10%, Omen of Clarity's chance to trigger by 100%, Armor contribution from items by 360%, and all party or raid members within 45 yards have their Critical Strike chance increased by 3%. Also protects the caster from Polymorph effects and prevents the use of healing spells.\r\n\r\nThe act of shapeshifting frees the caster of Polymorph and Movement Impairing effects.",
                   "spellId": 24858
                 }
               ],
@@ -1902,7 +1902,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Swear an Oath to protect target ally for 5 min, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
+                  "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
                   "spellId": 1328548
                 }
               ],
@@ -1948,7 +1948,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 209 to 218 Holy damage to an enemy, or 336 to 345 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 213 to 218 Holy damage to an enemy, or 320 to 329 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2034,7 +2034,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 400 to 419. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 396 to 415. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2783,7 +2783,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 114 Holy damage, 216 to 227 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 107 to 114 Holy damage, 219 to 228 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -4821,7 +4821,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 171 to 171 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 179 to 172 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4921,7 +4921,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 459 to 496 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 440 to 462 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5290,7 +5290,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 426 to 435 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 379 to 475 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5467,7 +5467,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 194 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 192 to 225 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -5690,7 +5690,8 @@
                   "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
                   "spellId": 11071
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135842.jpg"
             },
             {
               "id": 105775,
@@ -5713,7 +5714,8 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
             },
             {
               "id": 105776,
@@ -5741,7 +5743,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -6769,7 +6772,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 46 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 101 to 110. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 46 to 53 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 103 to 112. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8671,7 +8674,8 @@
                   "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by 20% for 12 sec.",
                   "spellId": 17793
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136197.jpg"
             },
             {
               "id": 105888,
@@ -8709,7 +8713,8 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
             },
             {
               "id": 105885,
@@ -8747,7 +8752,8 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
             },
             {
               "id": 105887,
@@ -8869,7 +8875,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 198 to 210 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 210 to 218 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8950,7 +8956,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 226 to 240 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 211 to 245 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9088,7 +9094,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 338 to 351 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 313 to 359 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -11775,7 +11781,8 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
             },
             {
               "id": 104993,
@@ -11798,7 +11805,8 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
             },
             {
               "id": 104992,
@@ -11836,7 +11844,8 @@
                   "description": "Increases your total Health by 10%.",
                   "spellId": 19255
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
             },
             {
               "id": 104990,
