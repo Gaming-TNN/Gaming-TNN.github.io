@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T07:31:06.253Z",
+  "fetchedAt": "2026-11-30T07:46:59.387Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5034,8 +5034,7 @@
                   "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
                   "spellId": 12042
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136048.jpg"
+              ]
             }
           ]
         },
@@ -5083,8 +5082,7 @@
                   "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
                   "spellId": 18459
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg"
+              ]
             },
             {
               "id": 105795,
@@ -5122,8 +5120,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -8042,8 +8039,7 @@
                   "description": "Increases the damage dealt or life drained by your Shadow spells by 10%.",
                   "spellId": 18271
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136195.jpg"
+              ]
             },
             {
               "id": 105909,
@@ -8063,8 +8059,7 @@
                   "description": "Tears the target apart from within for 6 sec, inflicting 124 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
                   "spellId": 1316697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460687.jpg"
+              ]
             }
           ]
         },
@@ -8097,8 +8092,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -11045,8 +11039,7 @@
                   "description": "Increases the Focus regeneration of your pets by 20% and allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 19590
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136006.jpg"
+              ]
             },
             {
               "id": 104962,
