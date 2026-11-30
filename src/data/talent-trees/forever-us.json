@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-30T10:15:56.173Z",
+  "fetchedAt": "2026-11-30T10:31:02.323Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3280,8 +3280,7 @@
                   "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
                   "spellId": 14128
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg"
+              ]
             },
             {
               "id": 105714,
@@ -3338,8 +3337,7 @@
                   "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%.",
                   "spellId": 14177
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg"
+              ]
             },
             {
               "id": 105713,
@@ -3377,8 +3375,7 @@
                   "description": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
                   "spellId": 14113
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132273.jpg"
+              ]
             },
             {
               "id": 113633,
@@ -4228,7 +4225,8 @@
                   "description": "Increases the critical strike chance of your Ambush ability by 45%.",
                   "spellId": 14079
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg"
             },
             {
               "id": 105757,
@@ -4253,7 +4251,8 @@
                   "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
                   "spellId": 1224782
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132310.jpg"
             },
             {
               "id": 105755,
@@ -6244,8 +6243,7 @@
                   "description": "Increases your total Intellect by 10%.",
                   "spellId": 18551
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105845,
@@ -6268,8 +6266,7 @@
                   "description": "Gives you a 100% chance to gain Focused Casting for 6 sec after being the victim of a melee or ranged critical strike. The Focused Casting effect prevents you from losing casting time when taking damage and increases your resistance to Interrupt effects by 20%.",
                   "spellId": 14531
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
+              ]
             },
             {
               "id": 105842,
@@ -6297,8 +6294,7 @@
                   "description": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 10%.",
                   "spellId": 14520
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132156.jpg"
+              ]
             },
             {
               "id": 105844,
@@ -9266,8 +9262,7 @@
                   "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
                   "spellId": 12295
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105952,
@@ -9290,8 +9285,7 @@
                   "description": "Increases the critical strike chance of your Overpower ability by 50%.",
                   "spellId": 12290
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135275.jpg"
+              ]
             },
             {
               "id": 105951,
@@ -9311,8 +9305,7 @@
                   "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
                   "spellId": 12296
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135881.jpg"
+              ]
             },
             {
               "id": 105950,
@@ -10061,7 +10054,8 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
             },
             {
               "id": 105928,
@@ -10089,7 +10083,8 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
             },
             {
               "id": 105930,
@@ -10109,7 +10104,8 @@
                   "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
                   "spellId": 23881
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
             }
           ]
         },
@@ -12342,8 +12338,7 @@
                   "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec.",
                   "spellId": 30160
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135791.jpg"
+              ]
             },
             {
               "id": 104767,
@@ -12381,8 +12376,7 @@
                   "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
                   "spellId": 16040
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 104771,
@@ -12412,8 +12406,7 @@
                   "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.50 sec.",
                   "spellId": 16578
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135990.jpg"
+              ]
             },
             {
               "id": 104770,
