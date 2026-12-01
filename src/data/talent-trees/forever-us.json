@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T11:16:08.922Z",
+  "fetchedAt": "2026-12-01T11:19:58.204Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3919,8 +3919,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 50%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -3940,8 +3939,7 @@
                   "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
                   "spellId": 13877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132350.jpg"
+              ]
             },
             {
               "id": 105727,
@@ -3979,8 +3977,7 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 5% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace: Your attacks ignore 15% of\r\n    your target's armor.",
                   "spellId": 13960
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135328.jpg"
+              ]
             },
             {
               "id": 105740,
@@ -6886,8 +6883,7 @@
                   "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
                   "spellId": 14912
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135916.jpg"
+              ]
             },
             {
               "id": 105857,
@@ -6912,8 +6908,7 @@
                   "description": "Increases your Holy damage done by 5%, and gives a 10% chance each time your Holy Fire spell deals periodic damage for your next Holy Nova to cost no Mana.",
                   "spellId": 14909
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135973.jpg"
+              ]
             },
             {
               "id": 105856,
@@ -6931,8 +6926,7 @@
                   "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
                   "spellId": 1328569
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135883.jpg"
+              ]
             },
             {
               "id": 105855,
@@ -12902,8 +12896,7 @@
                   "description": "Increases the damage done by your Lightning Shield orbs by 15%.",
                   "spellId": 16261
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136051.jpg"
+              ]
             },
             {
               "id": 104750,
@@ -12931,8 +12924,7 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
+              ]
             },
             {
               "id": 104749,
@@ -12950,8 +12942,7 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
+              ]
             },
             {
               "id": 104748,
