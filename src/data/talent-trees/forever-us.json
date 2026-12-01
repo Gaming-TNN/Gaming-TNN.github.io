@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T16:01:09.266Z",
+  "fetchedAt": "2026-12-01T16:16:13.331Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 209 to 220 Holy damage to an enemy, or 329 to 338 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 212 to 223 Holy damage to an enemy, or 321 to 330 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 398 to 417. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 399 to 418. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 114 Holy damage, 221 to 226 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 115 Holy damage, 219 to 227 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -3239,8 +3239,7 @@
                   "description": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec.",
                   "spellId": 1329256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132302.jpg"
+              ]
             },
             {
               "id": 105716,
@@ -3265,8 +3264,7 @@
                   "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
                   "spellId": 14128
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg"
+              ]
             },
             {
               "id": 105714,
@@ -3304,8 +3302,7 @@
                   "description": "Increases the damage dealt by your poisons by 20% and gives your poisons an additional 40% chance to resist dispel effects.",
                   "spellId": 16513
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132293.jpg"
+              ]
             },
             {
               "id": 105715,
@@ -4806,7 +4803,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 162 to 170 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 180 to 184 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4903,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 473 to 474 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 414 to 460 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5275,7 +5272,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 395 to 473 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 454 to 483 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5449,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 197 to 223 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 196 to 227 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6163,8 +6160,7 @@
                   "description": "Reduces the threat generated by your spells by 30% and reduces the duration of Stun, Fear, and Silence effects inflicted on you by 15%.\r\n",
                   "spellId": 14523
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136053.jpg"
+              ]
             },
             {
               "id": 110852,
@@ -6192,8 +6188,7 @@
                   "description": "Improves your chance to hit with Holy spells by 18%.",
                   "spellId": 1309957
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135895.jpg"
+              ]
             },
             {
               "id": 105837,
@@ -6231,8 +6226,7 @@
                   "description": "Increases your total Intellect by 10%.",
                   "spellId": 18551
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105845,
@@ -6757,7 +6751,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 46 to 51 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 104 to 112. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 45 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8860,7 +8854,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 211 to 215 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 199 to 221 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8941,7 +8935,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 225 to 260 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 220 to 263 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9079,7 +9073,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 343 to 355 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 329 to 341 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -9198,8 +9192,7 @@
                   "description": "Increases the Bleed damage done by your Rend ability by 35%.",
                   "spellId": 12286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
+              ]
             },
             {
               "id": 105955,
@@ -9222,8 +9215,7 @@
                   "description": "Increases the Rage generated by your Charge ability by 6.",
                   "spellId": 12285
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132337.jpg"
+              ]
             },
             {
               "id": 105954,
@@ -9253,8 +9245,7 @@
                   "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
                   "spellId": 12295
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105952,
@@ -12264,8 +12255,7 @@
                   "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 10%.",
                   "spellId": 16039
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg"
+              ]
             },
             {
               "id": 104772,
@@ -12303,8 +12293,7 @@
                   "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
                   "spellId": 16035
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136026.jpg"
+              ]
             },
             {
               "id": 104769,
@@ -12332,8 +12321,7 @@
                   "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec.",
                   "spellId": 30160
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135791.jpg"
+              ]
             },
             {
               "id": 104767,
