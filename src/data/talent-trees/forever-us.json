@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T19:16:09.064Z",
+  "fetchedAt": "2026-12-01T19:31:05.303Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3496,8 +3496,7 @@
                   "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236270.jpg"
+              ]
             }
           ]
         },
@@ -3535,8 +3534,7 @@
                   "description": "Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%.",
                   "spellId": 14162
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
+              ]
             },
             {
               "id": 105741,
@@ -3559,8 +3557,7 @@
                   "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5.",
                   "spellId": 13732
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136189.jpg"
+              ]
             },
             {
               "id": 113398,
@@ -4387,7 +4384,8 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
             },
             {
               "id": 105747,
@@ -4410,7 +4408,8 @@
                   "description": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 4%.",
                   "spellId": 30894
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132089.jpg"
             },
             {
               "id": 105746,
@@ -4430,7 +4429,8 @@
                   "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
                   "spellId": 14185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136121.jpg"
             },
             {
               "id": 105748,
@@ -6413,8 +6413,7 @@
                   "description": "Reduces the casting time of your Mana Burn spell by 1.0 sec.",
                   "spellId": 14750
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
+              ]
             },
             {
               "id": 105839,
@@ -6436,8 +6435,7 @@
                   "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
                   "spellId": 402000
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135948.jpg"
+              ]
             },
             {
               "id": 105834,
@@ -6457,8 +6455,7 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
+              ]
             },
             {
               "id": 105835,
@@ -7336,7 +7333,8 @@
                   "description": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg"
             },
             {
               "id": 105823,
@@ -7395,7 +7393,8 @@
                   "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
                   "spellId": 15286
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
             },
             {
               "id": 105821,
@@ -7423,7 +7422,8 @@
                   "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136123.jpg"
             },
             {
               "id": 105824,
@@ -9423,8 +9423,7 @@
                   "description": "Grants your Main Hand melee attacks against enemies afflicted by your Rend a 20% chance to allow an activation of Overpower.",
                   "spellId": 1289682
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135271.jpg"
+              ]
             },
             {
               "id": 105945,
@@ -9444,8 +9443,7 @@
                   "description": "Your next 5 melee attacks strike an additional nearby opponent.",
                   "spellId": 12292
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132306.jpg"
+              ]
             },
             {
               "id": 105944,
@@ -9483,8 +9481,7 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
                   "spellId": 1290261
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1085608.jpg"
+              ]
             },
             {
               "id": 110858,
@@ -10377,7 +10374,8 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
             },
             {
               "id": 110856,
@@ -10405,7 +10403,8 @@
                   "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
                   "spellId": 12792
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg"
             },
             {
               "id": 105968,
@@ -10433,7 +10432,8 @@
                   "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
                   "spellId": 12308
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg"
             },
             {
               "id": 105966,
@@ -12542,8 +12542,7 @@
                   "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
                   "spellId": 1222988
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104761,
@@ -12566,8 +12565,7 @@
                   "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
                   "spellId": 28999
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136099.jpg"
+              ]
             },
             {
               "id": 104760,
@@ -12587,8 +12585,7 @@
                   "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
                   "spellId": 16120
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg"
+              ]
             },
             {
               "id": 104759,
@@ -13478,7 +13475,8 @@
                   "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 16181
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136043.jpg"
             },
             {
               "id": 104732,
@@ -13496,7 +13494,8 @@
                   "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
                   "spellId": 408510
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132315.jpg"
             },
             {
               "id": 104738,
@@ -13534,7 +13533,8 @@
                   "description": "Increases the critical effect chance of your healing spells by 5%.",
                   "spellId": 16194
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
             },
             {
               "id": 104730,
