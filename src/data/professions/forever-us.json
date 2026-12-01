@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T10:46:03.035Z",
+  "fetchedAt": "2026-12-01T11:01:04.188Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/profession/index?namespace=static-forever-us",
@@ -36,9 +36,7 @@
     },
     {
       "id": 186,
-      "name": "Mining",
-      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136248.jpg",
-      "iconSource": "profession-media"
+      "name": "Mining"
     },
     {
       "id": 164,
