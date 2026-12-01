@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T18:46:17.639Z",
+  "fetchedAt": "2026-12-01T19:01:00.139Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4387,8 +4387,7 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
+              ]
             },
             {
               "id": 105747,
@@ -7313,8 +7312,7 @@
                   "description": "Assault the target's mind with Shadow energy, causing 159 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
                   "spellId": 15407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 105825,
@@ -7339,8 +7337,7 @@
                   "description": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg"
+              ]
             },
             {
               "id": 105823,
@@ -7378,8 +7375,7 @@
                   "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
                   "spellId": 1326159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg"
+              ]
             },
             {
               "id": 105820,
@@ -10354,8 +10350,7 @@
                   "description": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
                   "spellId": 1310316
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132359.jpg"
+              ]
             },
             {
               "id": 105967,
@@ -10383,8 +10378,7 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
+              ]
             },
             {
               "id": 110856,
