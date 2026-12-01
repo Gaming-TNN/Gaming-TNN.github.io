@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T20:45:50.638Z",
+  "fetchedAt": "2026-12-01T21:00:49.168Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 1
     },
     "level": 33,
-    "experience": 27900,
+    "experience": 41783,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796153750000,
+    "last_login_timestamp": 1796158634000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -231,8 +231,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -454,8 +454,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -678,8 +678,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -973,8 +973,8 @@
           "item_modified_appearance_id": 198608
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -1125,8 +1125,8 @@
           "item_modified_appearance_id": 306411
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1247,8 +1247,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1395,8 +1395,8 @@
           "item_modified_appearance_id": 158301
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1930,8 +1930,8 @@
           "item_modified_appearance_id": 161278
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -2093,8 +2093,8 @@
           "item_modified_appearance_id": 160906
         },
         "durability": {
-          "value": 94,
-          "display_string": "Durability 94 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2190,8 +2190,8 @@
           }
         },
         "durability": {
-          "value": 187,
-          "display_string": "Durability 187 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ]
@@ -3059,6 +3059,13 @@
             "known_recipes": [
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2499?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Barbecued Buzzard Wing",
+                "id": 2499
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/11873?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Mithril Headed Trout",
@@ -3434,7 +3441,7 @@
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.3022,
+      "value": 4.3422,
       "rating_normalized": 0
     },
     "ranged_haste": {
