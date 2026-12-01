@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T19:30:58.100Z",
+  "fetchedAt": "2026-12-01T19:45:55.611Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 1
     },
     "level": 33,
-    "experience": 17834,
+    "experience": 27900,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796147453000,
+    "last_login_timestamp": 1796153750000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -231,8 +231,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 70"
+          "value": 59,
+          "display_string": "Durability 59 / 70"
         }
       },
       {
@@ -454,8 +454,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 70"
+          "value": 64,
+          "display_string": "Durability 64 / 70"
         }
       },
       {
@@ -678,8 +678,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 118,
-          "display_string": "Durability 118 / 120"
+          "value": 115,
+          "display_string": "Durability 115 / 120"
         }
       },
       {
@@ -973,8 +973,8 @@
           "item_modified_appearance_id": 198608
         },
         "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 90"
+          "value": 82,
+          "display_string": "Durability 82 / 90"
         }
       },
       {
@@ -1125,8 +1125,8 @@
           "item_modified_appearance_id": 306411
         },
         "durability": {
-          "value": 56,
-          "display_string": "Durability 56 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -1247,8 +1247,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 34,
+          "display_string": "Durability 34 / 35"
         }
       },
       {
@@ -1395,8 +1395,8 @@
           "item_modified_appearance_id": 158301
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 35"
+          "value": 30,
+          "display_string": "Durability 30 / 35"
         }
       },
       {
@@ -1930,8 +1930,8 @@
           "item_modified_appearance_id": 161278
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 80"
+          "value": 73,
+          "display_string": "Durability 73 / 80"
         }
       },
       {
@@ -2093,8 +2093,8 @@
           "item_modified_appearance_id": 160906
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 94,
+          "display_string": "Durability 94 / 100"
         }
       },
       {
@@ -2190,8 +2190,8 @@
           }
         },
         "durability": {
-          "value": 200,
-          "display_string": "Durability 200 / 200"
+          "value": 187,
+          "display_string": "Durability 187 / 200"
         }
       }
     ]
@@ -3359,7 +3359,7 @@
     },
     "intellect": {
       "base": 22,
-      "effective": 11
+      "effective": 22
     },
     "stamina": {
       "base": 62,
@@ -3367,7 +3367,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.7422,
+      "value": 4.7822,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3419,22 +3419,22 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.3022003,
+      "value": 5.3422,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.48,
+      "value": 5.52,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.4800005,
+      "value": 10.5199995,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.2621994,
+      "value": 4.3022,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3449,11 +3449,11 @@
     },
     "spirit": {
       "base": 36,
-      "effective": 34
+      "effective": 45
     },
     "defense": {
-      "base": 162,
-      "effective": 177
+      "base": 163,
+      "effective": 178
     },
     "fire_resistance": {
       "base": 0,
