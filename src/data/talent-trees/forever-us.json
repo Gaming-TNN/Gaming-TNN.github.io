@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-01T02:31:06.768Z",
+  "fetchedAt": "2026-12-01T02:45:57.380Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6349,8 +6349,7 @@
                   "description": "Increases the damage absorbed by your Power Word: Shield by 20%.",
                   "spellId": 14748
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135940.jpg"
+              ]
             },
             {
               "id": 105843,
@@ -6378,8 +6377,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 14521
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 105841,
@@ -9346,8 +9344,7 @@
                   "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec.",
                   "spellId": 12834
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105949,
@@ -12386,8 +12383,7 @@
                   "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
                   "spellId": 16040
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 104771,
@@ -12417,8 +12413,7 @@
                   "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.50 sec.",
                   "spellId": 16578
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135990.jpg"
+              ]
             },
             {
               "id": 104770,
@@ -12446,8 +12441,7 @@
                   "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
                   "spellId": 16038
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
+              ]
             },
             {
               "id": 104768,
