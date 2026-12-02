@@ -15,7 +15,7 @@ const groups = visibleMembersByPosition();
       <div class="grid gap-12">
         {groups.map((group) => (
           <section aria-labelledby={`position-${group.position.toLowerCase()}`}>
-            <h2 id={`position-${group.position.toLowerCase()}`} class="text-xs font-black tracking-widest text-[#c20e0e] mb-5">{group.position}</h2>
+            <h2 id={`position-${group.position.toLowerCase()}`} class="text-xs font-black tracking-widest text-white mb-5">{group.position}</h2>
             <ul class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
               {group.members.map((member) => (
                 <li class="min-w-0 bg-[#121215] border border-[#27272a] p-6">

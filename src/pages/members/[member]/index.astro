@@ -5,7 +5,7 @@ import {
   DISCORD_STATUS_LABEL,
   visibleMembers,
   type Member,
-  isLeader,
+  memberRankLabel,
   memberHasGame,
   memberSlug,
 } from '../../../data/members';
@@ -48,11 +48,11 @@ function memberMark(m: Member) {
         <span class="absolute bottom-1 right-1 w-1.5 h-1.5 bg-[#c20e0e]"></span>
       </div>
       <div class="min-w-0">
-        <p class="text-[#c20e0e] text-xs font-black tracking-widest mb-3">// {isLeader(member) ? 'LEADER' : 'MEMBER'}</p>
+        <p class="text-[#c20e0e] text-xs font-black tracking-widest mb-3">// {memberRankLabel(member)}</p>
         <div class="flex flex-wrap items-center gap-3">
           <h1 class="text-4xl md:text-6xl font-black tracking-tight text-[#e4e4e7] normal-case leading-tight m-0">{member.handle}</h1>
-          {isLeader(member) && (
-            <span class="text-[10px] font-black tracking-widest px-2 py-1 border border-[#c20e0e] text-[#c20e0e]">LEADER</span>
+          {memberRankLabel(member) !== 'MEMBER' && (
+            <span class="text-[10px] font-black tracking-widest px-2 py-1 border border-[#c20e0e] text-[#c20e0e]">{memberRankLabel(member)}</span>
           )}
         </div>
         <p class="flex items-center gap-1.5 text-[10px] font-bold tracking-widest text-zinc-400 mt-4 mb-0" title="Discord status (placeholder until the server widget is connected)">
