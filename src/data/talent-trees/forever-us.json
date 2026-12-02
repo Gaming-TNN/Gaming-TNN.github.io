@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T16:30:59.312Z",
+  "fetchedAt": "2026-12-02T16:46:18.033Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -12803,7 +12803,8 @@
                   "description": "Increases your Intellect by 10%.",
                   "spellId": 17485
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg"
             },
             {
               "id": 104754,
@@ -12857,7 +12858,8 @@
                   "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
                   "spellId": 415140
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136055.jpg"
             },
             {
               "id": 104751,
