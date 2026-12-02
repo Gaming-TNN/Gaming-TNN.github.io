@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T18:46:02.469Z",
+  "fetchedAt": "2026-12-02T19:01:16.570Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3220,7 +3220,8 @@
                   "description": "Increases your maximum Energy by 10.",
                   "spellId": 14983
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136023.jpg"
             },
             {
               "id": 105718,
@@ -3238,7 +3239,8 @@
                   "description": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec.",
                   "spellId": 1329256
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132302.jpg"
             },
             {
               "id": 105716,
@@ -3263,7 +3265,8 @@
                   "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
                   "spellId": 14128
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg"
             },
             {
               "id": 105714,
