@@ -1,6 +1,5 @@
 ---
 import BaseLayout from '../../layouts/BaseLayout.astro';
-import SectionHeader from '../../components/SectionHeader.astro';
 import MemberGameTiles from '../../components/MemberGameTiles.astro';
 import {
   MEMBER_POSITIONS,
@@ -16,7 +15,8 @@ const groups = MEMBER_POSITIONS.map((position) => ({
 ---
 <BaseLayout title="Members | Top-Notch Gaming" description="Members of Top-Notch Gaming and the games they play.">
   <section class="max-w-7xl mx-auto px-6 pt-20 pb-24">
-    <SectionHeader kicker="TNG // ROSTER" title="MEMBERS" class="mb-12" />
+    <h1 class="sr-only">Members</h1>
+    <p class="text-[#c20e0e] text-xs font-black tracking-widest mb-6">// TNG // ROSTER</p>
     <div class="grid gap-12">
       {groups.map((group) => (
         <section aria-labelledby={`position-${group.position.toLowerCase()}`}>
