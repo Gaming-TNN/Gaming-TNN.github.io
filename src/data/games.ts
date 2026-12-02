@@ -57,7 +57,7 @@ export const GAMES: Game[] = [
     // Source: Daybreak Games press release, 07/28/2026
     // https://www.daybreakgames.com/press/eqlegends/article/eql-now-available
     description: 'A casual, solo-friendly version of the 1999 classic MMORPG EverQuest, from Daybreak Games and Game Jawn.',
-    guild: null,
+    guild: { name: 'Beyond the Pale', url: '/guild/everquest/' },
   },
   {
     slug: 'wow-forever',
@@ -77,7 +77,7 @@ export const GAMES: Game[] = [
     // Source: Blizzard, "World of Warcraft: Forever Now Live!"
     // https://news.blizzard.com/en-us/article/24315820/world-of-warcraft-forever-now-live
     description: "Blizzard's reimagined original Azeroth: a level 1–60 journey alongside modern and Classic WoW.",
-    guild: null,
+    guild: { name: 'Bad Batch Clan', url: '/guild/wow/' },
   },
 ];
 

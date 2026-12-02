@@ -13,7 +13,7 @@ export type DiscordStatus = 'online' | 'idle' | 'dnd' | 'offline' | 'unknown';
  * Gaming positions used to section the /members/ roster, in display order.
  * Edit this list to add or rename roles; empty sections are not rendered.
  */
-export const MEMBER_POSITIONS = ['Executives', 'Directors', 'Members'] as const;
+export const MEMBER_POSITIONS = ['Leaders', 'Officers', 'Members'] as const;
 export type MemberPosition = (typeof MEMBER_POSITIONS)[number];
 export const DEFAULT_MEMBER_POSITION: MemberPosition = 'Members';
 
@@ -79,15 +79,24 @@ export interface Member {
 export const MEMBERS: Member[] = [
   {
     handle: 'zTOPN0TCHz',
-    hidden: true,
+    slug: 'ztopn0tchz',
+    mark: 'ZN',
+    position: 'Leaders',
     discordStatus: 'unknown',
     wowForever: [{ name: 'Vhexz', surname: 'Warfarin', region: 'us' }],
+  },
+  {
+    handle: 'zTOPSTOCKz',
+    slug: 'ztopstockz',
+    mark: 'ZS',
+    position: 'Leaders',
+    discordStatus: 'unknown',
   },
   {
     handle: 'zTOPMULLETz',
     slug: 'ztopmulletz',
     mark: 'ZM',
-    position: 'Members',
+    position: 'Officers',
     discordStatus: 'unknown',
     wowForever: [{ name: 'Buster', surname: 'Skulls', region: 'us' }],
   },
@@ -149,6 +158,15 @@ export function visibleMembersByPosition(): Array<{ position: MemberPosition; me
     const members = visible.filter((m) => memberPosition(m) === position);
     return members.length ? [{ position, members }] : [];
   });
+}
+
+
+/** Singular, uppercase label for a member's roster section (LEADER, OFFICER, MEMBER). */
+export function memberRankLabel(member: Member): 'LEADER' | 'OFFICER' | 'MEMBER' {
+  const position = memberPosition(member);
+  if (position === 'Leaders') return 'LEADER';
+  if (position === 'Officers') return 'OFFICER';
+  return 'MEMBER';
 }
 
 export function findMember(slug: string): Member | undefined {

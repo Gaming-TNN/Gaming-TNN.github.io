@@ -1,0 +1,22 @@
+{
+  "$comment": "EverQuest Legends guild config. guildName is the one place the guild's name is set. Instances, classes, and events can be added later; none are invented here.",
+  "slug": "everquest",
+  "gameSlug": "everquest-legends",
+  "name": "EverQuest Legends",
+  "shortName": "EverQuest Legends",
+  "guildName": "Beyond the Pale",
+  "rosterSource": "everquest",
+  "roles": [
+    { "id": "tank", "label": "Tank", "color": "#3b82f6", "icon": "shield" },
+    { "id": "healer", "label": "Healer", "color": "#22c55e", "icon": "cross" },
+    { "id": "dps", "label": "DPS", "color": "#ef4444", "icon": "sword" }
+  ],
+  "classes": [],
+  "eventTypes": [
+    { "id": "raid", "label": "Raid", "color": "#c20e0e" },
+    { "id": "dungeon", "label": "Dungeon", "color": "#ca8a04" },
+    { "id": "pvp", "label": "PvP", "color": "#7c3aed" },
+    { "id": "event", "label": "Event", "color": "#5865F2" }
+  ],
+  "instances": []
+}

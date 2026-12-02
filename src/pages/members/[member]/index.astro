@@ -5,8 +5,11 @@ import {
   DISCORD_STATUS_LABEL,
   visibleMembers,
   type Member,
+  memberRankLabel,
+  memberHasGame,
   memberSlug,
 } from '../../../data/members';
+import { GAMES } from '../../../data/games';
 
 export function getStaticPaths() {
   return visibleMembers().map((member) => ({
@@ -45,8 +48,13 @@ function memberMark(m: Member) {
         <span class="absolute bottom-1 right-1 w-1.5 h-1.5 bg-[#c20e0e]"></span>
       </div>
       <div class="min-w-0">
-        <p class="text-[#c20e0e] text-xs font-black tracking-widest mb-3">// MEMBER</p>
-        <h1 class="text-4xl md:text-6xl font-black tracking-tight text-[#e4e4e7] normal-case leading-tight m-0">{member.handle}</h1>
+        <p class="text-[#c20e0e] text-xs font-black tracking-widest mb-3">// {memberRankLabel(member)}</p>
+        <div class="flex flex-wrap items-center gap-3">
+          <h1 class="text-4xl md:text-6xl font-black tracking-tight text-[#e4e4e7] normal-case leading-tight m-0">{member.handle}</h1>
+          {memberRankLabel(member) !== 'MEMBER' && (
+            <span class="text-[10px] font-black tracking-widest px-2 py-1 border border-[#c20e0e] text-[#c20e0e]">{memberRankLabel(member)}</span>
+          )}
+        </div>
         <p class="flex items-center gap-1.5 text-[10px] font-bold tracking-widest text-zinc-400 mt-4 mb-0" title="Discord status (placeholder until the server widget is connected)">
           <span class="inline-block size-2 rounded-full bg-zinc-500" aria-hidden="true"></span>
           <span>Discord {DISCORD_STATUS_LABEL[member.discordStatus]}</span>
@@ -80,6 +88,9 @@ function memberMark(m: Member) {
 
     <section aria-labelledby="playing-heading">
       <h2 id="playing-heading" class="text-xs font-black tracking-widest text-[#c20e0e] mb-4">CURRENTLY PLAYING</h2>
+      {GAMES.every((game) => !memberHasGame(member, game)) ? (
+        <p class="text-zinc-500 text-sm normal-case tracking-normal m-0 mb-4">No characters listed yet.</p>
+      ) : null}
       <MemberGameTiles member={member} size={56} />
     </section>
   </section>

@@ -1,0 +1,4 @@
+{
+  "$comment": "Guild calendar. Times are ISO 8601 with a UTC offset; the site shows them in each viewer's local time zone. Empty until events are added.",
+  "events": []
+}
