@@ -138,7 +138,7 @@ const btn = 'text-[10px] font-black tracking-widest px-3 py-2 border transition'
   function blank(instanceId?: string): Plan {
     const inst = boot.instances.find((i: any) => i.id === instanceId) ?? boot.instances[0];
     return {
-      id: 'new-plan', title: 'New plan', instance: inst.id, groups: [newGroup(0, ['tank', 'healer', 'dps', 'dps', 'dps'])], encounters: [],
+      id: 'new-plan', title: 'New plan', instance: inst?.id ?? '', groups: [newGroup(0, ['tank', 'healer', 'dps', 'dps', 'dps'])], encounters: [],
     };
   }
   function newGroup(i: number, roles = ['dps', 'dps', 'dps', 'dps', 'dps'], existing: Group[] = []): Group {
@@ -151,6 +151,7 @@ const btn = 'text-[10px] font-black tracking-widest px-3 py-2 border transition'
   try { plan = JSON.parse(localStorage.getItem(KEY) || 'null') || blank(); } catch { plan = blank(); }
   let bossId = '';
   const inst = () => boot.instances.find((i: any) => i.id === plan.instance) ?? boot.instances[0];
+  const hasInstances = () => Boolean(inst());
   const save = () => { try { localStorage.setItem(KEY, JSON.stringify(plan)); } catch {} };
 
   function slotInfo(s: Slot) {
@@ -162,7 +163,7 @@ const btn = 'text-[10px] font-black tracking-widest px-3 py-2 border transition'
   function renderGroups() {
     const wrap = $('[data-groups]');
     const total = plan.groups.reduce((n, g) => n + g.slots.length, 0);
-    $('[data-count]').textContent = `(${total}/${inst().size})`;
+    $('[data-count]').textContent = hasInstances() ? `(${total}/${inst().size ?? '—'})` : '';
     wrap.innerHTML = plan.groups.map((g, gi) => `
       <div class="bg-[#121215] border border-[#27272a] p-3 min-w-0" data-g="${gi}">
         <div class="flex items-center gap-2 mb-3">
@@ -222,6 +223,7 @@ const btn = 'text-[10px] font-black tracking-widest px-3 py-2 border transition'
   }
 
   function renderBosses() {
+    if (!hasInstances()) { $('[data-bosses]').innerHTML = '<p class="text-zinc-500 text-sm normal-case m-0">No dungeons or raids are configured for this game yet.</p>'; return; }
     const bosses = inst().bosses;
     if (!bosses.some((b: any) => b.id === bossId)) bossId = plan.encounters.find((e) => bosses.some((b: any) => b.id === e.boss))?.boss ?? bosses[0]?.id ?? '';
     $('[data-bosses]').innerHTML = bosses.map((b: any) => {
@@ -269,7 +271,7 @@ const btn = 'text-[10px] font-black tracking-widest px-3 py-2 border transition'
       id: slugify(plan.id === 'new-plan' ? plan.title : plan.id), title: plan.title, instance: plan.instance,
       ...(plan.event ? { event: plan.event } : {}), ...(plan.leader ? { leader: plan.leader } : {}), ...(plan.notes ? { notes: plan.notes } : {}),
       groups: plan.groups.map((g) => ({ id: g.id, name: g.name, color: g.color, slots: g.slots.map((s) => (s.character ? { role: s.role, character: s.character } : s.name ? { role: s.role, name: s.name, ...(s.class ? { class: s.class } : {}) } : { role: s.role })) })),
-      encounters: plan.encounters.filter((e) => inst().bosses.some((b: any) => b.id === e.boss)),
+      encounters: plan.encounters.filter((e) => inst()?.bosses?.some((b: any) => b.id === e.boss)),
     };
     return JSON.stringify(clean, null, 2);
   }

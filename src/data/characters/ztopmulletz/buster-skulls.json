@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-11-19T20:15:49.566Z",
+  "fetchedAt": "2026-12-02T03:27:57.088Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -35,20 +35,8 @@
       "name": "Warrior",
       "id": 1
     },
-    "guild": {
-      "key": {
-        "href": "https://us.api.blizzard.com/data/wow/guild/lower-expectations?namespace=profile-forever-us"
-      },
-      "name": "Lower Expectations",
-      "id": 32323,
-      "faction": {
-        "type": "HORDE",
-        "name": "Horde"
-      },
-      "slug": "lower-expectations"
-    },
-    "level": 29,
-    "experience": 29960,
+    "level": 33,
+    "experience": 41783,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,9 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1795105710000,
-    "average_item_level": 25,
-    "equipped_item_level": 24,
+    "last_login_timestamp": 1796158634000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -128,25 +114,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13127?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6686?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13127
+          "id": 6686
         },
         "slot": {
           "type": "HEAD",
           "name": "Head"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Frostreaver Crown",
+        "name": "Tusken Helm",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13127?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6686?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13127
+          "id": 6686
         },
         "item_class": {
           "key": {
@@ -167,13 +154,13 @@
           "name": "Head"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 182,
+          "value": 188,
           "display": {
-            "display_string": "182 Armor",
+            "display_string": "188 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -188,9 +175,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 4,
+            "value": 13,
             "display": {
-              "display_string": "+4 Strength",
+              "display_string": "+13 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -201,29 +188,13 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
             },
-            "value": 15,
-            "display": {
-              "display_string": "+15 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 4,
+            "value": 120,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Spirit",
+              "display_string": "+120 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -234,23 +205,19 @@
           }
         ],
         "sell_price": {
-          "value": 3021,
+          "value": 3567,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "30",
-            "copper": "21"
+            "silver": "35",
+            "copper": "67"
           }
         },
         "requirements": {
           "level": {
-            "value": 27,
-            "display_string": "Requires Level 27"
+            "value": 29,
+            "display_string": "Requires Level 29"
           }
-        },
-        "level": {
-          "value": 32,
-          "display_string": "Item Level 32"
         },
         "transmog": {
           "item": {
@@ -264,8 +231,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -357,34 +324,31 @@
             "copper": "43"
           }
         },
-        "level": {
-          "value": 23,
-          "display_string": "Item Level 23"
-        },
         "is_subclass_hidden": true
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/13131?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/273028?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13131
+          "id": 273028
         },
         "slot": {
           "type": "SHOULDER",
           "name": "Shoulders"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Sparkleshell Mantle",
+        "name": "Reliquary Mantle",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/13131?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/273028?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 13131
+          "id": 273028
         },
         "item_class": {
           "key": {
@@ -405,13 +369,13 @@
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 161,
+          "value": 171,
           "display": {
-            "display_string": "161 Armor",
+            "display_string": "171 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -423,12 +387,12 @@
         "stats": [
           {
             "type": {
-              "type": "AGILITY",
-              "name": "Agility"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 4,
+            "value": 12,
             "display": {
-              "display_string": "+4 Agility",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -439,39 +403,36 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "HIT_RATING",
+              "name": "Hit"
             },
-            "value": 10,
+            "value": 4,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+4 Hit",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 2312,
+          "value": 3276,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "23",
-            "copper": "12"
+            "silver": "32",
+            "copper": "76"
           }
         },
         "requirements": {
           "level": {
-            "value": 24,
-            "display_string": "Requires Level 24"
+            "value": 28,
+            "display_string": "Requires Level 28"
           }
-        },
-        "level": {
-          "value": 29,
-          "display_string": "Item Level 29"
         },
         "transmog": {
           "item": {
@@ -493,8 +454,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -547,10 +508,6 @@
             "silver": "0",
             "copper": "1"
           }
-        },
-        "level": {
-          "value": 1,
-          "display_string": "Item Level 1"
         },
         "transmog": {
           "item": {
@@ -709,10 +666,6 @@
             "display_string": "Classes: Warrior"
           }
         },
-        "level": {
-          "value": 30,
-          "display_string": "Item Level 30"
-        },
         "transmog": {
           "item": {
             "key": {
@@ -725,16 +678,16 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 110,
-          "display_string": "Durability 110 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/250514?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/250557?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250514
+          "id": 250557
         },
         "slot": {
           "type": "WAIST",
@@ -745,12 +698,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Guard's Chain Belt",
+        "name": "Sentinel's Belt",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/250514?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/250557?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 250514
+          "id": 250557
         },
         "item_class": {
           "key": {
@@ -775,9 +728,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 98,
+          "value": 132,
           "display": {
-            "display_string": "98 Armor",
+            "display_string": "132 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -792,9 +745,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 4,
+            "value": 6,
             "display": {
-              "display_string": "+4 Strength",
+              "display_string": "+6 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -808,9 +761,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 4,
+            "value": 10,
             "display": {
-              "display_string": "+4 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -824,10 +777,10 @@
               "type": "DEFENSE_SKILL_RATING",
               "name": "Defense"
             },
-            "value": 3,
+            "value": 7,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Defense",
+              "display_string": "+7 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -838,23 +791,19 @@
           }
         ],
         "sell_price": {
-          "value": 336,
+          "value": 1337,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "3",
-            "copper": "36"
+            "silver": "13",
+            "copper": "37"
           }
         },
         "requirements": {
           "level": {
-            "value": 12,
-            "display_string": "Requires Level 12"
+            "value": 30,
+            "display_string": "Requires Level 30"
           }
-        },
-        "level": {
-          "value": 17,
-          "display_string": "Item Level 17"
         },
         "transmog": {
           "item": {
@@ -868,8 +817,8 @@
           "item_modified_appearance_id": 84223
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 30"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -881,15 +830,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Attack Power +4 and Armor +16",
+            "display_string": "Enchanted: Stamina +3 and Armor +24",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/252437?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/4265?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Forceful Medium Armor Kit",
-              "id": 252437
+              "name": "Heavy Armor Kit",
+              "id": 4265
             },
-            "enchantment_id": 8483,
+            "enchantment_id": 8484,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -1012,10 +961,6 @@
             "display_string": "Requires Level 25"
           }
         },
-        "level": {
-          "value": 30,
-          "display_string": "Item Level 30"
-        },
         "transmog": {
           "item": {
             "key": {
@@ -1028,8 +973,8 @@
           "item_modified_appearance_id": 198608
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -1039,6 +984,23 @@
           },
           "id": 273842
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Stamina +3 and Armor +24",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/4265?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Heavy Armor Kit",
+              "id": 4265
+            },
+            "enchantment_id": 8484,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1151,10 +1113,6 @@
             "display_string": "Requires Level 23"
           }
         },
-        "level": {
-          "value": 28,
-          "display_string": "Item Level 28"
-        },
         "transmog": {
           "item": {
             "key": {
@@ -1167,53 +1125,32 @@
           "item_modified_appearance_id": 306411
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/15517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/3835?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15517
+          "id": 3835
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Defense +3",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273461?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Bracer - Minor Deflect",
-              "id": 273461
-            },
-            "enchantment_id": 924,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          12733
-        ],
         "quality": {
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Spiked Chain Wristbands of Power",
+        "name": "Green Iron Bracers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/15517?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/3835?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 15517
+          "id": 3835
         },
         "item_class": {
           "key": {
@@ -1238,9 +1175,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 80,
+          "value": 91,
           "display": {
-            "display_string": "80 Armor",
+            "display_string": "91 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1252,40 +1189,51 @@
         "stats": [
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 10,
-            "is_equip_bonus": true,
+            "value": 4,
             "display": {
-              "display_string": "+10 Attack Power",
+              "display_string": "+4 Strength",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 850,
+          "value": 1106,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "8",
-            "copper": "50"
+            "silver": "11",
+            "copper": "6"
           }
         },
         "requirements": {
           "level": {
-            "value": 20,
-            "display_string": "Requires Level 20"
+            "value": 28,
+            "display_string": "Requires Level 28"
           }
-        },
-        "level": {
-          "value": 25,
-          "display_string": "Item Level 25"
         },
         "transmog": {
           "item": {
@@ -1299,8 +1247,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1435,10 +1383,6 @@
             "display_string": "Classes: Warrior"
           }
         },
-        "level": {
-          "value": 31,
-          "display_string": "Item Level 31"
-        },
         "transmog": {
           "item": {
             "key": {
@@ -1451,9 +1395,120 @@
           "item_modified_appearance_id": 158301
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/6693?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 6693
+        },
+        "slot": {
+          "type": "FINGER_1",
+          "name": "Ring 1"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Agamaggan's Clutch",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6693?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 6693
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "SPIRIT",
+              "name": "Spirit"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Spirit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293199?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Agamaggan's Clutch",
+              "id": 1293199
+            },
+            "description": "Equip: Increases movement speed by 3% in The Barrens, Thousand Needles, Razorfen Kraul, and Razorfen Downs."
+          }
+        ],
+        "sell_price": {
+          "value": 3472,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "34",
+            "copper": "72"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 30,
+            "display_string": "Requires Level 30"
+          }
+        },
+        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1463,8 +1518,8 @@
           "id": 6414
         },
         "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
+          "type": "FINGER_2",
+          "name": "Ring 2"
         },
         "quantity": 1,
         "context": 11,
@@ -1545,22 +1600,18 @@
             "copper": "60"
           }
         },
-        "level": {
-          "value": 29,
-          "display_string": "Item Level 29"
-        },
         "is_subclass_hidden": true
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274078?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/280766?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274078
+          "id": 280766
         },
         "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
+          "type": "TRINKET_1",
+          "name": "Trinket 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1568,12 +1619,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Boar Signet",
+        "name": "Satchel of Potions",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274078?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/280766?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274078
+          "id": 280766
         },
         "item_class": {
           "key": {
@@ -1590,103 +1641,60 @@
           "id": 0
         },
         "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
+          "type": "TRINKET",
+          "name": "Trinket"
         },
         "binding": {
           "type": "ON_ACQUIRE",
           "name": "Binds when picked up"
         },
-        "stats": [
+        "spells": [
           {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1309685?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Satchel of Potions",
+              "id": 1309685
             },
-            "value": 5,
-            "display": {
-              "display_string": "+5 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "BLOCK_RATING",
-              "name": "Block"
-            },
-            "value": 5,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+5 Block",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
+            "description": "Use: Reach into the bag and hope for the best. (10 Min Cooldown)"
           }
         ],
         "sell_price": {
-          "value": 2140,
+          "value": 2489,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "21",
-            "copper": "40"
+            "silver": "24",
+            "copper": "89"
           }
         },
-        "level": {
-          "value": 32,
-          "display_string": "Item Level 32"
-        },
+        "description": "Not every potion is meant for consumption.",
         "is_subclass_hidden": true
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3582?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6340?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3582
+          "id": 6340
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Armor +10",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273468?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Cloak - Minor Protection",
-              "id": 273468
-            },
-            "enchantment_id": 783,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Acidproof Cloak",
+        "name": "Fenrus' Hide",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3582?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6340?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3582
+          "id": 6340
         },
         "item_class": {
           "key": {
@@ -1711,9 +1719,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 16,
+          "value": 22,
           "display": {
-            "display_string": "16 Armor",
+            "display_string": "22 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1725,12 +1733,28 @@
         "stats": [
           {
             "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 4,
+            "display": {
+              "display_string": "+4 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 3,
+            "value": 6,
             "display": {
-              "display_string": "+3 Stamina",
+              "display_string": "+6 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1741,17 +1765,19 @@
           }
         ],
         "sell_price": {
-          "value": 474,
+          "value": 1215,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "4",
-            "copper": "74"
+            "silver": "12",
+            "copper": "15"
           }
         },
-        "level": {
-          "value": 18,
-          "display_string": "Item Level 18"
+        "requirements": {
+          "level": {
+            "value": 22,
+            "display_string": "Requires Level 22"
+          }
         },
         "transmog": {
           "item": {
@@ -1769,25 +1795,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3849?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/6323?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3849
+          "id": 6323
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Hardened Iron Shortsword",
+        "name": "Baron's Scepter",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3849?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6323?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3849
+          "id": 6323
         },
         "item_class": {
           "key": {
@@ -1798,32 +1825,32 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Sword",
-          "id": 7
+          "name": "Mace",
+          "id": 4
         },
         "inventory_type": {
-          "type": "WEAPON",
-          "name": "One-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "weapon": {
           "damage": {
-            "min_value": 21,
-            "max_value": 39,
-            "display_string": "21 - 39 Damage",
+            "min_value": 28,
+            "max_value": 52,
+            "display_string": "28 - 52 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1800,
-            "display_string": "Speed 1.80"
+            "value": 2400,
+            "display_string": "Speed 2.40"
           },
           "dps": {
             "value": 16.666666,
@@ -1833,12 +1860,28 @@
         "stats": [
           {
             "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 2,
+            "display": {
+              "display_string": "+2 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 5,
+            "value": 3,
             "display": {
-              "display_string": "+5 Stamina",
+              "display_string": "+3 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1848,24 +1891,32 @@
             }
           }
         ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1292142?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Benevolence",
+              "id": 1292142
+            },
+            "description": "Equip: Cause party members within 30 yds to regenerate 4 health every 5 sec."
+          }
+        ],
         "sell_price": {
-          "value": 5468,
+          "value": 3681,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "54",
-            "copper": "68"
+            "silver": "36",
+            "copper": "81"
           }
         },
         "requirements": {
           "level": {
-            "value": 27,
-            "display_string": "Requires Level 27"
+            "value": 21,
+            "display_string": "Requires Level 21"
           }
-        },
-        "level": {
-          "value": 32,
-          "display_string": "Item Level 32"
         },
         "transmog": {
           "item": {
@@ -1879,8 +1930,8 @@
           "item_modified_appearance_id": 161278
         },
         "durability": {
-          "value": 71,
-          "display_string": "Durability 71 / 75"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -2030,10 +2081,6 @@
             "copper": "36"
           }
         },
-        "level": {
-          "value": 29,
-          "display_string": "Item Level 29"
-        },
         "transmog": {
           "item": {
             "key": {
@@ -2046,8 +2093,8 @@
           "item_modified_appearance_id": 160906
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2142,13 +2189,9 @@
             "copper": "31"
           }
         },
-        "level": {
-          "value": 27,
-          "display_string": "Item Level 27"
-        },
         "durability": {
-          "value": 195,
-          "display_string": "Durability 195 / 200"
+          "value": 200,
+          "display_string": "Durability 200 / 200"
         }
       }
     ]
@@ -2183,6 +2226,22 @@
             "talents": [
               {
                 "talent": {
+                  "name": "Improved Bloodrage",
+                  "id": 135505
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Improved Bloodrage",
+                    "id": 12301
+                  },
+                  "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
+                  "cast_time": "Passive",
+                  "power_cost": null
+                },
+                "talent_rank": 2
+              },
+              {
+                "talent": {
                   "name": "Shield Specialization",
                   "id": 135507
                 },
@@ -2196,22 +2255,6 @@
                   "power_cost": null
                 },
                 "talent_rank": 5
-              },
-              {
-                "talent": {
-                  "name": "Anticipation",
-                  "id": 135506
-                },
-                "spell_tooltip": {
-                  "spell": {
-                    "name": "Anticipation",
-                    "id": 12297
-                  },
-                  "description": "Increases your Defense Skill by 8.",
-                  "cast_time": "Passive",
-                  "power_cost": null
-                },
-                "talent_rank": 2
               },
               {
                 "talent": {
@@ -2247,6 +2290,23 @@
               },
               {
                 "talent": {
+                  "name": "Last Stand",
+                  "id": 135501
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Last Stand",
+                    "id": 12975
+                  },
+                  "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
+                  "cast_time": "Instant",
+                  "power_cost": null,
+                  "cooldown": "3 min cooldown"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
                   "name": "Master of Defense",
                   "id": 135502
                 },
@@ -2279,22 +2339,6 @@
               },
               {
                 "talent": {
-                  "name": "Improved Sunder Armor",
-                  "id": 135499
-                },
-                "spell_tooltip": {
-                  "spell": {
-                    "name": "Improved Sunder Armor",
-                    "id": 12308
-                  },
-                  "description": "Reduces the Rage cost of your Sunder Armor ability by 1.",
-                  "cast_time": "Passive",
-                  "power_cost": null
-                },
-                "talent_rank": 1
-              },
-              {
-                "talent": {
                   "name": "Vanguard",
                   "id": 135497
                 },
@@ -2307,10 +2351,43 @@
                   "cast_time": "Passive"
                 },
                 "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Concussion Blow",
+                  "id": 135496
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Concussion Blow",
+                    "id": 12809
+                  },
+                  "description": "Stuns the target for 5 sec.",
+                  "cast_time": "Instant",
+                  "power_cost": "7 Rage",
+                  "range": "Melee Range",
+                  "cooldown": "45 sec cooldown"
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
+                  "name": "Focused Rage",
+                  "id": 135492
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Focused Rage",
+                    "id": 29787
+                  },
+                  "description": "Reduces the Rage cost of your offensive abilities by 3.",
+                  "cast_time": "Passive"
+                },
+                "talent_rank": 3
               }
             ],
             "specialization_name": "Protection",
-            "spent_points": 20
+            "spent_points": 24
           }
         ]
       }
@@ -2376,7 +2453,7 @@
         },
         "tiers": [
           {
-            "skill_points": 178,
+            "skill_points": 211,
             "max_skill_points": 225,
             "tier": {
               "name": "Mining",
@@ -2434,10 +2511,24 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2037?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Steel",
+                "id": 2037
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/3324?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Smelt Copper",
                 "id": 3324
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5387?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Mithril",
+                "id": 5387
               },
               {
                 "key": {
@@ -2460,7 +2551,7 @@
         },
         "tiers": [
           {
-            "skill_points": 160,
+            "skill_points": 185,
             "max_skill_points": 225,
             "tier": {
               "name": "Blacksmithing",
@@ -2504,6 +2595,20 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/7837?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Truesilver Rod",
+                "id": 7837
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5316?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Mithril Gauntlet",
+                "id": 5316
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1798?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Rough Weightstone",
@@ -2511,10 +2616,38 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1799?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Weightstone",
+                "id": 1799
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1800?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Coarse Weightstone",
+                "id": 1800
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1849?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Copper Broadsword",
+                "id": 1849
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1850?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Copper Battle Axe",
                 "id": 1850
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1851?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Thick War Axe",
+                "id": 1851
               },
               {
                 "key": {
@@ -2550,6 +2683,27 @@
                 },
                 "name": "Coarse Grinding Stone",
                 "id": 1861
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1862?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Shoulders",
+                "id": 1862
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1863?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silvered Bronze Shoulders",
+                "id": 1863
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1864?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silvered Bronze Boots",
+                "id": 1864
               },
               {
                 "key": {
@@ -2602,6 +2756,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1635?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Runed Copper Bracers",
+                "id": 1635
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1636?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Coarse Sharpening Stone",
@@ -2620,6 +2781,13 @@
                 },
                 "name": "Rough Bronze Leggings",
                 "id": 1639
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Cuirass",
+                "id": 1640
               },
               {
                 "key": {
@@ -2644,6 +2812,20 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1646?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Mace",
+                "id": 1646
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1651?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Axe",
+                "id": 1651
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1652?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Copper Shortsword",
@@ -2658,6 +2840,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4389?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Boots",
+                "id": 4389
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4390?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Silver Rod",
@@ -2665,10 +2854,38 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11183?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silver Skeleton Key",
+                "id": 11183
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11184?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Golden Skeleton Key",
+                "id": 11184
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4910?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Copper Dagger",
                 "id": 4910
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5312?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Solid Sharpening Stone",
+                "id": 5312
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5314?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Solid Grinding Stone",
+                "id": 5314
               },
               {
                 "key": {
@@ -2686,10 +2903,31 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4206?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Golden Scale Bracers",
+                "id": 4206
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4207?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Iron Shield Spike",
                 "id": 4207
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4208?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Iron Counterweight",
+                "id": 4208
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4285?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Copper Maul",
+                "id": 4285
               },
               {
                 "key": {
@@ -2704,6 +2942,41 @@
                 },
                 "name": "Gemmed Copper Boots",
                 "id": 54692
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54693?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Strange Copper Boots",
+                "id": 54693
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54694?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Glowing Copper Boots",
+                "id": 54694
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54707?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Protector's Chain Leggings",
+                "id": 54707
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54708?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Acolyte's Chain Leggings",
+                "id": 54708
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54710?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Veteran's Chain Helm",
+                "id": 54710
               },
               {
                 "key": {
@@ -2742,6 +3015,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54769?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sentinel's Belt",
+                "id": 54769
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/54212?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Copper Rod",
@@ -2770,13 +3050,27 @@
         },
         "tiers": [
           {
-            "skill_points": 150,
+            "skill_points": 225,
             "max_skill_points": 225,
             "tier": {
               "name": "Cooking",
               "id": 2939
             },
             "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2499?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Barbecued Buzzard Wing",
+                "id": 2499
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11873?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Headed Trout",
+                "id": 11873
+              },
               {
                 "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
@@ -2839,6 +3133,20 @@
                 },
                 "name": "Basic Campfire",
                 "id": 52640
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54502?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Twice-Spiced Raptor Slice",
+                "id": 54502
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54504?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Tasty Raptor Bites",
+                "id": 54504
               }
             ]
           }
@@ -2854,7 +3162,7 @@
         },
         "tiers": [
           {
-            "skill_points": 75,
+            "skill_points": 101,
             "max_skill_points": 150,
             "tier": {
               "name": "Fishing",
@@ -2889,7 +3197,7 @@
         },
         "tiers": [
           {
-            "skill_points": 181,
+            "skill_points": 215,
             "max_skill_points": 225,
             "tier": {
               "name": "First Aid",
@@ -2902,6 +3210,13 @@
                 },
                 "name": "Silk Bandage",
                 "id": 4414
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4415?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Silk Bandage",
+                "id": 4415
               },
               {
                 "key": {
@@ -2940,6 +3255,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5767?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mageweave Bandage",
+                "id": 5767
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/52641?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "First Aid Kit",
@@ -2968,6 +3290,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54194?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Greater Healing Potion",
+                "id": 54194
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/55743?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Woolen Tourniquet",
@@ -2979,6 +3308,13 @@
                 },
                 "name": "Simple Poultice",
                 "id": 55747
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/57024?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Toxin Study",
+                "id": 57024
               }
             ]
           }
@@ -2986,8 +3322,27 @@
       }
     ]
   },
+  "itemIcons": {
+    "3835": "https://render.worldofwarcraft.com/forever-us/icons/56/132605.jpg",
+    "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
+    "6323": "https://render.worldofwarcraft.com/forever-us/icons/56/133477.jpg",
+    "6340": "https://render.worldofwarcraft.com/forever-us/icons/56/134367.jpg",
+    "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
+    "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+    "6693": "https://render.worldofwarcraft.com/forever-us/icons/56/133722.jpg",
+    "7002": "https://render.worldofwarcraft.com/forever-us/icons/56/134948.jpg",
+    "7129": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
+    "7133": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
+    "250524": "https://render.worldofwarcraft.com/forever-us/icons/56/134668.jpg",
+    "250557": "https://render.worldofwarcraft.com/forever-us/icons/56/236895.jpg",
+    "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
+    "273842": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
+    "277204": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
+    "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
+    "281660": "https://render.worldofwarcraft.com/forever-us/icons/56/132330.jpg"
+  },
   "statistics": {
-    "health": 1981,
+    "health": 1988,
     "power": 100,
     "power_type": {
       "key": {
@@ -2997,115 +3352,115 @@
       "id": 1
     },
     "speed": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
     "strength": {
-      "base": 62,
-      "effective": 99
+      "base": 65,
+      "effective": 113
     },
     "agility": {
-      "base": 43,
-      "effective": 56
+      "base": 45,
+      "effective": 54
     },
     "intellect": {
       "base": 22,
       "effective": 22
     },
     "stamina": {
-      "base": 59,
-      "effective": 176
+      "base": 62,
+      "effective": 172
     },
     "melee_crit": {
-      "rating_bonus": 0.0,
-      "value": 5.2808003,
+      "rating_bonus": 0,
+      "value": 4.7822,
       "rating_normalized": 0
     },
     "melee_haste": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
     "mastery": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 96,
+    "bonus_armor": 216,
     "lifesteal": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
-    "versatility": 0.0,
-    "versatility_damage_done_bonus": 0.0,
-    "versatility_healing_done_bonus": 0.0,
-    "versatility_damage_taken_bonus": 0.0,
+    "versatility": 0,
+    "versatility_damage_done_bonus": 0,
+    "versatility_healing_done_bonus": 0,
+    "versatility_damage_taken_bonus": 0,
     "avoidance": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 277,
-    "main_hand_damage_min": 75.48572,
-    "main_hand_damage_max": 99.48572,
+    "attack_power": 311,
+    "main_hand_damage_min": 81.314285,
+    "main_hand_damage_max": 105.314285,
     "main_hand_speed": 2.4,
-    "main_hand_dps": 36.45238,
-    "off_hand_damage_min": 0.0,
-    "off_hand_damage_max": 0.0,
-    "off_hand_speed": 2.0,
-    "off_hand_dps": 0.0,
+    "main_hand_dps": 38.88095,
+    "off_hand_damage_min": 0,
+    "off_hand_damage_max": 0,
+    "off_hand_speed": 2,
+    "off_hand_dps": 0,
     "spell_power": 0,
     "spell_penetration": 0,
     "spell_crit": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
-    "mana_regen": 0.0,
-    "mana_regen_combat": 0.0,
+    "mana_regen": 0,
+    "mana_regen_combat": 0,
     "armor": {
-      "base": 96,
-      "effective": 2084
+      "base": 216,
+      "effective": 2250
     },
     "dodge": {
-      "rating_bonus": 0.0,
-      "value": 6.0407996,
+      "rating_bonus": 0,
+      "value": 5.3422,
       "rating_normalized": 0
     },
     "parry": {
-      "rating_bonus": 0.0,
-      "value": 5.7599998,
+      "rating_bonus": 0,
+      "value": 5.52,
       "rating_normalized": 0
     },
     "block": {
-      "rating_bonus": 1.0,
-      "value": 11.759999,
-      "rating_normalized": 5
+      "rating_bonus": 0,
+      "value": 10.5199995,
+      "rating_normalized": 0
     },
     "ranged_crit": {
-      "rating_bonus": 0.0,
-      "value": 4.9208,
+      "rating_bonus": 0,
+      "value": 4.3422,
       "rating_normalized": 0
     },
     "ranged_haste": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
     "spell_haste": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
+      "rating_bonus": 0,
+      "value": 0,
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 35,
-      "effective": 42
+      "base": 36,
+      "effective": 45
     },
     "defense": {
-      "base": 155,
-      "effective": 174
+      "base": 163,
+      "effective": 178
     },
     "fire_resistance": {
       "base": 0,
@@ -3127,51 +3482,33 @@
       "base": 5,
       "effective": 5
     },
-    "movement_speed": 100.0,
-    "ranged_attack_power": 129,
-    "ranged_damage_min": 35.428574,
-    "ranged_damage_max": 51.428574,
-    "expertise": 0.0,
-    "off_hand_expertise": 0.0,
-    "armor_penetration": 0.0,
+    "movement_speed": 100,
+    "ranged_attack_power": 127,
+    "ranged_damage_min": 35.14286,
+    "ranged_damage_max": 51.14286,
+    "expertise": 0,
+    "off_hand_expertise": 0,
+    "armor_penetration": 0,
     "spell_healing": 0,
     "melee_hit": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
-      "rating_normalized": 0
+      "rating_bonus": 0.4,
+      "value": 0.4,
+      "rating_normalized": 4
     },
     "off_hand_hit": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
-      "rating_normalized": 0
+      "rating_bonus": 0.4,
+      "value": 0.4,
+      "rating_normalized": 4
     },
     "ranged_hit": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
-      "rating_normalized": 0
+      "rating_bonus": 0.4,
+      "value": 0.4,
+      "rating_normalized": 4
     },
     "spell_hit": {
-      "rating_bonus": 0.0,
-      "value": 0.0,
-      "rating_normalized": 0
+      "rating_bonus": 0.4,
+      "value": 0.4,
+      "rating_normalized": 4
     }
-  },
-  "itemIcons": {
-    "3582": "https://render.worldofwarcraft.com/forever-us/icons/56/133753.jpg",
-    "3849": "https://render.worldofwarcraft.com/forever-us/icons/56/135321.jpg",
-    "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
-    "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
-    "7002": "https://render.worldofwarcraft.com/forever-us/icons/56/134948.jpg",
-    "7129": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg",
-    "7133": "https://render.worldofwarcraft.com/forever-us/icons/56/132629.jpg",
-    "13127": "https://render.worldofwarcraft.com/forever-us/icons/56/133126.jpg",
-    "13131": "https://render.worldofwarcraft.com/forever-us/icons/56/135049.jpg",
-    "15517": "https://render.worldofwarcraft.com/forever-us/icons/56/132615.jpg",
-    "250514": "https://render.worldofwarcraft.com/forever-us/icons/56/132504.jpg",
-    "250524": "https://render.worldofwarcraft.com/forever-us/icons/56/134668.jpg",
-    "273842": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
-    "274078": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg",
-    "277204": "https://render.worldofwarcraft.com/forever-us/icons/56/133288.jpg",
-    "281660": "https://render.worldofwarcraft.com/forever-us/icons/56/132330.jpg"
   }
 }

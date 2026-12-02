@@ -2,7 +2,7 @@
 // Data lives in src/data/guild/{game}/ (config.json, events.json, plans/*.json,
 // optional blizzard-media.json). Add a folder to add a game; pages pick it up.
 
-import { memberSlug, visibleMembers, wowCharacterSlug, wowCharacters } from '../data/members';
+import { everquestCharacters, memberSlug, visibleMembers, wowCharacterSlug, wowCharacters } from '../data/members';
 import { characterDisplayName, loadSnapshot, wowHref } from './characters';
 
 export interface GuildRole { id: string; label: string; color: string; icon: 'shield' | 'cross' | 'sword' | string }
@@ -151,24 +151,42 @@ export function planHref(config: GuildConfig, plan: GuildPlan | string): string 
 
 /** Characters the template can assign. Hidden members are never included. */
 export function guildRoster(config: GuildConfig): RosterEntry[] {
-  if (config.rosterSource !== 'wowForever') return [];
-  return visibleMembers().flatMap((member) =>
-    wowCharacters(member).map((character) => {
-      const ms = memberSlug(member);
-      const cs = wowCharacterSlug(character);
-      const snap = loadSnapshot(ms, cs);
-      const className = snap?.profile?.character_class?.name;
-      const classId = config.classes.find((c) => c.name === className)?.id;
-      return {
-        key: `${ms}/${cs}`,
-        name: characterDisplayName(character, snap),
-        classId,
-        level: snap?.profile?.level,
-        member: member.handle,
-        href: wowHref(member, character),
-      };
-    }),
-  );
+  if (config.rosterSource === 'wowForever') {
+    return visibleMembers().flatMap((member) =>
+      wowCharacters(member).map((character) => {
+        const ms = memberSlug(member);
+        const cs = wowCharacterSlug(character);
+        const snap = loadSnapshot(ms, cs);
+        const className = snap?.profile?.character_class?.name;
+        const classId = config.classes.find((c) => c.name === className)?.id;
+        return {
+          key: `${ms}/${cs}`,
+          name: characterDisplayName(character, snap),
+          classId,
+          level: snap?.profile?.level,
+          member: member.handle,
+          href: wowHref(member, character),
+        };
+      }),
+    );
+  }
+  if (config.rosterSource === 'everquest') {
+    return visibleMembers().flatMap((member) =>
+      everquestCharacters(member).map((character) => {
+        const classId = character.class
+          ? config.classes.find((c) => c.name.toLowerCase() === character.class!.toLowerCase())?.id
+          : undefined;
+        return {
+          key: `${memberSlug(member)}/${character.name.toLowerCase()}`,
+          name: character.name,
+          classId,
+          level: character.level,
+          member: member.handle,
+        };
+      }),
+    );
+  }
+  return [];
 }
 
 export function resolveSlot(config: GuildConfig, roster: RosterEntry[], slot: PlanSlot): ResolvedSlot {

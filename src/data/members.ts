@@ -13,7 +13,7 @@ export type DiscordStatus = 'online' | 'idle' | 'dnd' | 'offline' | 'unknown';
  * Gaming positions used to section the /members/ roster, in display order.
  * Edit this list to add or rename roles; empty sections are not rendered.
  */
-export const MEMBER_POSITIONS = ['Executives', 'Directors', 'Members'] as const;
+export const MEMBER_POSITIONS = ['Leaders', 'Executives', 'Directors', 'Members'] as const;
 export type MemberPosition = (typeof MEMBER_POSITIONS)[number];
 export const DEFAULT_MEMBER_POSITION: MemberPosition = 'Members';
 
@@ -78,18 +78,27 @@ export interface Member {
 
 export const MEMBERS: Member[] = [
   {
+    handle: 'zTOPMULLETz',
+    slug: 'ztopmulletz',
+    mark: 'ZM',
+    position: 'Leaders',
+    discordStatus: 'unknown',
+    wowForever: [{ name: 'Buster', surname: 'Skulls', region: 'us' }],
+  },
+  {
     handle: 'zTOPN0TCHz',
-    hidden: true,
+    slug: 'ztopn0tchz',
+    mark: 'ZN',
+    position: 'Leaders',
     discordStatus: 'unknown',
     wowForever: [{ name: 'Vhexz', surname: 'Warfarin', region: 'us' }],
   },
   {
-    handle: 'zTOPMULLETz',
-    slug: 'ztopmulletz',
-    mark: 'ZM',
-    position: 'Members',
+    handle: 'zTOPSTOCKz',
+    slug: 'ztopstockz',
+    mark: 'ZS',
+    position: 'Leaders',
     discordStatus: 'unknown',
-    wowForever: [{ name: 'Buster', surname: 'Skulls', region: 'us' }],
   },
 ];
 
@@ -149,6 +158,11 @@ export function visibleMembersByPosition(): Array<{ position: MemberPosition; me
     const members = visible.filter((m) => memberPosition(m) === position);
     return members.length ? [{ position, members }] : [];
   });
+}
+
+
+export function isLeader(member: Member): boolean {
+  return memberPosition(member) === 'Leaders';
 }
 
 export function findMember(slug: string): Member | undefined {

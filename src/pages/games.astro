@@ -4,7 +4,7 @@ import GameLogo from '../components/GameLogo.astro';
 import DiscordButton from '../components/DiscordButton.astro';
 import { GAMES, GAMES_TRADEMARK_NOTICE } from '../data/games';
 ---
-<BaseLayout title="Games | Top-Notch Gaming" description="The games Top-Notch Gaming plays, with clan and guild info coming soon.">
+<BaseLayout title="Games | Top-Notch Gaming" description="The games Top-Notch Gaming plays, with clan and guild info for the games we play.">
 
     <section class="relative overflow-hidden">
       <div class="tng-grid absolute inset-0 pointer-events-none" aria-hidden="true"></div>
@@ -15,7 +15,7 @@ import { GAMES, GAMES_TRADEMARK_NOTICE } from '../data/games';
           <span class="text-[#c20e0e]">WE PLAY</span>
         </h1>
         <p class="text-zinc-400 text-sm md:text-base normal-case max-w-2xl font-normal leading-relaxed">
-          Where you'll find Top-Notch Gaming in-game. Clan and guild details for each game are on the way.
+          Where you'll find Top-Notch Gaming in-game. Clan and guild details for each game.
         </p>
       </div>
     </section>
@@ -41,7 +41,7 @@ import { GAMES, GAMES_TRADEMARK_NOTICE } from '../data/games';
                   <div class="text-lg font-black text-[#e4e4e7]">{g.guild.name}</div>
                   {g.guild.server && <div class="text-xs text-zinc-400 mt-1">{g.guild.server}</div>}
                   {g.guild.details && <p class="text-zinc-400 text-sm normal-case mt-2">{g.guild.details}</p>}
-                  {g.guild.url && <a href={g.guild.url} target="_blank" rel="noopener noreferrer" class="inline-block mt-4 text-xs font-black text-[#c20e0e] hover:text-white transition">MORE INFO →</a>}
+                  {g.guild.url && <a href={g.guild.url} target={g.guild.url.startsWith('http') ? '_blank' : undefined} rel={g.guild.url.startsWith('http') ? 'noopener noreferrer' : undefined} class="inline-block mt-4 text-xs font-black text-[#c20e0e] hover:text-white transition">MORE INFO →</a>}
                 </div>
               ) : (
                 <div class="border border-dashed border-[#27272a] bg-black/40 px-4 py-4 flex flex-col sm:flex-row sm:items-center justify-between gap-2 sm:gap-4" data-guild-placeholder>
