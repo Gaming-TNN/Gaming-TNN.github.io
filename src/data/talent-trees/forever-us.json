@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T04:31:03.006Z",
+  "fetchedAt": "2026-12-02T04:46:03.252Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3851,8 +3851,7 @@
                   "description": "Reduces the chance for your attacks to be Dodged or Parried by 2%.",
                   "spellId": 30919
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg"
+              ]
             },
             {
               "id": 105730,
@@ -3880,8 +3879,7 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%.",
                   "spellId": 18427
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 113635,
@@ -3904,8 +3902,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 50%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -9758,8 +9755,7 @@
                   "description": "Increases your chance to hit with off-hand attacks by 10%.",
                   "spellId": 1323963
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236309.jpg"
+              ]
             },
             {
               "id": 105935,
@@ -9777,8 +9773,7 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
+              ]
             },
             {
               "id": 105934,
@@ -9808,8 +9803,7 @@
                   "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
                   "spellId": 16487
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105931,
@@ -12827,8 +12821,7 @@
                   "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 20% and reduces the cooldown of your Grounding Totem by 2 sec.",
                   "spellId": 16258
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136098.jpg"
+              ]
             },
             {
               "id": 104755,
