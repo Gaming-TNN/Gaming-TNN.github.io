@@ -3,6 +3,7 @@
 // announced/upcoming content. Boss lists come from the sources linked on each card.
 import BaseLayout from '../../../../layouts/BaseLayout.astro';
 import { type GuildInstance, bossLabel, bossMap, guildGames, guildHref, guildMedia } from '../../../../lib/guild';
+import GuildSectionFilter from '../../../../components/guild/GuildSectionFilter.astro';
 
 export function getStaticPaths() {
   return guildGames().map((config) => ({ params: { game: config.slug }, props: { config } }));
@@ -35,12 +36,11 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
     <p class="text-zinc-400 text-sm normal-case tracking-normal mt-3 mb-4 max-w-3xl leading-relaxed">
       {live.filter((i) => i.type !== 'raid').length} dungeons and {live.filter((i) => i.type === 'raid').length} raids, plus {sections[2].items.length} announced entries. Level ranges are from the in-game group finder as reported by Wowhead. Upcoming entries show <span class="text-[#ffd100]">Bosses TBA</span> until Blizzard publishes them.
     </p>
-    <nav class="flex flex-wrap gap-2 mb-12" aria-label="Sections">
-      {sections.map((s) => <a href={`#${s.id}`} class="text-[10px] font-black tracking-widest px-3 py-1.5 border border-[#27272a] text-zinc-300 hover:text-white hover:border-[#c20e0e]">{s.title} ({s.items.length})</a>)}
-    </nav>
+    <div data-section-filter-root>
+    <GuildSectionFilter sections={sections.map((s) => ({ id: s.id, title: s.title, count: s.items.length }))} defaultId="raids" />
 
     {sections.map((section) => (
-      <section id={section.id} class="mb-16 scroll-mt-28" aria-labelledby={`${section.id}-h`}>
+      <section data-section-panel={section.id} class="mb-16" aria-labelledby={`${section.id}-h`}>
         <h2 id={`${section.id}-h`} class="text-xs font-black tracking-widest text-[#c20e0e] mb-6">{section.title}</h2>
         <ul class="grid md:grid-cols-2 xl:grid-cols-3 gap-4 m-0 p-0 list-none">
           {section.items.map((inst) => {
@@ -85,6 +85,7 @@ const host = (u: string) => { try { return new URL(u).hostname.replace(/^www\./,
         </ul>
       </section>
     ))}
+    </div>
     <p class="text-[10px] text-zinc-600 normal-case tracking-normal mt-6 mb-0 max-w-3xl leading-relaxed">
       Instance artwork (classic instances only) from the Blizzard Game Data API journal (static-us). No top-down maps are published for WoW: Forever, so boss maps use a labeled placeholder grid; see CREDITS.md in the site repository. World of Warcraft is a trademark of Blizzard Entertainment, Inc.
     </p>
