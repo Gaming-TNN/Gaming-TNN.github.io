@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T21:01:11.730Z",
+  "fetchedAt": "2026-12-02T21:15:59.095Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4387,8 +4387,7 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
+              ]
             },
             {
               "id": 105747,
@@ -4411,8 +4410,7 @@
                   "description": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 4%.",
                   "spellId": 30894
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132089.jpg"
+              ]
             },
             {
               "id": 105746,
@@ -4432,8 +4430,7 @@
                   "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
                   "spellId": 14185
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136121.jpg"
+              ]
             },
             {
               "id": 105748,
@@ -4711,7 +4708,8 @@
                   "description": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 11213
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
             },
             {
               "id": 105809,
@@ -4734,7 +4732,8 @@
                   "description": "Gives your Arcane Blast spell a 40% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 20% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec.",
                   "spellId": 400588
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236221.jpg"
             },
             {
               "id": 105808,
@@ -4757,7 +4756,8 @@
                   "description": "Increases the range of your Arcane spells by 6 yards.",
                   "spellId": 11247
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/6035311.jpg"
             },
             {
               "id": 105807,
@@ -7375,8 +7375,7 @@
                   "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
                   "spellId": 1326159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg"
+              ]
             },
             {
               "id": 105820,
@@ -7396,8 +7395,7 @@
                   "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
                   "spellId": 15286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
+              ]
             },
             {
               "id": 105821,
@@ -7695,7 +7693,8 @@
                   "description": "Increases the range of your Affliction spells by 20%.",
                   "spellId": 18218
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136127.jpg"
             },
             {
               "id": 105922,
@@ -7718,7 +7717,8 @@
                   "description": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 100% for 10 sec and allows 100% of normal Mana regeneration to continue while casting.",
                   "spellId": 437032
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132851.jpg"
             },
             {
               "id": 105920,
@@ -7746,7 +7746,8 @@
                   "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 20%.",
                   "spellId": 403511
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136163.jpg"
             },
             {
               "id": 105919,
@@ -10377,8 +10378,7 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
+              ]
             },
             {
               "id": 110856,
@@ -10707,7 +10707,8 @@
                   "description": "Increases the Health and Armor of your pets by 15%.",
                   "spellId": 19583
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
             },
             {
               "id": 104975,
@@ -10730,7 +10731,8 @@
                   "description": "Increases all damage you and your pet deal by 2% while your pet is active.",
                   "spellId": 1223755
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135539.jpg"
             },
             {
               "id": 104974,
@@ -10758,7 +10760,8 @@
                   "description": "Increases the Dodge bonus of your Aspect of the Monkey by 6%. Additionally, your pet gains 50% of the effect of your Aspect of the Monkey ability.",
                   "spellId": 19549
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132159.jpg"
             },
             {
               "id": 104972,
@@ -13396,8 +13399,7 @@
                   "description": "Reduces the Mana cost of your totems and any spells that summon or move them by 25%.",
                   "spellId": 16173
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
+              ]
             },
             {
               "id": 104737,
@@ -13420,8 +13422,7 @@
                   "description": "Reduces the cooldown of your Reincarnation spell by 20 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 20%.",
                   "spellId": 16184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
+              ]
             },
             {
               "id": 104731,
