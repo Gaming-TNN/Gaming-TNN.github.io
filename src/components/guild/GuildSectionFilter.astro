@@ -1,0 +1,109 @@
+---
+// Generic section filter (All / Raids / Dungeons / …). One section is shown at a time;
+// the URL query is updated without scrolling so the view can be shared. Without JS,
+// every section stays visible. Reuse on any guild instances page (WoW, EverQuest, …).
+interface Section {
+  id: string;
+  title: string;
+  count: number;
+}
+interface Props {
+  sections: Section[];
+  /** Shown when the URL has no view param. */
+  defaultId?: string;
+  allLabel?: string;
+  param?: string;
+  ariaLabel?: string;
+}
+const {
+  sections,
+  defaultId = 'raids',
+  allLabel = 'ALL',
+  param = 'view',
+  ariaLabel = 'Filter instances',
+} = Astro.props;
+const allCount = sections.reduce((n, s) => n + s.count, 0);
+const btn =
+  'text-[10px] font-black tracking-widest px-3 py-1.5 border transition focus:outline-none focus-visible:ring-2 focus-visible:ring-[#c20e0e] focus-visible:ring-offset-2 focus-visible:ring-offset-black';
+const idle = 'border-[#27272a] text-zinc-300 hover:text-white hover:border-[#c20e0e]';
+---
+<div class="flex flex-wrap gap-2 mb-12" role="group" aria-label={ariaLabel} data-section-filter data-default={defaultId} data-param={param}>
+  <button type="button" class={`${btn} ${idle}`} data-section-btn="all" aria-pressed="false">
+    {allLabel} ({allCount})
+  </button>
+  {sections.map((s) => (
+    <button type="button" class={`${btn} ${idle}`} data-section-btn={s.id} aria-pressed="false">
+      {s.title} ({s.count})
+    </button>
+  ))}
+</div>
+
+<script>
+  const idleClass = ['border-[#27272a]', 'text-zinc-300', 'hover:text-white', 'hover:border-[#c20e0e]'];
+
+  function idsIn(root: HTMLElement): string[] {
+    return [...root.querySelectorAll<HTMLElement>('[data-section-btn]')].map((b) => b.dataset.sectionBtn!).filter(Boolean);
+  }
+
+  function readView(root: HTMLElement): string {
+    const param = root.dataset.param || 'view';
+    const allowed = new Set(['all', ...idsIn(root)]);
+    const fromQuery = new URL(location.href).searchParams.get(param);
+    if (fromQuery && allowed.has(fromQuery)) return fromQuery;
+    const hash = location.hash.replace(/^#/, '');
+    if (hash && allowed.has(hash)) return hash;
+    return root.dataset.default || 'raids';
+  }
+
+  function apply(root: HTMLElement, view: string, writeUrl: boolean) {
+    const allowed = new Set(['all', ...idsIn(root)]);
+    if (!allowed.has(view)) view = root.dataset.default || 'raids';
+    root.querySelectorAll<HTMLButtonElement>('[data-section-btn]').forEach((btn) => {
+      const on = btn.dataset.sectionBtn === view;
+      btn.setAttribute('aria-pressed', String(on));
+      btn.classList.toggle('bg-[#c20e0e]', on);
+      btn.classList.toggle('hover:bg-[#9e0b0b]', on);
+      btn.classList.toggle('text-white', on);
+      btn.classList.toggle('border-[#d30000]', on);
+      idleClass.forEach((c) => btn.classList.toggle(c, !on));
+    });
+    const scope = root.closest('[data-section-filter-root]') ?? document;
+    scope.querySelectorAll<HTMLElement>('[data-section-panel]').forEach((panel) => {
+      const id = panel.dataset.sectionPanel;
+      panel.hidden = view !== 'all' && id !== view;
+    });
+    if (!writeUrl) return;
+    const url = new URL(location.href);
+    url.searchParams.set(root.dataset.param || 'view', view);
+    url.hash = '';
+    if (`${url.pathname}${url.search}` !== `${location.pathname}${location.search}` || location.hash) {
+      history.replaceState(null, '', url);
+    }
+  }
+
+  function bind(root: HTMLElement) {
+    apply(root, readView(root), Boolean(new URL(location.href).searchParams.get(root.dataset.param || 'view') || location.hash));
+    root.addEventListener('click', (ev) => {
+      const btn = (ev.target as HTMLElement).closest<HTMLElement>('[data-section-btn]');
+      if (!btn || !root.contains(btn)) return;
+      apply(root, btn.dataset.sectionBtn || 'all', true);
+    });
+    root.addEventListener('keydown', (ev) => {
+      const buttons = [...root.querySelectorAll<HTMLButtonElement>('[data-section-btn]')];
+      const i = buttons.indexOf(document.activeElement as HTMLButtonElement);
+      if (i < 0) return;
+      let next = -1;
+      if (ev.key === 'ArrowRight' || ev.key === 'ArrowDown') next = (i + 1) % buttons.length;
+      if (ev.key === 'ArrowLeft' || ev.key === 'ArrowUp') next = (i - 1 + buttons.length) % buttons.length;
+      if (ev.key === 'Home') next = 0;
+      if (ev.key === 'End') next = buttons.length - 1;
+      if (next < 0) return;
+      ev.preventDefault();
+      buttons[next].focus();
+      apply(root, buttons[next].dataset.sectionBtn || 'all', true);
+    });
+    window.addEventListener('popstate', () => apply(root, readView(root), false));
+  }
+
+  document.querySelectorAll<HTMLElement>('[data-section-filter]').forEach(bind);
+</script>
