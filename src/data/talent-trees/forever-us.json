@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T18:32:09.051Z",
+  "fetchedAt": "2026-12-02T18:46:02.469Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3220,8 +3220,7 @@
                   "description": "Increases your maximum Energy by 10.",
                   "spellId": 14983
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136023.jpg"
+              ]
             },
             {
               "id": 105718,
@@ -3239,8 +3238,7 @@
                   "description": "Increases the duration of your Rupture ability by 6 sec and your Garrote ability by 9 sec.",
                   "spellId": 1329256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132302.jpg"
+              ]
             },
             {
               "id": 105716,
@@ -3265,8 +3263,7 @@
                   "description": "Increases the critical strike damage bonus of your Sinister Strike, Gouge, Backstab, Mutilate, Ghostly Strike, and Hemorrhage abilities by 20%.",
                   "spellId": 14128
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132109.jpg"
+              ]
             },
             {
               "id": 105714,
@@ -5376,7 +5373,8 @@
                   "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
                   "spellId": 400624
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135809.jpg"
             },
             {
               "id": 105785,
@@ -5404,7 +5402,8 @@
                   "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
                   "spellId": 29074
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg"
             },
             {
               "id": 105784,
@@ -5434,7 +5433,8 @@
                   "description": "Increases the critical strike chance of your Fire spells by 6%.",
                   "spellId": 11115
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg"
             },
             {
               "id": 105783,
@@ -8368,7 +8368,8 @@
                   "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
                   "spellId": 18709
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg"
             },
             {
               "id": 105897,
@@ -8391,7 +8392,8 @@
                   "description": "Reduces the cooldown of your Soul Fire spell by 90%. When you cast Shadow Bolt or Searing Pain on an enemy below 35% health, they deal 6% increased damage, and for the next 10 sec your Soul Fire spell has its cast time reduced by 40% and costs no Soul Shards.",
                   "spellId": 440870
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg"
             },
             {
               "id": 105895,
@@ -8411,7 +8413,8 @@
                   "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
                   "spellId": 18708
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg"
             },
             {
               "id": 105896,
