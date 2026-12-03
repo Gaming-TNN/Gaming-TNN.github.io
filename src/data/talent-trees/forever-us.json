@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-02T23:46:08.817Z",
+  "fetchedAt": "2026-12-03T00:00:57.443Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3422,8 +3422,7 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
+              ]
             },
             {
               "id": 105711,
@@ -3446,8 +3445,7 @@
                   "description": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
                   "spellId": 14174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132298.jpg"
+              ]
             },
             {
               "id": 105710,
@@ -3475,8 +3473,7 @@
                   "description": "Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point.",
                   "spellId": 14186
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
+              ]
             },
             {
               "id": 105709,
@@ -12264,8 +12261,7 @@
                   "description": "Reduces the mana cost of your Shock, Lightning Bolt, and Chain Lightning spells by 10%.",
                   "spellId": 16039
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg"
+              ]
             },
             {
               "id": 104772,
@@ -12303,8 +12299,7 @@
                   "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
                   "spellId": 16035
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136026.jpg"
+              ]
             },
             {
               "id": 104769,
