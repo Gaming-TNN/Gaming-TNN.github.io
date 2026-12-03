@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T03:00:54.066Z",
+  "fetchedAt": "2026-12-03T03:15:48.891Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796183495000,
+    "last_login_timestamp": 1796267167000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -2048,19 +2048,19 @@
     "assets": [
       {
         "key": "main-raw",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/204/51567564-main-raw.png"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6931/204/51567564-main-raw.png"
       },
       {
         "key": "main-sd-raw",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/204/51567564-main-sd-raw.png"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6931/204/51567564-main-sd-raw.png"
       },
       {
         "key": "avatar",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/204/51567564-avatar.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6931/204/51567564-avatar.jpg"
       },
       {
         "key": "avatar-sd",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/204/51567564-avatar-sd.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6931/204/51567564-avatar-sd.jpg"
       }
     ]
   },
