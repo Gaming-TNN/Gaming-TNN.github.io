@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T05:00:48.521Z",
+  "fetchedAt": "2026-12-03T05:15:48.393Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -35,8 +35,8 @@
       "name": "Shaman",
       "id": 7
     },
-    "level": 37,
-    "experience": 38481,
+    "level": 38,
+    "experience": 2248,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796267167000,
+    "last_login_timestamp": 1796274751000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -218,8 +218,8 @@
           }
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -474,8 +474,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -671,8 +671,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 95"
+          "value": 95,
+          "display_string": "Durability 95 / 95"
         }
       },
       {
@@ -814,8 +814,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -929,8 +929,8 @@
           }
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1052,8 +1052,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1167,8 +1167,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1585,21 +1585,6 @@
         },
         "enchantments": [
           {
-            "display_string": "Weighted +6",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Solid Weightstone",
-              "id": 7965
-            },
-            "enchantment_id": 484,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          },
-          {
             "display_string": "Windfury 1",
             "enchantment_id": 283,
             "enchantment_slot": {
@@ -1692,8 +1677,8 @@
           }
         },
         "durability": {
-          "value": 95,
-          "display_string": "Durability 95 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1912,7 +1897,7 @@
                   },
                   "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
                   "cast_time": "Instant",
-                  "power_cost": "71 Mana",
+                  "power_cost": "74 Mana",
                   "range": "Melee Range",
                   "cooldown": "8 sec cooldown"
                 },
@@ -2017,14 +2002,14 @@
                     "name": "Tidal Focus",
                     "id": 16179
                   },
-                  "description": "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 2%.",
+                  "description": "Reduces the Mana cost of your healing spells by 3% and improves your chance to hit by 3%.",
                   "cast_time": "Passive"
                 },
-                "talent_rank": 2
+                "talent_rank": 3
               }
             ],
             "specialization_name": "Restoration",
-            "spent_points": 2
+            "spent_points": 3
           }
         ]
       }
@@ -2321,7 +2306,7 @@
         },
         "tiers": [
           {
-            "skill_points": 236,
+            "skill_points": 241,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2641,8 +2626,8 @@
     "281673": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg"
   },
   "statistics": {
-    "health": 1785,
-    "power": 2123,
+    "health": 1834,
+    "power": 2172,
     "power_type": {
       "key": {
         "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
@@ -2656,24 +2641,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 59,
-      "effective": 130
+      "base": 60,
+      "effective": 131
     },
     "agility": {
       "base": 34,
       "effective": 50
     },
     "intellect": {
-      "base": 52,
-      "effective": 101
+      "base": 53,
+      "effective": 102
     },
     "stamina": {
-      "base": 61,
-      "effective": 105
+      "base": 63,
+      "effective": 107
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 10.455,
+      "value": 10.25,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2701,23 +2686,23 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 415,
-    "main_hand_damage_min": 164,
-    "main_hand_damage_max": 202,
+    "attack_power": 420,
+    "main_hand_damage_min": 159,
+    "main_hand_damage_max": 197,
     "main_hand_speed": 2.8,
-    "main_hand_dps": 65.35715,
-    "off_hand_damage_min": 30.14286,
-    "off_hand_damage_max": 30.14286,
+    "main_hand_dps": 63.57143,
+    "off_hand_damage_min": 30.500004,
+    "off_hand_damage_max": 30.500004,
     "off_hand_speed": 2,
-    "off_hand_dps": 15.07143,
+    "off_hand_dps": 15.250002,
     "spell_power": 37,
     "spell_penetration": 0,
     "spell_crit": {
       "rating_bonus": 0,
-      "value": 10.1987,
+      "value": 10.1356,
       "rating_normalized": 0
     },
-    "mana_regen": 74,
+    "mana_regen": 75,
     "mana_regen_combat": 0,
     "armor": {
       "base": 24,
@@ -2725,22 +2710,22 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.335,
+      "value": 5.1300006,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.8,
+      "value": 4.6800003,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.8,
+      "value": 4.6800003,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 5.055,
+      "value": 4.9999995,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -2754,12 +2739,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 65,
-      "effective": 69
+      "base": 67,
+      "effective": 71
     },
     "defense": {
-      "base": 180,
-      "effective": 180
+      "base": 182,
+      "effective": 182
     },
     "fire_resistance": {
       "base": 0,
@@ -2791,22 +2776,22 @@
     "spell_healing": 37,
     "melee_hit": {
       "rating_bonus": 0,
-      "value": 2,
+      "value": 3,
       "rating_normalized": 0
     },
     "off_hand_hit": {
       "rating_bonus": 0,
-      "value": 2,
+      "value": 3,
       "rating_normalized": 0
     },
     "ranged_hit": {
       "rating_bonus": 0,
-      "value": 2,
+      "value": 3,
       "rating_normalized": 0
     },
     "spell_hit": {
       "rating_bonus": 0,
-      "value": 2,
+      "value": 3,
       "rating_normalized": 0
     }
   }
