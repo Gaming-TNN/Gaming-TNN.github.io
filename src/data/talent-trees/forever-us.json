@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T21:46:09.123Z",
+  "fetchedAt": "2026-12-03T22:01:00.544Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6303,8 +6303,7 @@
                   "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
                   "spellId": 14751
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg"
+              ]
             },
             {
               "id": 105846,
@@ -9277,8 +9276,7 @@
                   "description": "Increases the critical strike chance of your Overpower ability by 50%.",
                   "spellId": 12290
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135275.jpg"
+              ]
             },
             {
               "id": 105951,
@@ -12303,8 +12301,7 @@
                   "description": "Increases the damage done by your Lightning Bolt, Chain Lightning, and Earth Shock spells by 5%.",
                   "spellId": 16035
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136026.jpg"
+              ]
             },
             {
               "id": 104769,
@@ -12332,8 +12329,7 @@
                   "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec.",
                   "spellId": 30160
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135791.jpg"
+              ]
             },
             {
               "id": 104767,
@@ -12371,8 +12367,7 @@
                   "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
                   "spellId": 16040
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 104771,
