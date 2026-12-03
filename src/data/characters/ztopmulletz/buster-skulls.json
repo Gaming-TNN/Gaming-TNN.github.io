@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T00:30:52.890Z",
+  "fetchedAt": "2026-12-03T00:45:50.909Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796193797000,
+    "last_login_timestamp": 1796258223000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -2463,19 +2463,19 @@
     "assets": [
       {
         "key": "main-raw",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/213/56238037-main-raw.png"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6794/213/56238037-main-raw.png"
       },
       {
         "key": "main-sd-raw",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/213/56238037-main-sd-raw.png"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6794/213/56238037-main-sd-raw.png"
       },
       {
         "key": "avatar",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/213/56238037-avatar.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6794/213/56238037-avatar.jpg"
       },
       {
         "key": "avatar-sd",
-        "value": "https://render.worldofwarcraft.com/forever-us/character/213/56238037-avatar-sd.jpg"
+        "value": "https://render.worldofwarcraft.com/forever-us/character/6794/213/56238037-avatar-sd.jpg"
       }
     ]
   },
@@ -3214,7 +3214,7 @@
         },
         "tiers": [
           {
-            "skill_points": 101,
+            "skill_points": 116,
             "max_skill_points": 150,
             "tier": {
               "name": "Fishing",
