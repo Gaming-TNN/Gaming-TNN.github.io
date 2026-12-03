@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T20:16:13.314Z",
+  "fetchedAt": "2026-12-03T20:31:08.831Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3446,7 +3446,8 @@
                   "description": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
                   "spellId": 14174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132298.jpg"
             },
             {
               "id": 105710,
@@ -3474,7 +3475,8 @@
                   "description": "Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point.",
                   "spellId": 14186
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
             },
             {
               "id": 105709,
@@ -3494,7 +3496,8 @@
                   "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236270.jpg"
             }
           ]
         },
@@ -9295,7 +9298,8 @@
                   "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
                   "spellId": 12296
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135881.jpg"
             },
             {
               "id": 105950,
@@ -9327,7 +9331,8 @@
                   "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec.",
                   "spellId": 12834
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
             },
             {
               "id": 105949,
@@ -9345,7 +9350,8 @@
                   "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
                   "spellId": 1310222
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135124.jpg"
             },
             {
               "id": 105948,
@@ -12396,7 +12402,8 @@
                   "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.50 sec.",
                   "spellId": 16578
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135990.jpg"
             },
             {
               "id": 104770,
@@ -12424,7 +12431,8 @@
                   "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
                   "spellId": 16038
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
             },
             {
               "id": 104768,
@@ -12442,7 +12450,8 @@
                   "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 16164
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
             },
             {
               "id": 104765,
