@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-03T15:16:06.358Z",
+  "fetchedAt": "2026-12-03T15:31:09.046Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6551,7 +6551,8 @@
                   "description": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135939.jpg"
             }
           ]
         },
@@ -6589,7 +6590,8 @@
                   "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 14913
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg"
             },
             {
               "id": 105866,
@@ -12549,7 +12551,8 @@
                   "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
                   "spellId": 1222988
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
             },
             {
               "id": 104761,
@@ -12572,7 +12575,8 @@
                   "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
                   "spellId": 28999
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136099.jpg"
             },
             {
               "id": 104760,
