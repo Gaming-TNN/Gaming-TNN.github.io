@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T16:45:58.554Z",
+  "fetchedAt": "2026-12-04T17:01:12.474Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5646,8 +5646,7 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
+              ]
             },
             {
               "id": 105774,
@@ -5675,8 +5674,7 @@
                   "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
                   "spellId": 11071
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135842.jpg"
+              ]
             },
             {
               "id": 105775,
@@ -5699,8 +5697,7 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
+              ]
             },
             {
               "id": 105776,
@@ -8620,8 +8617,7 @@
                   "description": "Increases the range of your Destruction spells by 20%.",
                   "spellId": 17917
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136133.jpg"
+              ]
             },
             {
               "id": 105889,
@@ -8659,8 +8655,7 @@
                   "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by 20% for 12 sec.",
                   "spellId": 17793
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136197.jpg"
+              ]
             },
             {
               "id": 105888,
@@ -8698,8 +8693,7 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 105885,
@@ -11639,7 +11633,8 @@
                   "description": "Increases the damage done by your Serpent Sting by 10%.",
                   "spellId": 19464
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
             }
           ]
         },
@@ -11687,7 +11682,8 @@
                   "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
                   "spellId": 24293
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg"
             },
             {
               "id": 104995,
@@ -11763,8 +11759,7 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104993,
@@ -11787,8 +11782,7 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 104992,
