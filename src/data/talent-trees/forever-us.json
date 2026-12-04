@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T12:31:08.608Z",
+  "fetchedAt": "2026-12-04T12:45:59.562Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -11639,8 +11639,7 @@
                   "description": "Increases the damage done by your Serpent Sting by 10%.",
                   "spellId": 19464
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
+              ]
             }
           ]
         },
@@ -11688,8 +11687,7 @@
                   "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
                   "spellId": 24293
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg"
+              ]
             },
             {
               "id": 104995,
@@ -11727,8 +11725,7 @@
                   "description": "Increases your Parry chance by 5%.",
                   "spellId": 19295
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
+              ]
             },
             {
               "id": 104994,
