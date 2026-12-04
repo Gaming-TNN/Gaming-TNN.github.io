@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T16:16:00.356Z",
+  "fetchedAt": "2026-12-04T16:31:12.510Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3806,7 +3806,8 @@
                   "description": "Gives your Kick ability a 100% chance to Silence the target for 2 sec.",
                   "spellId": 13754
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 108100,
@@ -3824,7 +3825,8 @@
                   "description": "Reduces the Energy cost of your Eviscerate ability by 15.",
                   "spellId": 1310711
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg"
             },
             {
               "id": 105726,
@@ -9649,7 +9651,8 @@
                   "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
                   "spellId": 12320
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
             },
             {
               "id": 110857,
@@ -9687,7 +9690,8 @@
                   "description": "Increases the time before your Rage begins to decay after leaving combat by 10 sec.",
                   "spellId": 1323964
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132356.jpg"
             },
             {
               "id": 105937,
@@ -9725,7 +9729,8 @@
                   "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
                   "spellId": 12322
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
             },
             {
               "id": 105953,
@@ -12720,7 +12725,8 @@
                   "description": "Increases the health of your Stoneclaw Totem by 50% and the radius of your Earthbind Totem by 20%.",
                   "spellId": 16043
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
             },
             {
               "id": 104753,
