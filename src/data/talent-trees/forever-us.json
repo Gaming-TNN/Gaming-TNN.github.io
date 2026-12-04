@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T14:16:59.747Z",
+  "fetchedAt": "2026-12-04T14:31:07.478Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4622,7 +4622,8 @@
                   "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
                   "spellId": 28574
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135733.jpg"
             },
             {
               "id": 105812,
@@ -4645,7 +4646,8 @@
                   "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
                   "spellId": 11210
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135894.jpg"
             },
             {
               "id": 105811,
@@ -4668,7 +4670,8 @@
                   "description": "Increases all your resistances by 10 and causes all spells you fully resist to restore 2% of your total mana. Cannot trigger more often than 1 time per sec.",
                   "spellId": 29441
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136011.jpg"
             },
             {
               "id": 105810,
