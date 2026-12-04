@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T12:45:59.562Z",
+  "fetchedAt": "2026-12-04T13:00:57.565Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -11639,7 +11639,8 @@
                   "description": "Increases the damage done by your Serpent Sting by 10%.",
                   "spellId": 19464
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
             }
           ]
         },
@@ -11763,8 +11764,7 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104993,
