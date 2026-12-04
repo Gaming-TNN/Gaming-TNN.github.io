@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T21:31:06.869Z",
+  "fetchedAt": "2026-12-04T21:46:10.305Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3422,8 +3422,7 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
+              ]
             },
             {
               "id": 105711,
@@ -3446,8 +3445,7 @@
                   "description": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
                   "spellId": 14174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132298.jpg"
+              ]
             },
             {
               "id": 105710,
@@ -3475,8 +3473,7 @@
                   "description": "Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point.",
                   "spellId": 14186
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
+              ]
             },
             {
               "id": 105709,
@@ -6284,8 +6281,7 @@
                   "description": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 10%.",
                   "spellId": 14520
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132156.jpg"
+              ]
             },
             {
               "id": 105844,
@@ -6363,8 +6359,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 14521
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 105841,
@@ -6392,8 +6387,7 @@
                   "description": "Increases the Armor bonus of your Inner Fire spell by 45% and increases its total charges by 12.",
                   "spellId": 14747
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135926.jpg"
+              ]
             },
             {
               "id": 105838,
@@ -9350,8 +9344,7 @@
                   "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
                   "spellId": 1310222
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135124.jpg"
+              ]
             },
             {
               "id": 105948,
@@ -9379,8 +9372,7 @@
                   "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
                   "spellId": 12163
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg"
+              ]
             },
             {
               "id": 105947,
@@ -9405,8 +9397,7 @@
                   "description": "Increases the critical strike damage bonus of your abilities by 20%.",
                   "spellId": 16493
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg"
+              ]
             },
             {
               "id": 110524,
@@ -12450,8 +12441,7 @@
                   "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 16164
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
+              ]
             },
             {
               "id": 104765,
@@ -12479,8 +12469,7 @@
                   "description": "Reduces damage taken from Fire, Frost, and Nature effects by 10%.",
                   "spellId": 28996
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136094.jpg"
+              ]
             },
             {
               "id": 104764,
@@ -12503,8 +12492,7 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
+              ]
             },
             {
               "id": 104763,
