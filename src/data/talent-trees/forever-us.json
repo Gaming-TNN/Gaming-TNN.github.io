@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T20:01:17.130Z",
+  "fetchedAt": "2026-12-04T20:15:59.305Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3689,8 +3689,7 @@
                   "description": "Improves your chance to hit by 3%.",
                   "spellId": 13705
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg"
+              ]
             },
             {
               "id": 105732,
@@ -3713,8 +3712,7 @@
                   "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
                   "spellId": 13743
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105736,
@@ -6551,8 +6549,7 @@
                   "description": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135939.jpg"
+              ]
             }
           ]
         },
@@ -6590,8 +6587,7 @@
                   "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 14913
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg"
+              ]
             },
             {
               "id": 105866,
@@ -6619,8 +6615,7 @@
                   "description": "Increases the amount healed by your Renew spell by 15%.",
                   "spellId": 14908
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135953.jpg"
+              ]
             },
             {
               "id": 110855,
@@ -12575,8 +12570,7 @@
                   "description": "Increases the range of your Lightning Bolt, Chain Lightning, and Fire Nova spells by 6 yards.",
                   "spellId": 28999
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136099.jpg"
+              ]
             },
             {
               "id": 104760,
@@ -12596,8 +12590,7 @@
                   "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
                   "spellId": 16120
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg"
+              ]
             },
             {
               "id": 104759,
@@ -12629,8 +12622,7 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
                   "spellId": 408438
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg"
+              ]
             },
             {
               "id": 104766,
