@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T13:00:57.565Z",
+  "fetchedAt": "2026-12-04T13:16:09.831Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -11688,7 +11688,8 @@
                   "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
                   "spellId": 24293
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg"
             },
             {
               "id": 104995,
@@ -11726,7 +11727,8 @@
                   "description": "Increases your Parry chance by 5%.",
                   "spellId": 19295
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
             },
             {
               "id": 104994,
@@ -11764,7 +11766,8 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
             },
             {
               "id": 104993,
