@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T07:01:13.684Z",
+  "fetchedAt": "2026-12-04T07:15:58.780Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4930,8 +4930,7 @@
                   "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
                   "spellId": 12043
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105800,
@@ -4969,8 +4968,7 @@
                   "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
                   "spellId": 11232
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105799,
@@ -4998,8 +4996,7 @@
                   "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
                   "spellId": 15058
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136222.jpg"
+              ]
             },
             {
               "id": 105798,
@@ -7938,8 +7935,7 @@
                   "description": "Reduces the target's movement speed by 30% for 12 sec.  Only one Curse per Warlock can be active on any one target.",
                   "spellId": 18223
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg"
+              ]
             },
             {
               "id": 105912,
@@ -10898,8 +10894,7 @@
                   "description": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
                   "spellId": 19572
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132179.jpg"
+              ]
             },
             {
               "id": 104967,
