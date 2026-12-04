@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T11:01:13.966Z",
+  "fetchedAt": "2026-12-04T11:15:58.692Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5107,8 +5107,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -5146,8 +5145,7 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
+              ]
             },
             {
               "id": 105793,
@@ -5170,8 +5168,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -8082,8 +8079,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -8111,8 +8107,7 @@
                   "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
                   "spellId": 18694
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105907,
@@ -8150,8 +8145,7 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
+              ]
             },
             {
               "id": 105906,
@@ -11094,8 +11088,7 @@
                   "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
                   "spellId": 19574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg"
+              ]
             }
           ]
         },
@@ -11133,8 +11126,7 @@
                   "description": "Increases the range of your ranged weapons by 6 yards.",
                   "spellId": 19498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132327.jpg"
+              ]
             },
             {
               "id": 105012,
