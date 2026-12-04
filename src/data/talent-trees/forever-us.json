@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T03:30:57.290Z",
+  "fetchedAt": "2026-12-04T03:46:08.877Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6760,7 +6760,8 @@
                   "description": "Causes an explosion of holy light around the caster, causing 45 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
                   "spellId": 15237
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135922.jpg"
             },
             {
               "id": 105861,
@@ -12628,7 +12629,8 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
                   "spellId": 408438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg"
             },
             {
               "id": 104766,
@@ -12668,7 +12670,8 @@
                   "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
                   "spellId": 16089
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
             },
             {
               "id": 104758,
@@ -12688,7 +12691,8 @@
                   "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
                   "spellId": 16166
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136111.jpg"
             }
           ]
         },
