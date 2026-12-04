@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T05:30:48.321Z",
+  "fetchedAt": "2026-12-04T05:45:47.916Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 7
     },
     "level": 38,
-    "experience": 36088,
+    "experience": 49241,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796352907000,
+    "last_login_timestamp": 1796362404000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -218,8 +218,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 34,
+          "display_string": "Durability 34 / 50"
         }
       },
       {
@@ -474,8 +474,8 @@
           }
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 50"
+          "value": 31,
+          "display_string": "Durability 31 / 50"
         }
       },
       {
@@ -671,8 +671,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 95"
+          "value": 61,
+          "display_string": "Durability 61 / 95"
         }
       },
       {
@@ -814,8 +814,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 26,
+          "display_string": "Durability 26 / 35"
         }
       },
       {
@@ -929,8 +929,8 @@
           }
         },
         "durability": {
-          "value": 63,
-          "display_string": "Durability 63 / 65"
+          "value": 41,
+          "display_string": "Durability 41 / 65"
         }
       },
       {
@@ -1052,8 +1052,8 @@
           }
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 26,
+          "display_string": "Durability 26 / 40"
         }
       },
       {
@@ -1167,8 +1167,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 30"
+          "value": 23,
+          "display_string": "Durability 23 / 30"
         }
       },
       {
@@ -1278,8 +1278,8 @@
           }
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 28,
+          "display_string": "Durability 28 / 35"
         }
       },
       {
@@ -1579,11 +1579,41 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/937?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/1722?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 937
+          "id": 1722
         },
         "enchantments": [
+          {
+            "display_string": "Enchanted: Fiery Weapon",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273531?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Fiery Weapon",
+              "id": 273531
+            },
+            "enchantment_id": 803,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          },
+          {
+            "display_string": "Weighted +6",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Solid Weightstone",
+              "id": 7965
+            },
+            "enchantment_id": 484,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
           {
             "display_string": "Windfury 1",
             "enchantment_id": 283,
@@ -1601,12 +1631,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Black Duskwood Staff",
+        "name": "Thornstone Sledgehammer",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/937?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/1722?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 937
+          "id": 1722
         },
         "item_class": {
           "key": {
@@ -1617,10 +1647,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/10?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/5?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Staff",
-          "id": 10
+          "name": "Mace",
+          "id": 5
         },
         "inventory_type": {
           "type": "TWOHWEAPON",
@@ -1632,53 +1662,75 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 75,
-            "max_value": 113,
-            "display_string": "75 - 113 Damage",
+            "min_value": 95,
+            "max_value": 143,
+            "display_string": "95 - 143 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2800,
-            "display_string": "Speed 2.80"
+            "value": 3200,
+            "display_string": "Speed 3.20"
           },
           "dps": {
-            "value": 33.571426,
-            "display_string": "(33.6 damage per second)"
+            "value": 37.1875,
+            "display_string": "(37.2 damage per second)"
           }
         },
-        "spells": [
+        "stats": [
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/18138?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Shadow Bolt",
-              "id": 18138
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "description": "Chance on hit: Sends a shadowy bolt at the enemy causing 110 to 140 Shadow damage."
+            "value": 20,
+            "display": {
+              "display_string": "+20 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "NATURE_RESISTANCE",
+              "name": "Nature Resistance"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Nature Resistance",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 14577,
+          "value": 19407,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "1",
-            "silver": "45",
-            "copper": "77"
+            "silver": "94",
+            "copper": "7"
           }
         },
         "requirements": {
           "level": {
-            "value": 33,
-            "display_string": "Requires Level 33"
+            "value": 37,
+            "display_string": "Requires Level 37"
           }
         },
         "durability": {
-          "value": 99,
-          "display_string": "Durability 99 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
@@ -1974,7 +2026,7 @@
                     "name": "Maelstrom Weapon",
                     "id": 408498
                   },
-                  "description": "When you deal damage with a melee attack, you have a 28% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "When you deal damage with a melee attack, you have a 32% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
                   "cast_time": "Passive"
                 },
                 "talent_rank": 1
@@ -2611,7 +2663,7 @@
   "itemIcons": {
     "154": "https://render.worldofwarcraft.com/forever-us/icons/56/133766.jpg",
     "720": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
-    "937": "https://render.worldofwarcraft.com/forever-us/icons/56/135150.jpg",
+    "1722": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
     "3739": "https://render.worldofwarcraft.com/forever-us/icons/56/132501.jpg",
     "6668": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
     "7440": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
@@ -2642,7 +2694,7 @@
     },
     "strength": {
       "base": 60,
-      "effective": 131
+      "effective": 151
     },
     "agility": {
       "base": 34,
@@ -2658,7 +2710,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 10.29,
+      "value": 8.45,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2686,15 +2738,15 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 420,
-    "main_hand_damage_min": 159,
-    "main_hand_damage_max": 197,
-    "main_hand_speed": 2.8,
-    "main_hand_dps": 63.57143,
-    "off_hand_damage_min": 30.500004,
-    "off_hand_damage_max": 30.500004,
+    "attack_power": 460,
+    "main_hand_damage_min": 206.14287,
+    "main_hand_damage_max": 254.14287,
+    "main_hand_speed": 3.2,
+    "main_hand_dps": 71.91965,
+    "off_hand_damage_min": 33.357147,
+    "off_hand_damage_max": 33.357147,
     "off_hand_speed": 2,
-    "off_hand_dps": 15.250002,
+    "off_hand_dps": 16.678574,
     "spell_power": 37,
     "spell_penetration": 0,
     "spell_crit": {
@@ -2710,17 +2762,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.1700006,
+      "value": 5.25,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.7200003,
+      "value": 4.8,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.7200003,
+      "value": 4.8,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2743,8 +2795,8 @@
       "effective": 71
     },
     "defense": {
-      "base": 183,
-      "effective": 183
+      "base": 185,
+      "effective": 185
     },
     "fire_resistance": {
       "base": 0,
@@ -2755,8 +2807,8 @@
       "effective": 0
     },
     "nature_resistance": {
-      "base": 0,
-      "effective": 0
+      "base": 10,
+      "effective": 10
     },
     "arcane_resistance": {
       "base": 0,
