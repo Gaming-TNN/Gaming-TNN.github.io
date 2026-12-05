@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T21:29:53.516Z",
+  "fetchedAt": "2026-12-05T21:30:55.604Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3143,7 +3143,8 @@
                   "description": "Gives your finishing moves a 60% chance to add a Combo Point to your target.",
                   "spellId": 14156
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132122.jpg"
             },
             {
               "id": 105717,
@@ -5954,7 +5955,8 @@
                   "description": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
                   "spellId": 400647
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236227.jpg"
             },
             {
               "id": 105763,
