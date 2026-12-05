@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-04T23:45:47.509Z",
+  "fetchedAt": "2026-12-05T00:00:49.284Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796362404000,
+    "last_login_timestamp": 1796428346000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -1600,21 +1600,6 @@
             }
           },
           {
-            "display_string": "Weighted +6",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Solid Weightstone",
-              "id": 7965
-            },
-            "enchantment_id": 484,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          },
-          {
             "display_string": "Windfury 1",
             "enchantment_id": 283,
             "enchantment_slot": {
@@ -2739,10 +2724,10 @@
       "rating_normalized": 0
     },
     "attack_power": 460,
-    "main_hand_damage_min": 206.14287,
-    "main_hand_damage_max": 254.14287,
+    "main_hand_damage_min": 200.14287,
+    "main_hand_damage_max": 248.14287,
     "main_hand_speed": 3.2,
-    "main_hand_dps": 71.91965,
+    "main_hand_dps": 70.04465,
     "off_hand_damage_min": 33.357147,
     "off_hand_damage_max": 33.357147,
     "off_hand_speed": 2,
