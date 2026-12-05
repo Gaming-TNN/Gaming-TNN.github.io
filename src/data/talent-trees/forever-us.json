@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T10:16:04.441Z",
+  "fetchedAt": "2026-12-05T10:30:56.265Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3713,8 +3713,7 @@
                   "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
                   "spellId": 13743
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105736,
@@ -3737,8 +3736,7 @@
                   "description": "Reduces the cooldown of your Sprint and Evasion abilities by 60%.",
                   "spellId": 13742
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136205.jpg"
+              ]
             },
             {
               "id": 105735,
@@ -3758,8 +3756,7 @@
                   "description": "A strike that becomes active after parrying an opponent's attack.  This attack deals 150% weapon damage and disarms the target for 6 sec.",
                   "spellId": 14251
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
+              ]
             },
             {
               "id": 105759,
@@ -5728,7 +5725,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -5756,7 +5754,8 @@
                   "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
                   "spellId": 11160
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105771,
@@ -5784,7 +5783,8 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
             },
             {
               "id": 105767,
@@ -6616,8 +6616,7 @@
                   "description": "Increases the amount healed by your Renew spell by 15%.",
                   "spellId": 14908
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135953.jpg"
+              ]
             },
             {
               "id": 110855,
@@ -6658,8 +6657,7 @@
               ],
               "aliasTalentIds": [
                 135395
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135967.jpg"
+              ]
             },
             {
               "id": 105864,
@@ -6697,8 +6695,7 @@
                   "description": "Reduces all spell damage taken by 10%.",
                   "spellId": 27900
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135976.jpg"
+              ]
             },
             {
               "id": 105863,
@@ -8734,7 +8731,8 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
             },
             {
               "id": 105887,
@@ -8762,7 +8760,8 @@
                   "description": "Reduces the Mana cost of your Destruction spells by 10%.",
                   "spellId": 17778
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135831.jpg"
             },
             {
               "id": 105886,
@@ -8800,7 +8799,8 @@
                   "description": "Increases the initial damage of your Immolate spell by 50% and your Conflagrate spell has a 100% chance to Daze the target, reducing the target's movement speed by 50% for 5 sec.",
                   "spellId": 18119
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
             },
             {
               "id": 105883,
@@ -9645,8 +9645,7 @@
                   "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
                   "spellId": 12320
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
+              ]
             },
             {
               "id": 110857,
@@ -9684,8 +9683,7 @@
                   "description": "Increases the time before your Rage begins to decay after leaving combat by 10 sec.",
                   "spellId": 1323964
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132356.jpg"
+              ]
             },
             {
               "id": 105937,
@@ -9723,8 +9721,7 @@
                   "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
                   "spellId": 12322
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
+              ]
             },
             {
               "id": 105953,
@@ -11823,7 +11820,8 @@
                   "description": "Increases your total Health by 10%.",
                   "spellId": 19255
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
             },
             {
               "id": 104990,
@@ -11851,7 +11849,8 @@
                   "description": "Gives your Wing Clip ability a 20% chance to immobilize the target for 5 sec.",
                   "spellId": 19228
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132309.jpg"
             },
             {
               "id": 104991,
@@ -11874,7 +11873,8 @@
                   "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
                   "spellId": 19239
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg"
             },
             {
               "id": 104987,
@@ -12716,8 +12716,7 @@
                   "description": "Increases the health of your Stoneclaw Totem by 50% and the radius of your Earthbind Totem by 20%.",
                   "spellId": 16043
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
+              ]
             },
             {
               "id": 104753,
@@ -12755,8 +12754,7 @@
                   "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
                   "spellId": 16255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
+              ]
             },
             {
               "id": 104756,
@@ -12794,8 +12792,7 @@
                   "description": "Increases your Intellect by 10%.",
                   "spellId": 17485
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg"
+              ]
             },
             {
               "id": 104754,
