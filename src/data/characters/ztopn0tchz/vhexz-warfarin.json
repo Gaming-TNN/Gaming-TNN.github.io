@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T06:00:47.806Z",
+  "fetchedAt": "2026-12-05T06:15:48.095Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 7
     },
     "level": 38,
-    "experience": 49241,
+    "experience": 51907,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796428346000,
+    "last_login_timestamp": 1796451104000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -218,8 +218,8 @@
           }
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 50"
+          "value": 33,
+          "display_string": "Durability 33 / 50"
         }
       },
       {
@@ -929,8 +929,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 65"
+          "value": 40,
+          "display_string": "Durability 40 / 65"
         }
       },
       {
@@ -1052,8 +1052,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
@@ -2011,7 +2011,7 @@
                     "name": "Maelstrom Weapon",
                     "id": 408498
                   },
-                  "description": "When you deal damage with a melee attack, you have a 32% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 32% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec.",
                   "cast_time": "Passive"
                 },
                 "talent_rank": 1
@@ -2695,7 +2695,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 8.45,
+      "value": 8.81,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2828,7 +2828,7 @@
     },
     "spell_hit": {
       "rating_bonus": 0,
-      "value": 3,
+      "value": 4,
       "rating_normalized": 0
     }
   }
