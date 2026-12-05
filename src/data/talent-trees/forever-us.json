@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T14:16:02.577Z",
+  "fetchedAt": "2026-12-05T14:31:07.077Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5228,7 +5228,8 @@
                   "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
                   "spellId": 11083
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
             },
             {
               "id": 105791,
@@ -5256,7 +5257,8 @@
                   "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
                   "spellId": 11108
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg"
             },
             {
               "id": 105790,
@@ -5276,7 +5278,8 @@
                   "description": "Hurls an immense fiery boulder that causes 454 to 483 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg"
             },
             {
               "id": 105797,
@@ -8210,7 +8213,8 @@
                   "description": "Increases the effectiveness of your Demon Skin and Demon Armor spells by 30%.",
                   "spellId": 1235316
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136185.jpg"
             },
             {
               "id": 105904,
@@ -8238,7 +8242,8 @@
                   "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 30%.",
                   "spellId": 18705
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136221.jpg"
             },
             {
               "id": 105903,
@@ -11167,7 +11172,8 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105011,
@@ -11234,7 +11240,8 @@
                   "description": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
                   "spellId": 1310661
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
             },
             {
               "id": 105009,
@@ -11272,7 +11279,8 @@
                   "description": "Reduces the Mana cost of your Shots, Stings, and melee abilities by 15%.",
                   "spellId": 19416
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
             },
             {
               "id": 105008,
