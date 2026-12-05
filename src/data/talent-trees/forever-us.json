@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T04:01:02.679Z",
+  "fetchedAt": "2026-12-05T04:16:01.853Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5376,7 +5376,8 @@
                   "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
                   "spellId": 400624
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135809.jpg"
             },
             {
               "id": 105785,
@@ -5404,7 +5405,8 @@
                   "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
                   "spellId": 29074
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg"
             },
             {
               "id": 105784,
@@ -5434,7 +5436,8 @@
                   "description": "Increases the critical strike chance of your Fire spells by 6%.",
                   "spellId": 11115
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg"
             },
             {
               "id": 105783,
