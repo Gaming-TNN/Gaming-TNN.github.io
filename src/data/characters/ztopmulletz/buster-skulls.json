@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:45:55.805Z",
+  "fetchedAt": "2026-12-05T20:00:51.788Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796429753000,
+    "last_login_timestamp": 1796500524000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -3248,7 +3248,7 @@
         },
         "tiers": [
           {
-            "skill_points": 226,
+            "skill_points": 237,
             "max_skill_points": 300,
             "tier": {
               "name": "Cooking",
@@ -3381,7 +3381,7 @@
         },
         "tiers": [
           {
-            "skill_points": 145,
+            "skill_points": 153,
             "max_skill_points": 225,
             "tier": {
               "name": "Fishing",

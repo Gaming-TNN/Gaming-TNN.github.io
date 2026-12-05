@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-05T19:46:11.015Z",
+  "fetchedAt": "2026-12-05T20:00:59.439Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6303,8 +6303,7 @@
                   "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
                   "spellId": 14751
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg"
+              ]
             },
             {
               "id": 105846,
