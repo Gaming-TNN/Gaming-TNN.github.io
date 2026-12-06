@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T00:30:56.522Z",
+  "fetchedAt": "2026-12-06T00:45:56.225Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -9929,8 +9929,7 @@
                   "description": "Reduces the Rage cost of your Execute ability by 5.",
                   "spellId": 20502
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135358.jpg"
+              ]
             },
             {
               "id": 105978,
@@ -9953,8 +9952,7 @@
                   "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
                   "spellId": 20500
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136009.jpg"
+              ]
             },
             {
               "id": 105927,
@@ -12964,8 +12962,7 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 104746,
