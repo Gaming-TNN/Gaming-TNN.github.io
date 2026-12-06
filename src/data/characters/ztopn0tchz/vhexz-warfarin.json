@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T03:30:56.541Z",
+  "fetchedAt": "2026-12-06T03:45:47.491Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -35,8 +35,8 @@
       "name": "Shaman",
       "id": 7
     },
-    "level": 38,
-    "experience": 51907,
+    "level": 39,
+    "experience": 18566,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796451104000,
+    "last_login_timestamp": 1796528714000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -218,8 +218,8 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -474,8 +474,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 50"
+          "value": 50,
+          "display_string": "Durability 50 / 50"
         }
       },
       {
@@ -671,8 +671,8 @@
           }
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 95"
+          "value": 95,
+          "display_string": "Durability 95 / 95"
         }
       },
       {
@@ -814,8 +814,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -929,8 +929,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1052,8 +1052,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1167,8 +1167,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 30"
+          "value": 30,
+          "display_string": "Durability 30 / 30"
         }
       },
       {
@@ -1278,8 +1278,8 @@
           }
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 35"
+          "value": 35,
+          "display_string": "Durability 35 / 35"
         }
       },
       {
@@ -1376,9 +1376,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3739?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/270052?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3739
+          "id": 270052
         },
         "slot": {
           "type": "FINGER_2",
@@ -1390,12 +1390,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Skull Ring",
+        "name": "Swamp Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3739?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270052?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3739
+          "id": 270052
         },
         "item_class": {
           "key": {
@@ -1422,12 +1422,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 3,
+            "value": 2,
             "display": {
-              "display_string": "+3 Intellect",
+              "display_string": "+2 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1438,28 +1438,29 @@
           },
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
             },
-            "value": 3,
+            "value": 14,
+            "is_equip_bonus": true,
             "display": {
-              "display_string": "+3 Stamina",
+              "display_string": "+14 Attack Power",
               "color": {
-                "r": 255,
+                "r": 0,
                 "g": 255,
-                "b": 255,
+                "b": 0,
                 "a": 1
               }
             }
           }
         ],
         "sell_price": {
-          "value": 1250,
+          "value": 2144,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "12",
-            "copper": "50"
+            "silver": "21",
+            "copper": "44"
           }
         },
         "is_subclass_hidden": true
@@ -1714,8 +1715,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1934,7 +1935,7 @@
                   },
                   "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
                   "cast_time": "Instant",
-                  "power_cost": "74 Mana",
+                  "power_cost": "75 Mana",
                   "range": "Melee Range",
                   "cooldown": "8 sec cooldown"
                 },
@@ -2039,14 +2040,14 @@
                     "name": "Tidal Focus",
                     "id": 16179
                   },
-                  "description": "Reduces the Mana cost of your healing spells by 3% and improves your chance to hit by 3%.",
+                  "description": "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 4%.",
                   "cast_time": "Passive"
                 },
-                "talent_rank": 3
+                "talent_rank": 4
               }
             ],
             "specialization_name": "Restoration",
-            "spent_points": 3
+            "spent_points": 4
           }
         ]
       }
@@ -2343,7 +2344,7 @@
         },
         "tiers": [
           {
-            "skill_points": 242,
+            "skill_points": 243,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2649,7 +2650,6 @@
     "154": "https://render.worldofwarcraft.com/forever-us/icons/56/133766.jpg",
     "720": "https://render.worldofwarcraft.com/forever-us/icons/56/132939.jpg",
     "1722": "https://render.worldofwarcraft.com/forever-us/icons/56/133041.jpg",
-    "3739": "https://render.worldofwarcraft.com/forever-us/icons/56/132501.jpg",
     "6668": "https://render.worldofwarcraft.com/forever-us/icons/56/132537.jpg",
     "7440": "https://render.worldofwarcraft.com/forever-us/icons/56/134706.jpg",
     "7474": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
@@ -2660,11 +2660,12 @@
     "252451": "https://render.worldofwarcraft.com/forever-us/icons/56/132717.jpg",
     "252459": "https://render.worldofwarcraft.com/forever-us/icons/56/236918.jpg",
     "263412": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
+    "270052": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg",
     "281673": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg"
   },
   "statistics": {
     "health": 1834,
-    "power": 2172,
+    "power": 2176,
     "power_type": {
       "key": {
         "href": "https://us.api.blizzard.com/data/wow/power-type/0?namespace=static-1.60.1_70399-forever-us"
@@ -2678,24 +2679,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 60,
-      "effective": 151
+      "base": 61,
+      "effective": 152
     },
     "agility": {
-      "base": 34,
-      "effective": 50
+      "base": 35,
+      "effective": 53
     },
     "intellect": {
-      "base": 53,
-      "effective": 102
+      "base": 55,
+      "effective": 101
     },
     "stamina": {
-      "base": 63,
-      "effective": 107
+      "base": 64,
+      "effective": 105
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 8.81,
+      "value": 9.835,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2723,41 +2724,41 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 460,
-    "main_hand_damage_min": 200.14287,
-    "main_hand_damage_max": 248.14287,
+    "attack_power": 477,
+    "main_hand_damage_min": 204.02858,
+    "main_hand_damage_max": 252.02858,
     "main_hand_speed": 3.2,
-    "main_hand_dps": 70.04465,
-    "off_hand_damage_min": 33.357147,
-    "off_hand_damage_max": 33.357147,
+    "main_hand_dps": 71.25893,
+    "off_hand_damage_min": 34.57143,
+    "off_hand_damage_max": 34.57143,
     "off_hand_speed": 2,
-    "off_hand_dps": 16.678574,
+    "off_hand_dps": 17.285715,
     "spell_power": 37,
     "spell_penetration": 0,
     "spell_crit": {
       "rating_bonus": 0,
-      "value": 10.1356,
+      "value": 10.057301,
       "rating_normalized": 0
     },
-    "mana_regen": 75,
+    "mana_regen": 76,
     "mana_regen_combat": 0,
     "armor": {
       "base": 24,
-      "effective": 720
+      "effective": 726
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.25,
+      "value": 5.315,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.8,
+      "value": 4.64,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.8,
+      "value": 4.64,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2776,12 +2777,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 67,
-      "effective": 71
+      "base": 68,
+      "effective": 72
     },
     "defense": {
-      "base": 185,
-      "effective": 185
+      "base": 186,
+      "effective": 186
     },
     "fire_resistance": {
       "base": 0,
@@ -2804,31 +2805,31 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 0,
-    "ranged_damage_min": 1,
-    "ranged_damage_max": 1,
+    "ranged_attack_power": 14,
+    "ranged_damage_min": 4.2,
+    "ranged_damage_max": 4.2,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
     "spell_healing": 37,
     "melee_hit": {
       "rating_bonus": 0,
-      "value": 3,
+      "value": 4,
       "rating_normalized": 0
     },
     "off_hand_hit": {
       "rating_bonus": 0,
-      "value": 3,
+      "value": 4,
       "rating_normalized": 0
     },
     "ranged_hit": {
       "rating_bonus": 0,
-      "value": 3,
+      "value": 4,
       "rating_normalized": 0
     },
     "spell_hit": {
       "rating_bonus": 0,
-      "value": 4,
+      "value": 5,
       "rating_normalized": 0
     }
   }
