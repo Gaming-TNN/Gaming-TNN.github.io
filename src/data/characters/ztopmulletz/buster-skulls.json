@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T07:45:50.346Z",
+  "fetchedAt": "2026-12-06T08:00:49.857Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 36,
-    "experience": 48529,
+    "experience": 59006,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796535037000,
+    "last_login_timestamp": 1796543265000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 46,
+          "display_string": "Durability 46 / 70"
         }
       },
       {
@@ -491,8 +491,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 51,
+          "display_string": "Durability 51 / 70"
         }
       },
       {
@@ -694,8 +694,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 120,
-          "display_string": "Durability 120 / 120"
+          "value": 80,
+          "display_string": "Durability 80 / 120"
         }
       },
       {
@@ -906,8 +906,8 @@
           "item_modified_appearance_id": 84223
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 29,
+          "display_string": "Durability 29 / 40"
         }
       },
       {
@@ -1041,8 +1041,8 @@
           "item_modified_appearance_id": 198608
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 65,
+          "display_string": "Durability 65 / 90"
         }
       },
       {
@@ -1193,8 +1193,8 @@
           "item_modified_appearance_id": 306411
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 37,
+          "display_string": "Durability 37 / 60"
         }
       },
       {
@@ -1326,8 +1326,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 35"
+          "value": 25,
+          "display_string": "Durability 25 / 35"
         }
       },
       {
@@ -1449,8 +1449,8 @@
           "item_modified_appearance_id": 158301
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 26,
+          "display_string": "Durability 26 / 40"
         }
       },
       {
@@ -1835,6 +1835,23 @@
           },
           "id": 9446
         },
+        "enchantments": [
+          {
+            "display_string": "Sharpened +6",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7964?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Solid Sharpening Stone",
+              "id": 7964
+            },
+            "enchantment_id": 483,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1932,8 +1949,8 @@
           "item_modified_appearance_id": 161278
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 66,
+          "display_string": "Durability 66 / 90"
         }
       },
       {
@@ -2114,8 +2131,8 @@
           "item_modified_appearance_id": 160906
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 83,
+          "display_string": "Durability 83 / 100"
         }
       },
       {
@@ -2251,8 +2268,8 @@
           }
         },
         "durability": {
-          "value": 240,
-          "display_string": "Durability 240 / 240"
+          "value": 196,
+          "display_string": "Durability 196 / 240"
         }
       }
     ],
@@ -3178,6 +3195,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54714?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Crusader's Chain Helm",
+                "id": 54714
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/54721?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Guard's Gloves",
@@ -3622,10 +3646,10 @@
       "rating_normalized": 0
     },
     "attack_power": 378,
-    "main_hand_damage_min": 74.77601,
-    "main_hand_damage_max": 98.69601,
+    "main_hand_damage_min": 81.01601,
+    "main_hand_damage_max": 104.936005,
     "main_hand_speed": 1.7,
-    "main_hand_dps": 51.02118,
+    "main_hand_dps": 54.691765,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3660,7 +3684,7 @@
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.7715998,
+      "value": 3.9315999,
       "rating_normalized": 0
     },
     "ranged_haste": {
