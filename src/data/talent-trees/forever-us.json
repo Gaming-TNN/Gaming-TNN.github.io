@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T01:00:59.078Z",
+  "fetchedAt": "2026-12-06T01:16:07.219Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -10383,7 +10383,8 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
             },
             {
               "id": 110856,
@@ -10411,7 +10412,8 @@
                   "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
                   "spellId": 12792
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg"
             },
             {
               "id": 105968,
@@ -10439,7 +10441,8 @@
                   "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
                   "spellId": 12308
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg"
             },
             {
               "id": 105966,
