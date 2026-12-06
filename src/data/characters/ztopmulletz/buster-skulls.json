@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T05:15:49.254Z",
+  "fetchedAt": "2026-12-06T05:30:56.776Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 36,
-    "experience": 34292,
+    "experience": 48529,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796523596000,
+    "last_login_timestamp": 1796535037000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -2637,7 +2637,7 @@
         },
         "tiers": [
           {
-            "skill_points": 217,
+            "skill_points": 225,
             "max_skill_points": 225,
             "tier": {
               "name": "Mining",
@@ -3645,17 +3645,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.6116,
+      "value": 4.6516,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.2799997,
+      "value": 5.3199997,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.28,
+      "value": 10.32,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -3678,8 +3678,8 @@
       "effective": 44
     },
     "defense": {
-      "base": 179,
-      "effective": 187
+      "base": 180,
+      "effective": 188
     },
     "fire_resistance": {
       "base": 0,
