@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T16:01:08.433Z",
+  "fetchedAt": "2026-12-06T16:16:02.471Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -646,17 +646,17 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 0.67 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 1 additional base Armor per level and another 1.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
                   "spellId": 16929
                 },
                 {
                   "rank": 2,
-                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 1.33 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 2 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
                   "spellId": 16929
                 },
                 {
                   "rank": 3,
-                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 2.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
+                  "description": "While in Bear Form, Cat Form, Dire Bear Form, or Moonkin Form, you gain 3 additional base Armor per level and another 3.00 base Armor for each point of defense skill beyond five times your level. This amount can be further increased by multipliers from those forms.",
                   "spellId": 16929
                 }
               ],
@@ -808,7 +808,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 10% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
+                  "description": "Lacerates the enemy target, making them bleed for 20 damage over 15 sec plus 20% weapon damage per existing application of Lacerate on the target. Causes a high amount of threat. This effect stacks up to 5 times on the same target.",
                   "spellId": 1328617
                 }
               ],
@@ -960,27 +960,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases your dodge chance by 1%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
+                  "description": "Increases your dodge chance by 2%, and gives you a 20% chance to gain 5 Rage each time you dodge.",
                   "spellId": 417051
                 },
                 {
                   "rank": 2,
-                  "description": "Increases your dodge chance by 2%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
+                  "description": "Increases your dodge chance by 4%, and gives you a 40% chance to gain 5 Rage each time you dodge.",
                   "spellId": 417051
                 },
                 {
                   "rank": 3,
-                  "description": "Increases your dodge chance by 3%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
+                  "description": "Increases your dodge chance by 6%, and gives you a 60% chance to gain 5 Rage each time you dodge.",
                   "spellId": 417051
                 },
                 {
                   "rank": 4,
-                  "description": "Increases your dodge chance by 4%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
+                  "description": "Increases your dodge chance by 8%, and gives you a 80% chance to gain 5 Rage each time you dodge.",
                   "spellId": 417051
                 },
                 {
                   "rank": 5,
-                  "description": "Increases your dodge chance by 5%, and gives you a 100% chance to gain 5 Rage each time you dodge.",
+                  "description": "Increases your dodge chance by 10%, and gives you a 100% chance to gain 5 Rage each time you dodge.",
                   "spellId": 417051
                 }
               ],
@@ -1887,7 +1887,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 400, your Flash of Light by up to 115, and your Holy Shock by up to 230. Only one Oath of Light may be sworn by the Paladin at any one time.",
+                  "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time.",
                   "spellId": 1328548
                 }
               ],
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 212 to 223 Holy damage to an enemy, or 321 to 330 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 211 to 224 Holy damage to an enemy, or 354 to 365 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 399 to 418. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2341,17 +2341,17 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "While Righteous Fury is active, all damage taken is reduced by 3%.",
+                  "description": "While Righteous Fury is active, all damage taken is reduced by 4%.",
                   "spellId": 20468
                 },
                 {
                   "rank": 2,
-                  "description": "While Righteous Fury is active, all damage taken is reduced by 6%.",
+                  "description": "While Righteous Fury is active, all damage taken is reduced by 8%.",
                   "spellId": 20468
                 },
                 {
                   "rank": 3,
-                  "description": "While Righteous Fury is active, all damage taken is reduced by 9%.",
+                  "description": "While Righteous Fury is active, all damage taken is reduced by 12%.",
                   "spellId": 20468
                 }
               ],
@@ -2435,7 +2435,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases chance to block by 30% for 10 sec, and deals 90 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
+                  "description": "Increases chance to block by 30% for 10 sec, and deals 74 Holy damage for each attack blocked while active.  Damage caused by Holy Shield causes 20% additional threat. Each block expends a charge. 4 charges.",
                   "spellId": 20925
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 115 Holy damage, 219 to 227 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 112 Holy damage, 221 to 225 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -3493,7 +3493,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly attacks with both weapons for 90% weapon damage plus an additional 36 with each weapon. Damage increased by 20% against Poisoned targets. Awards 2 Combo Points.",
+                  "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
               ],
@@ -3867,17 +3867,17 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 5%.",
-                  "spellId": 18427
-                },
-                {
-                  "rank": 2,
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 10%.",
                   "spellId": 18427
                 },
                 {
+                  "rank": 2,
+                  "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 20%.",
+                  "spellId": 18427
+                },
+                {
                   "rank": 3,
-                  "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 15%.",
+                  "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
               ],
@@ -3896,12 +3896,12 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the damage done by your off-hand weapon by 25%.",
+                  "description": "Increases the damage done by your off-hand weapon by 50%.",
                   "spellId": 13715
                 },
                 {
                   "rank": 2,
-                  "description": "Increases the damage done by your off-hand weapon by 50%.",
+                  "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
               ],
@@ -4450,7 +4450,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "An instant strike that deals 100% weapon damage (145% if a Dagger is equipped) and causes the target to take 15% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
+                  "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
                   "spellId": 16511
                 }
               ],
@@ -4469,27 +4469,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target.",
+                  "description": "Grants your Shank ability a 20% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 },
                 {
                   "rank": 2,
-                  "description": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target.",
+                  "description": "Grants your Shank ability a 40% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 },
                 {
                   "rank": 3,
-                  "description": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target.",
+                  "description": "Grants your Shank ability a 60% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 },
                 {
                   "rank": 4,
-                  "description": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target.",
+                  "description": "Grants your Shank ability a 80% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 },
                 {
                   "rank": 5,
-                  "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target.",
+                  "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 }
               ],
@@ -4510,7 +4510,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 215 damage cap\r\n   2 points: 24% stored, 360 damage cap\r\n   3 points: 36% stored, 505 damage cap\r\n   4 points: 48% stored, 649 damage cap\r\n   5 points: 60% stored, 794 damage cap",
+                  "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
               ],
@@ -4806,7 +4806,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 180 to 184 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 179 to 182 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4906,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 414 to 460 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 412 to 486 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5275,7 +5275,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 454 to 483 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 411 to 434 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5452,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 196 to 227 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 195 to 229 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6757,7 +6757,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 45 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 108 to 117. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -7331,12 +7331,12 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Each instance of damage of Mind Flay deals 10% more damage than its previous instance of damage.",
+                  "description": "Each instance of damage of Mind Flay deals 18% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 },
                 {
                   "rank": 2,
-                  "description": "Each instance of damage of Mind Flay deals 20% more damage than its previous instance of damage.",
+                  "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
               ],
@@ -7415,17 +7415,17 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+                  "description": "Your Shadow damage spells have a 33% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 },
                 {
                   "rank": 2,
-                  "description": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+                  "description": "Your Shadow damage spells have a 67% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 },
                 {
                   "rank": 3,
-                  "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 2% for 15 sec, stacking up to 5 times.",
+                  "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 }
               ],
@@ -8860,7 +8860,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 199 to 221 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 197 to 208 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8941,7 +8941,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 220 to 263 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 241 to 246 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9079,7 +9079,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 329 to 341 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 328 to 344 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -10955,7 +10955,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Command a hawk to dive-bomb your targeted enemy, dealing 57 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
+                  "description": "Command a hawk to dive-bomb your targeted enemy, dealing 44 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
                   "spellId": 1293241
                 }
               ],
@@ -11401,7 +11401,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "You deal 20% increased damage with all attacks while you do not have an active pet.",
+                  "description": "You deal 15% increased damage with all attacks while you do not have an active pet.",
                   "spellId": 415370
                 }
               ],
@@ -11422,7 +11422,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the Ranged Attack Power of party or raid members within 45 yds by 20.",
+                  "description": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15.",
                   "spellId": 1299346
                 }
               ],
@@ -12106,7 +12106,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec.",
+                  "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n",
                   "spellId": 1317257
                 }
               ],
@@ -12593,7 +12593,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5%.",
+                  "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
                   "spellId": 16120
                 }
               ],
@@ -13176,27 +13176,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "When you deal damage with a melee attack, you have a 16% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 1% and when you deal damage with a melee attack, you have a 16% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 3%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 },
                 {
                   "rank": 2,
-                  "description": "When you deal damage with a melee attack, you have a 19% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 3% and when you deal damage with a melee attack, you have a 19% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 6%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 },
                 {
                   "rank": 3,
-                  "description": "When you deal damage with a melee attack, you have a 21% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 5% and when you deal damage with a melee attack, you have a 21% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 9%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 },
                 {
                   "rank": 4,
-                  "description": "When you deal damage with a melee attack, you have a 24% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 7% and when you deal damage with a melee attack, you have a 24% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 12%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 },
                 {
                   "rank": 5,
-                  "description": "When you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20%. Stacks up to 5 times. Lasts 30 sec.",
+                  "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
               ],
