@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T17:31:08.527Z",
+  "fetchedAt": "2026-12-06T17:45:56.053Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4593,8 +4593,7 @@
                   "description": "Gives your Arcane Missiles spell a 100% chance and your Arcane Blast and Arcane Wrath spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 11237
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136096.jpg"
+              ]
             },
             {
               "id": 105802,
@@ -4622,8 +4621,7 @@
                   "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
                   "spellId": 28574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135733.jpg"
+              ]
             },
             {
               "id": 105812,
@@ -4646,8 +4644,7 @@
                   "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
                   "spellId": 11210
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135894.jpg"
+              ]
             },
             {
               "id": 105811,
@@ -7555,8 +7552,7 @@
                   "description": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
                   "spellId": 15473
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136200.jpg"
+              ]
             }
           ]
         }
@@ -7596,8 +7592,7 @@
                   "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
                   "spellId": 18182
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
+              ]
             },
             {
               "id": 105925,
@@ -10529,8 +10524,7 @@
                   "description": "Stuns the target for 5 sec.",
                   "spellId": 12809
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
+              ]
             },
             {
               "id": 105961,
@@ -13603,8 +13597,7 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
+              ]
             },
             {
               "id": 104727,
