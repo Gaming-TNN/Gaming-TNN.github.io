@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T18:31:59.636Z",
+  "fetchedAt": "2026-12-06T18:45:56.065Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4622,8 +4622,7 @@
                   "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
                   "spellId": 28574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135733.jpg"
+              ]
             },
             {
               "id": 105812,
@@ -4646,8 +4645,7 @@
                   "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
                   "spellId": 11210
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135894.jpg"
+              ]
             },
             {
               "id": 105811,
@@ -4670,8 +4668,7 @@
                   "description": "Increases all your resistances by 10 and causes all spells you fully resist to restore 2% of your total mana. Cannot trigger more often than 1 time per sec.",
                   "spellId": 29441
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136011.jpg"
+              ]
             },
             {
               "id": 105810,
@@ -7596,8 +7593,7 @@
                   "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
                   "spellId": 18182
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
+              ]
             },
             {
               "id": 105925,
@@ -7635,8 +7631,7 @@
                   "description": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
                   "spellId": 18174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
+              ]
             },
             {
               "id": 105924,
@@ -7674,8 +7669,7 @@
                   "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
                   "spellId": 17810
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg"
+              ]
             },
             {
               "id": 105923,
