@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-06T22:01:07.020Z",
+  "fetchedAt": "2026-12-06T22:16:06.376Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4513,7 +4513,8 @@
                   "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132094.jpg"
             }
           ]
         }
@@ -4553,7 +4554,8 @@
                   "description": "Increases your damage with Wands by 25%.",
                   "spellId": 6057
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg"
             },
             {
               "id": 105813,
@@ -4591,7 +4593,8 @@
                   "description": "Gives your Arcane Missiles spell a 100% chance and your Arcane Blast and Arcane Wrath spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 11237
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136096.jpg"
             },
             {
               "id": 105802,
@@ -7492,7 +7495,8 @@
                   "description": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
                   "spellId": 1310076
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136149.jpg"
             },
             {
               "id": 105818,
@@ -7530,7 +7534,8 @@
                   "description": "Increases your Shadow damage done by 10%.",
                   "spellId": 15259
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
             },
             {
               "id": 105817,
@@ -7550,7 +7555,8 @@
                   "description": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
                   "spellId": 15473
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136200.jpg"
             }
           ]
         }
@@ -10502,7 +10508,8 @@
                   "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
                   "spellId": 12312
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132362.jpg"
             },
             {
               "id": 105965,
@@ -10522,7 +10529,8 @@
                   "description": "Stuns the target for 5 sec.",
                   "spellId": 12809
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
             },
             {
               "id": 105961,
@@ -10550,7 +10558,8 @@
                   "description": "Reduces the Rage cost of your offensive abilities by 3.",
                   "spellId": 29787
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132345.jpg"
             },
             {
               "id": 105962,
@@ -13625,7 +13634,8 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
             },
             {
               "id": 104726,
@@ -13643,7 +13653,8 @@
                   "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
                   "spellId": 16188
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
             },
             {
               "id": 104725,
@@ -13681,7 +13692,8 @@
                   "description": "Increases the effectiveness of your healing spells by 10%.",
                   "spellId": 16178
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
             },
             {
               "id": 104724,
