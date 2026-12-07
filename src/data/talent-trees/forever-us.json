@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T03:15:56.536Z",
+  "fetchedAt": "2026-12-07T03:31:08.110Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5908,7 +5908,8 @@
                   "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
                   "spellId": 11190
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135852.jpg"
             },
             {
               "id": 105766,
