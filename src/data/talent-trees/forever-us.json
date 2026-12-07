@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T14:31:02.659Z",
+  "fetchedAt": "2026-12-07T14:46:09.677Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5646,8 +5646,7 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
+              ]
             },
             {
               "id": 105774,
@@ -5675,8 +5674,7 @@
                   "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
                   "spellId": 11071
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135842.jpg"
+              ]
             },
             {
               "id": 105775,
@@ -5699,8 +5697,7 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
+              ]
             },
             {
               "id": 105776,
@@ -10898,8 +10895,7 @@
                   "description": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
                   "spellId": 19572
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132179.jpg"
+              ]
             },
             {
               "id": 104967,
@@ -10939,8 +10935,7 @@
                   "description": "Increases the critical strike chance of your pets and hawks by 10%.",
                   "spellId": 19598
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134297.jpg"
+              ]
             },
             {
               "id": 104966,
