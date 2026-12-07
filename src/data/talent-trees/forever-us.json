@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T17:16:21.438Z",
+  "fetchedAt": "2026-12-07T17:30:58.481Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -12090,8 +12090,7 @@
                   "description": "Reduces the cooldown of your Trap and Deterrence abilities by 40%.",
                   "spellId": 1310496
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132178.jpg"
+              ]
             },
             {
               "id": 104981,
@@ -12109,8 +12108,7 @@
                   "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n",
                   "spellId": 1317257
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132198.jpg"
+              ]
             },
             {
               "id": 110859,
