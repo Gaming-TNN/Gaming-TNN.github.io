@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:31:02.593Z",
+  "fetchedAt": "2026-12-07T13:46:09.539Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5302,8 +5302,7 @@
                   "description": "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards.",
                   "spellId": 11078
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg"
+              ]
             },
             {
               "id": 105788,
@@ -5331,8 +5330,7 @@
                   "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
                   "spellId": 11095
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
+              ]
             },
             {
               "id": 105787,
@@ -5355,8 +5353,7 @@
                   "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
                   "spellId": 11094
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135806.jpg"
+              ]
             },
             {
               "id": 105786,
@@ -5539,7 +5536,8 @@
                   "description": "Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by 30%, gives your Frost Ward a 20% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by 20%.",
                   "spellId": 11189
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
             },
             {
               "id": 105779,
@@ -5577,7 +5575,8 @@
                   "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
                   "spellId": 11070
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135846.jpg"
             },
             {
               "id": 105778,
@@ -5605,7 +5604,8 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
             },
             {
               "id": 105777,
@@ -8292,8 +8292,7 @@
                   "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
                   "spellId": 1225214
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg"
+              ]
             },
             {
               "id": 105901,
@@ -8321,8 +8320,7 @@
                   "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
                   "spellId": 18754
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg"
+              ]
             },
             {
               "id": 105900,
@@ -8342,8 +8340,7 @@
                   "description": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hrs. The effect is canceled if any Demon is summoned.\r\n\r\nImp: Increases your Shadow damage by 15%.\r\n\r\nVoidwalker: Restores 2% of your total Mana every 4 sec.\r\n\r\nSuccubus/Incubus: Increases your Fire damage by 15%.\r\n\r\nFelhunter: Restores 3% of your total Health every 4 sec.",
                   "spellId": 18788
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
+              ]
             },
             {
               "id": 105898,
@@ -11343,8 +11340,7 @@
                   "description": "Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%.",
                   "spellId": 415405
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132205.jpg"
+              ]
             },
             {
               "id": 105006,
@@ -11382,8 +11378,7 @@
                   "description": "Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.",
                   "spellId": 19454
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132218.jpg"
+              ]
             },
             {
               "id": 105007,
@@ -11401,8 +11396,7 @@
                   "description": "You deal 15% increased damage with all attacks while you do not have an active pet.",
                   "spellId": 415370
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132266.jpg"
+              ]
             },
             {
               "id": 105004,
