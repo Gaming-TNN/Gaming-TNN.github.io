@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T19:35:06.745Z",
+  "fetchedAt": "2026-12-07T19:46:06.260Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/profession/index?namespace=static-forever-us",
@@ -12,9 +12,7 @@
     },
     {
       "id": 185,
-      "name": "Cooking",
-      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/133971.jpg",
-      "iconSource": "profession-media"
+      "name": "Cooking"
     },
     {
       "id": 165,
