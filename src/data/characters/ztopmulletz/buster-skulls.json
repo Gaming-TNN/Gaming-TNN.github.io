@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T06:30:49.868Z",
+  "fetchedAt": "2026-12-07T06:45:48.328Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 36,
-    "experience": 59006,
+    "level": 37,
+    "experience": 7757,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796607694000,
+    "last_login_timestamp": 1796625202000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 70"
+          "value": 39,
+          "display_string": "Durability 39 / 70"
         }
       },
       {
@@ -491,8 +491,8 @@
           "second_item_modified_appearance_id": 77343
         },
         "durability": {
-          "value": 51,
-          "display_string": "Durability 51 / 70"
+          "value": 38,
+          "display_string": "Durability 38 / 70"
         }
       },
       {
@@ -694,8 +694,8 @@
           "item_modified_appearance_id": 104602
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 120"
+          "value": 58,
+          "display_string": "Durability 58 / 120"
         }
       },
       {
@@ -867,13 +867,15 @@
                 },
                 "name": "Scarlet Wristguards",
                 "id": 10333
-              }
+              },
+              "is_equipped": true
             }
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +10 Shadow Resistance.",
-              "required_count": 2
+              "display_string": "Set: +10 Shadow Resistance.",
+              "required_count": 2,
+              "is_active": true
             },
             {
               "display_string": "(3) Set: +30 Attack Power against Undead.",
@@ -892,7 +894,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Chain of the Scarlet Crusade (1/6)"
+          "display_string": "Chain of the Scarlet Crusade (2/6)"
         },
         "transmog": {
           "item": {
@@ -906,8 +908,8 @@
           "item_modified_appearance_id": 84223
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
@@ -1041,8 +1043,8 @@
           "item_modified_appearance_id": 198608
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 90"
+          "value": 53,
+          "display_string": "Durability 53 / 90"
         }
       },
       {
@@ -1193,33 +1195,33 @@
           "item_modified_appearance_id": 306411
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 60"
+          "value": 34,
+          "display_string": "Durability 34 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/251965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 251965
+          "id": 10333
         },
         "slot": {
           "type": "WRIST",
           "name": "Wrist"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Undead Knight's Bracers",
+        "name": "Scarlet Wristguards",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/251965?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10333?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 251965
+          "id": 10333
         },
         "item_class": {
           "key": {
@@ -1240,13 +1242,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 95,
+          "value": 104,
           "display": {
-            "display_string": "95 Armor",
+            "display_string": "104 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1258,44 +1260,12 @@
         "stats": [
           {
             "type": {
-              "type": "INTELLECT",
-              "name": "Intellect"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Intellect",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 11,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+11 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1306,13 +1276,110 @@
           }
         ],
         "sell_price": {
-          "value": 2404,
+          "value": 2864,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "24",
-            "copper": "4"
+            "silver": "28",
+            "copper": "64"
           }
+        },
+        "requirements": {
+          "level": {
+            "value": 31,
+            "display_string": "Requires Level 31"
+          }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/163?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Chain of the Scarlet Crusade",
+            "id": 163
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10329?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Belt",
+                "id": 10329
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10332?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Boots",
+                "id": 10332
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10328?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Chestpiece",
+                "id": 10328
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10331?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Gauntlets",
+                "id": 10331
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10330?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Leggings",
+                "id": 10330
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Wristguards",
+                "id": 10333
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +10 Shadow Resistance.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(3) Set: +30 Attack Power against Undead.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Improves your chance to hit by 1.0%.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Chain of the Scarlet Crusade (2/6)"
         },
         "transmog": {
           "item": {
@@ -1326,8 +1393,8 @@
           "item_modified_appearance_id": 104604
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 35"
+          "value": 36,
+          "display_string": "Durability 36 / 40"
         }
       },
       {
@@ -1449,8 +1516,8 @@
           "item_modified_appearance_id": 158301
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 40"
+          "value": 22,
+          "display_string": "Durability 22 / 40"
         }
       },
       {
@@ -1835,6 +1902,23 @@
           },
           "id": 9446
         },
+        "enchantments": [
+          {
+            "display_string": "Sharpened +6",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7964?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Solid Sharpening Stone",
+              "id": 7964
+            },
+            "enchantment_id": 483,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -1932,8 +2016,8 @@
           "item_modified_appearance_id": 161278
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 90"
+          "value": 54,
+          "display_string": "Durability 54 / 90"
         }
       },
       {
@@ -2114,8 +2198,8 @@
           "item_modified_appearance_id": 160906
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 100"
+          "value": 65,
+          "display_string": "Durability 65 / 100"
         }
       },
       {
@@ -2251,8 +2335,8 @@
           }
         },
         "durability": {
-          "value": 196,
-          "display_string": "Durability 196 / 240"
+          "value": 171,
+          "display_string": "Durability 171 / 240"
         }
       }
     ],
@@ -2319,13 +2403,15 @@
               },
               "name": "Scarlet Wristguards",
               "id": 10333
-            }
+            },
+            "is_equipped": true
           }
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +10 Shadow Resistance.",
-            "required_count": 2
+            "display_string": "Set: +10 Shadow Resistance.",
+            "required_count": 2,
+            "is_active": true
           },
           {
             "display_string": "(3) Set: +30 Attack Power against Undead.",
@@ -2344,7 +2430,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Chain of the Scarlet Crusade (1/6)"
+        "display_string": "Chain of the Scarlet Crusade (2/6)"
       }
     ]
   },
@@ -2563,15 +2649,15 @@
                     "name": "Bastion",
                     "id": 16538
                   },
-                  "description": "Increases all damage you deal by 4% while a shield is equipped.",
+                  "description": "Increases all damage you deal by 6% while a shield is equipped.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 2
+                "talent_rank": 3
               }
             ],
             "specialization_name": "Protection",
-            "spent_points": 27
+            "spent_points": 28
           }
         ]
       }
@@ -3558,7 +3644,7 @@
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "9625": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
     "10329": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
-    "251965": "https://render.worldofwarcraft.com/forever-us/icons/56/132615.jpg",
+    "10333": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
     "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
     "273842": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
     "274068": "https://render.worldofwarcraft.com/forever-us/icons/56/133278.jpg",
@@ -3568,7 +3654,7 @@
     "286992": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg"
   },
   "statistics": {
-    "health": 2641,
+    "health": 2770,
     "power": 100,
     "power_type": {
       "key": {
@@ -3583,24 +3669,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 71,
-      "effective": 135
+      "base": 72,
+      "effective": 133
     },
     "agility": {
-      "base": 48,
-      "effective": 52
+      "base": 49,
+      "effective": 53
     },
     "intellect": {
       "base": 23,
-      "effective": 26
+      "effective": 23
     },
     "stamina": {
-      "base": 67,
-      "effective": 160
+      "base": 69,
+      "effective": 167
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.3315997,
+      "value": 4.306,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3628,11 +3714,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 378,
-    "main_hand_damage_min": 74.77601,
-    "main_hand_damage_max": 98.69601,
+    "attack_power": 377,
+    "main_hand_damage_min": 82.44529,
+    "main_hand_damage_max": 106.82529,
     "main_hand_speed": 1.7,
-    "main_hand_dps": 51.02118,
+    "main_hand_dps": 55.667812,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3648,26 +3734,26 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 384,
-      "effective": 2574
+      "effective": 2585
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.6516,
+      "value": 4.626,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.3199997,
+      "value": 5.2799997,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.32,
+      "value": 10.28,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.9315999,
+      "value": 3.9060001,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3685,16 +3771,16 @@
       "effective": 44
     },
     "defense": {
-      "base": 180,
-      "effective": 188
+      "base": 184,
+      "effective": 192
     },
     "fire_resistance": {
       "base": 0,
       "effective": 0
     },
     "shadow_resistance": {
-      "base": 0,
-      "effective": 0
+      "base": 10,
+      "effective": 10
     },
     "nature_resistance": {
       "base": 0,
@@ -3709,9 +3795,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 140,
-    "ranged_damage_min": 46.8,
-    "ranged_damage_max": 71.759995,
+    "ranged_attack_power": 143,
+    "ranged_damage_min": 48.108856,
+    "ranged_damage_max": 73.54885,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
