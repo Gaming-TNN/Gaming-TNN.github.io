@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T11:16:08.226Z",
+  "fetchedAt": "2026-12-07T11:30:59.655Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8295,8 +8295,7 @@
                   "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
                   "spellId": 1225214
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg"
+              ]
             },
             {
               "id": 105901,
@@ -8324,8 +8323,7 @@
                   "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
                   "spellId": 18754
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg"
+              ]
             },
             {
               "id": 105900,
@@ -11320,8 +11318,7 @@
                   "description": "Increases your Attack Power by 100% of your Intellect.",
                   "spellId": 1223984
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132217.jpg"
+              ]
             },
             {
               "id": 105005,
@@ -11346,8 +11343,7 @@
                   "description": "Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%.",
                   "spellId": 415405
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132205.jpg"
+              ]
             },
             {
               "id": 105006,
