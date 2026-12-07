@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-07T13:16:09.245Z",
+  "fetchedAt": "2026-12-07T13:31:02.593Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5539,8 +5539,7 @@
                   "description": "Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by 30%, gives your Frost Ward a 20% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by 20%.",
                   "spellId": 11189
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 105779,
@@ -5578,8 +5577,7 @@
                   "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
                   "spellId": 11070
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135846.jpg"
+              ]
             },
             {
               "id": 105778,
@@ -5607,8 +5605,7 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
+              ]
             },
             {
               "id": 105777,
