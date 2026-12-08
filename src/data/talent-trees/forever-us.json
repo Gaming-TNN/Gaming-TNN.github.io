@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T11:01:08.424Z",
+  "fetchedAt": "2026-12-08T11:15:56.715Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4998,8 +4998,7 @@
                   "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
                   "spellId": 15058
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136222.jpg"
+              ]
             },
             {
               "id": 105798,
@@ -5019,8 +5018,7 @@
                   "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
                   "spellId": 12042
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136048.jpg"
+              ]
             }
           ]
         },
@@ -5068,8 +5066,7 @@
                   "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
                   "spellId": 18459
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg"
+              ]
             },
             {
               "id": 105795,
@@ -7988,8 +7985,7 @@
                   "description": "Increases the damage done or health drained by your Drain Life, Drain Soul, and Wrack spells by 12% per each of your Corruption, Siphon Life, and Bane of Agony effects active on the target, up to a maximum increase of 36%.",
                   "spellId": 17804
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136169.jpg"
+              ]
             },
             {
               "id": 105910,
@@ -8027,8 +8023,7 @@
                   "description": "Increases the damage dealt or life drained by your Shadow spells by 10%.",
                   "spellId": 18271
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136195.jpg"
+              ]
             },
             {
               "id": 105909,
@@ -8048,8 +8043,7 @@
                   "description": "Tears the target apart from within for 6 sec, inflicting 124 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
                   "spellId": 1316697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460687.jpg"
+              ]
             }
           ]
         },
@@ -11006,8 +11000,7 @@
                   "description": "Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat.",
                   "spellId": 19577
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132111.jpg"
+              ]
             },
             {
               "id": 104963,
