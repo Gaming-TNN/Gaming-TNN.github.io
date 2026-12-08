@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T03:31:15.058Z",
+  "fetchedAt": "2026-12-08T03:45:58.406Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3167,8 +3167,7 @@
                   "description": "Reduces the Energy cost of your Expose Armor ability by 10, and refunds 2 Combo Points when cast with 5 Combo Points.",
                   "spellId": 14168
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132354.jpg"
+              ]
             },
             {
               "id": 105739,
@@ -3196,8 +3195,7 @@
                   "description": "Increases the duration of your Slice and Dice ability by 45%.",
                   "spellId": 14165
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132306.jpg"
+              ]
             },
             {
               "id": 105720,
@@ -3220,8 +3218,7 @@
                   "description": "Increases your maximum Energy by 10.",
                   "spellId": 14983
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136023.jpg"
+              ]
             },
             {
               "id": 105718,
@@ -6071,8 +6068,7 @@
                   "description": "Your Smite and Penance spells deal 10% increased damage to targets afflicted with your Holy Fire or Shadow Word: Pain.",
                   "spellId": 1309969
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135972.jpg"
+              ]
             },
             {
               "id": 105850,
@@ -6095,8 +6091,7 @@
                   "description": "Increases your damage with Wands by 25%.",
                   "spellId": 14524
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg"
+              ]
             },
             {
               "id": 105849,
@@ -6134,8 +6129,7 @@
                   "description": "Increases the damage and healing of your instant cast spells by 5%.",
                   "spellId": 1225132
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135969.jpg"
+              ]
             },
             {
               "id": 105848,
@@ -12066,8 +12060,7 @@
                   "description": "Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec.",
                   "spellId": 1310532
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132215.jpg"
+              ]
             },
             {
               "id": 110860,
@@ -12090,8 +12083,7 @@
                   "description": "Reduces the cooldown of your Trap and Deterrence abilities by 40%.",
                   "spellId": 1310496
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132178.jpg"
+              ]
             },
             {
               "id": 104981,
@@ -12109,8 +12101,7 @@
                   "description": "A powerful kick that deals 100% melee weapon damage and increases movement speed by 30% for 3 sec. Strider Kick shares its cooldown with Aimed Shot and Multi-Shot.\r\n",
                   "spellId": 1317257
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132198.jpg"
+              ]
             },
             {
               "id": 110859,
