@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T15:16:56.087Z",
+  "fetchedAt": "2026-12-08T15:31:06.426Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 211 to 224 Holy damage to an enemy, or 354 to 365 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 209 to 223 Holy damage to an enemy, or 347 to 358 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 399 to 418. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 112 Holy damage, 221 to 225 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 111 to 113 Holy damage, 220 to 225 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -3003,7 +3003,8 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
             }
           ]
         }
@@ -3048,7 +3049,8 @@
                   "description": "Increases the duration of your Gouge ability by 1.5 sec.",
                   "spellId": 13741
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
             },
             {
               "id": 105723,
@@ -4804,7 +4806,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 179 to 182 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 180 to 171 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4904,7 +4906,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 412 to 486 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 429 to 445 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5273,7 +5275,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 411 to 434 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 448 to 449 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5450,7 +5452,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 195 to 229 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 192 to 226 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6657,9 +6659,6 @@
                   "spellId": 14889
                 }
               ],
-              "aliasTalentIds": [
-                135395
-              ],
               "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135967.jpg"
             },
             {
@@ -6755,7 +6754,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 108 to 117. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 46 to 51 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8858,7 +8857,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 197 to 208 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 206 to 203 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8939,7 +8938,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 241 to 246 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 211 to 253 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9077,7 +9076,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 328 to 344 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 339 to 348 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -11600,45 +11599,6 @@
                 }
               ],
               "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1412205.jpg"
-            },
-            {
-              "id": 105003,
-              "talentId": 134468,
-              "spellId": 19464,
-              "name": "Improved Serpent Sting",
-              "maxRank": 5,
-              "row": 6,
-              "col": 10,
-              "lockedBy": [],
-              "unlocks": [],
-              "ranks": [
-                {
-                  "rank": 1,
-                  "description": "Increases the damage done by your Serpent Sting by 2%.",
-                  "spellId": 19464
-                },
-                {
-                  "rank": 2,
-                  "description": "Increases the damage done by your Serpent Sting by 4%.",
-                  "spellId": 19464
-                },
-                {
-                  "rank": 3,
-                  "description": "Increases the damage done by your Serpent Sting by 6%.",
-                  "spellId": 19464
-                },
-                {
-                  "rank": 4,
-                  "description": "Increases the damage done by your Serpent Sting by 8%.",
-                  "spellId": 19464
-                },
-                {
-                  "rank": 5,
-                  "description": "Increases the damage done by your Serpent Sting by 10%.",
-                  "spellId": 19464
-                }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
             }
           ]
         },
@@ -12169,45 +12129,6 @@
                 }
               ],
               "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
-            },
-            {
-              "id": 104982,
-              "talentId": 134447,
-              "spellId": 19168,
-              "name": "Lightning Reflexes",
-              "maxRank": 5,
-              "row": 7,
-              "col": 17,
-              "lockedBy": [],
-              "unlocks": [],
-              "ranks": [
-                {
-                  "rank": 1,
-                  "description": "Increases your Agility by 3%.",
-                  "spellId": 19168
-                },
-                {
-                  "rank": 2,
-                  "description": "Increases your Agility by 6%.",
-                  "spellId": 19168
-                },
-                {
-                  "rank": 3,
-                  "description": "Increases your Agility by 9%.",
-                  "spellId": 19168
-                },
-                {
-                  "rank": 4,
-                  "description": "Increases your Agility by 12%.",
-                  "spellId": 19168
-                },
-                {
-                  "rank": 5,
-                  "description": "Increases your Agility by 15%.",
-                  "spellId": 19168
-                }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg"
             }
           ]
         }
