@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-08T02:30:49.185Z",
+  "fetchedAt": "2026-12-08T02:45:57.845Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796619039000,
+    "last_login_timestamp": 1796697455000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
