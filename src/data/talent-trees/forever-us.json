@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T16:46:00.212Z",
+  "fetchedAt": "2026-12-09T17:01:02.492Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3003,8 +3003,7 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
+              ]
             }
           ]
         }
@@ -5850,8 +5849,7 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
+              ]
             },
             {
               "id": 105768,
@@ -5879,8 +5877,7 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
+              ]
             },
             {
               "id": 105765,
