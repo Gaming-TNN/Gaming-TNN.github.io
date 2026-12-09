@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T09:31:14.020Z",
+  "fetchedAt": "2026-12-09T09:46:10.394Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3003,8 +3003,7 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
+              ]
             }
           ]
         }
@@ -3049,8 +3048,7 @@
                   "description": "Increases the duration of your Gouge ability by 1.5 sec.",
                   "spellId": 13741
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
+              ]
             },
             {
               "id": 105723,
@@ -3073,8 +3071,7 @@
                   "description": "After killing a non-trivial enemy, gives you a 40% increased critical strike chance on your next Sinister Strike, Backstab, Ambush, Mutilate, or Ghostly Strike. Lasts 20 sec.",
                   "spellId": 14144
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132151.jpg"
+              ]
             },
             {
               "id": 105722,
@@ -5908,8 +5905,7 @@
                   "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
                   "spellId": 11190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135852.jpg"
+              ]
             },
             {
               "id": 105766,
@@ -5929,8 +5925,7 @@
                   "description": "Finishes the remaining cooldown on all your other Frost spells.",
                   "spellId": 12472
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
+              ]
             },
             {
               "id": 105764,
@@ -5955,8 +5950,7 @@
                   "description": "Gives your Chill effects a 15% chance to grant you the Fingers of Frost effect, which treats your next 2 spells cast as if the target were Frozen. Lasts 15 sec.",
                   "spellId": 400647
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236227.jpg"
+              ]
             },
             {
               "id": 105763,
@@ -8941,8 +8935,7 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 211 to 253 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
+              ]
             },
             {
               "id": 105878,
@@ -8967,8 +8960,7 @@
                   "description": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
                   "spellId": 18073
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
+              ]
             },
             {
               "id": 105876,
@@ -8988,8 +8980,7 @@
                   "description": "Afflicts the target for 5 min, causing 15% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Bane of Havoc is limited to 1 target, and only one Bane per Warlock can be active on any one target.",
                   "spellId": 1225228
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460695.jpg"
+              ]
             },
             {
               "id": 105877,
@@ -11998,8 +11989,7 @@
                   "description": "Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
                   "spellId": 440529
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg"
+              ]
             },
             {
               "id": 104985,
@@ -12024,8 +12014,7 @@
                   "description": "Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec.",
                   "spellId": 1310532
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132215.jpg"
+              ]
             },
             {
               "id": 110860,
@@ -12048,8 +12037,7 @@
                   "description": "Reduces the cooldown of your Trap and Deterrence abilities by 40%.",
                   "spellId": 1310496
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132178.jpg"
+              ]
             },
             {
               "id": 104981,
