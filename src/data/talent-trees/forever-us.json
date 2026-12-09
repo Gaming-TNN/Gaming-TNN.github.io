@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T03:31:08.266Z",
+  "fetchedAt": "2026-12-09T03:45:59.154Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -10045,8 +10045,7 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
+              ]
             },
             {
               "id": 105928,
@@ -10074,8 +10073,7 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 105930,
@@ -10095,8 +10093,7 @@
                   "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
                   "spellId": 23881
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
+              ]
             }
           ]
         },
@@ -13118,8 +13115,7 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
+              ]
             },
             {
               "id": 104740,
