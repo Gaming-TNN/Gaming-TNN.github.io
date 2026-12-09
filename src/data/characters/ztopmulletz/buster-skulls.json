@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T23:15:50.661Z",
+  "fetchedAt": "2026-12-09T23:30:50.376Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 38,
-    "experience": 52215,
+    "experience": 53709,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796857994000,
+    "last_login_timestamp": 1796858665000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 66,
-          "display_string": "Durability 66 / 70"
+          "value": 65,
+          "display_string": "Durability 65 / 70"
         }
       },
       {
@@ -651,8 +651,8 @@
           "item_modified_appearance_id": 158793
         },
         "durability": {
-          "value": 118,
-          "display_string": "Durability 118 / 120"
+          "value": 117,
+          "display_string": "Durability 117 / 120"
         }
       },
       {
@@ -865,8 +865,8 @@
           "item_modified_appearance_id": 157009
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1000,8 +1000,8 @@
           "item_modified_appearance_id": 157011
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 90"
+          "value": 86,
+          "display_string": "Durability 86 / 90"
         }
       },
       {
@@ -1443,8 +1443,8 @@
           "item_modified_appearance_id": 306408
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1955,8 +1955,8 @@
           }
         },
         "durability": {
-          "value": 102,
-          "display_string": "Durability 102 / 105"
+          "value": 101,
+          "display_string": "Durability 101 / 105"
         }
       },
       {
@@ -2651,7 +2651,7 @@
         },
         "tiers": [
           {
-            "skill_points": 245,
+            "skill_points": 246,
             "max_skill_points": 300,
             "tier": {
               "name": "Mining",
