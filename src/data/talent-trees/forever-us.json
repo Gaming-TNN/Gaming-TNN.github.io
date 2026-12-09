@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T04:00:58.622Z",
+  "fetchedAt": "2026-12-09T04:16:10.017Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8442,7 +8442,8 @@
                   "description": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
                   "spellId": 1293695
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg"
             },
             {
               "id": 105894,
