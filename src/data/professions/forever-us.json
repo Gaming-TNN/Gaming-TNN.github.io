@@ -1,14 +1,12 @@
 {
-  "fetchedAt": "2026-12-09T08:46:02.567Z",
+  "fetchedAt": "2026-12-09T09:01:08.297Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/profession/index?namespace=static-forever-us",
   "professions": [
     {
       "id": 197,
-      "name": "Tailoring",
-      "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136249.jpg",
-      "iconSource": "profession-media"
+      "name": "Tailoring"
     },
     {
       "id": 185,
