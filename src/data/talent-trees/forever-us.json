@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T20:30:58.438Z",
+  "fetchedAt": "2026-12-09T20:46:14.397Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -12251,7 +12251,8 @@
                   "description": "Your Critical Strikes with direct damage spells increase your chance to get a Critical Strike with melee attacks by 9% for 10 sec.",
                   "spellId": 30160
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135791.jpg"
             },
             {
               "id": 104767,
