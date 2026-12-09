@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T12:31:08.540Z",
+  "fetchedAt": "2026-12-09T12:46:04.321Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6392,8 +6392,7 @@
                   "description": "Increases the Armor bonus of your Inner Fire spell by 45% and increases its total charges by 12.",
                   "spellId": 14747
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135926.jpg"
+              ]
             },
             {
               "id": 105838,
@@ -6416,8 +6415,7 @@
                   "description": "Reduces the casting time of your Mana Burn spell by 1.0 sec.",
                   "spellId": 14750
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
+              ]
             },
             {
               "id": 105839,
@@ -6439,8 +6437,7 @@
                   "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
                   "spellId": 402000
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135948.jpg"
+              ]
             },
             {
               "id": 105834,
@@ -9402,8 +9399,7 @@
                   "description": "Increases the critical strike damage bonus of your abilities by 20%.",
                   "spellId": 16493
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg"
+              ]
             },
             {
               "id": 110524,
@@ -9426,8 +9422,7 @@
                   "description": "Grants your Main Hand melee attacks against enemies afflicted by your Rend a 20% chance to allow an activation of Overpower.",
                   "spellId": 1289682
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135271.jpg"
+              ]
             },
             {
               "id": 105945,
@@ -12451,8 +12446,7 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 29062
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg"
+              ]
             },
             {
               "id": 104762,
