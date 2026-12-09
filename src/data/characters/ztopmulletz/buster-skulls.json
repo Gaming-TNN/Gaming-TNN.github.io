@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T08:30:51.972Z",
+  "fetchedAt": "2026-12-09T08:45:49.827Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 37,
-    "experience": 29158,
+    "level": 38,
+    "experience": 19192,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796779800000,
+    "last_login_timestamp": 1796805149000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -234,42 +234,42 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134110?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/284400?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Helm",
-            "id": 134110
+            "name": "Foreman's Helm",
+            "id": 284400
           },
-          "display_string": "Transmogrified to:\nHidden Helm",
-          "item_modified_appearance_id": 77344
+          "display_string": "Transmogrified to:\nForeman's Helm",
+          "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274068?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10711?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274068
+          "id": 10711
         },
         "slot": {
           "type": "NECK",
           "name": "Neck"
         },
         "quantity": 1,
-        "context": 1,
+        "context": 11,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Thermaplugg Medal of Honor",
+        "name": "Dragon's Blood Necklace",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274068?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10711?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274068
+          "id": 10711
         },
         "item_class": {
           "key": {
@@ -299,9 +299,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 12,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+12 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -312,30 +312,13 @@
           },
           {
             "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
+              "type": "BLOCK_VALUE",
+              "name": "Block Value"
             },
-            "value": 10,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+10 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Spirit",
+              "display_string": "+8 Block Value",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -346,21 +329,14 @@
           }
         ],
         "sell_price": {
-          "value": 3223,
+          "value": 7201,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "32",
-            "copper": "23"
+            "silver": "72",
+            "copper": "1"
           }
         },
-        "requirements": {
-          "level": {
-            "value": 29,
-            "display_string": "Requires Level 29"
-          }
-        },
-        "description": "Azeroth's Best Pummeler",
         "is_subclass_hidden": true
       },
       {
@@ -471,28 +447,9 @@
             "display_string": "Requires Level 28"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Hidden Shoulder",
-            "id": 134112
-          },
-          "display_string": "Transmogrified to:\nHidden Shoulder\nHidden Shoulder",
-          "item_modified_appearance_id": 77343,
-          "second_item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134112?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Hidden Shoulder",
-            "id": 134112
-          },
-          "second_item_modified_appearance_id": 77343
-        },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 70"
+          "value": 67,
+          "display_string": "Durability 67 / 70"
         }
       },
       {
@@ -549,13 +506,13 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/6125?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/142503?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Brawler's Harness",
-            "id": 6125
+            "name": "Hidden Shirt",
+            "id": 142503
           },
-          "display_string": "Transmogrified to:\nBrawler's Harness",
-          "item_modified_appearance_id": 158325
+          "display_string": "Transmogrified to:\nHidden Shirt",
+          "item_modified_appearance_id": 83202
         },
         "is_subclass_hidden": true
       },
@@ -685,17 +642,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/168659?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/7133?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Chestpiece",
-            "id": 168659
+            "name": "Brutal Hauberk",
+            "id": 7133
           },
-          "display_string": "Transmogrified to:\nHidden Chestpiece",
-          "item_modified_appearance_id": 104602
+          "display_string": "Transmogrified to:\nBrutal Hauberk",
+          "item_modified_appearance_id": 158793
         },
         "durability": {
-          "value": 103,
-          "display_string": "Durability 103 / 120"
+          "value": 117,
+          "display_string": "Durability 117 / 120"
         }
       },
       {
@@ -899,17 +856,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/143539?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/2857?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Belt",
-            "id": 143539
+            "name": "Runed Copper Belt",
+            "id": 2857
           },
-          "display_string": "Transmogrified to:\nHidden Belt",
-          "item_modified_appearance_id": 84223
+          "display_string": "Transmogrified to:\nRuned Copper Belt",
+          "item_modified_appearance_id": 157009
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1034,59 +991,41 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/216696?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/2865?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Pants",
-            "id": 216696
+            "name": "Rough Bronze Leggings",
+            "id": 2865
           },
-          "display_string": "Transmogrified to:\nHidden Pants",
-          "item_modified_appearance_id": 198608
+          "display_string": "Transmogrified to:\nRough Bronze Leggings",
+          "item_modified_appearance_id": 157011
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 90"
+          "value": 88,
+          "display_string": "Durability 88 / 90"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273842?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/1678?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273842
+          "id": 1678
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Stamina +3 and Armor +24",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/4265?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Heavy Armor Kit",
-              "id": 4265
-            },
-            "enchantment_id": 8484,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Treacherous Treads",
+        "name": "Black Ogre Kickers",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273842?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/1678?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273842
+          "id": 1678
         },
         "item_class": {
           "key": {
@@ -1107,13 +1046,13 @@
           "name": "Feet"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 145,
+          "value": 177,
           "display": {
-            "display_string": "145 Armor",
+            "display_string": "177 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1128,9 +1067,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 5,
+            "value": 6,
             "display": {
-              "display_string": "+5 Strength",
+              "display_string": "+6 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1144,9 +1083,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 14,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1156,47 +1095,35 @@
             }
           }
         ],
-        "spells": [
-          {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1292683?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Increase Threat All 01",
-              "id": 1292683
-            },
-            "description": "Equip: Increases all threat generated by 1%."
-          }
-        ],
         "sell_price": {
-          "value": 2056,
+          "value": 4581,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "20",
-            "copper": "56"
+            "silver": "45",
+            "copper": "81"
           }
         },
         "requirements": {
           "level": {
-            "value": 23,
-            "display_string": "Requires Level 23"
+            "value": 36,
+            "display_string": "Requires Level 36"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/271211?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/4073?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Vilewalkers",
-            "id": 271211
+            "name": "Glimmering Mail Greaves",
+            "id": 4073
           },
-          "display_string": "Transmogrified to:\nVilewalkers",
-          "item_modified_appearance_id": 306411
+          "display_string": "Transmogrified to:\nGlimmering Mail Greaves",
+          "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 59,
+          "display_string": "Durability 59 / 60"
         }
       },
       {
@@ -1384,17 +1311,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/168665?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/2868?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Bracers",
-            "id": 168665
+            "name": "Patterned Bronze Bracers",
+            "id": 2868
           },
-          "display_string": "Transmogrified to:\nHidden Bracers",
-          "item_modified_appearance_id": 104604
+          "display_string": "Transmogrified to:\nPatterned Bronze Bracers",
+          "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1507,17 +1434,17 @@
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/6063?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/271208?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Cold Steel Gauntlets",
-            "id": 6063
+            "name": "Grip of Fear",
+            "id": 271208
           },
-          "display_string": "Transmogrified to:\nCold Steel Gauntlets",
-          "item_modified_appearance_id": 158301
+          "display_string": "Transmogrified to:\nGrip of Fear",
+          "item_modified_appearance_id": 306408
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1778,9 +1705,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6340?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/4726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6340
+          "id": 4726
         },
         "slot": {
           "type": "BACK",
@@ -1789,15 +1716,15 @@
         "quantity": 1,
         "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Fenrus' Hide",
+        "name": "Chief Brigadier Cloak",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6340?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/4726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6340
+          "id": 4726
         },
         "item_class": {
           "key": {
@@ -1818,13 +1745,13 @@
           "name": "Back"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 22,
+          "value": 24,
           "display": {
-            "display_string": "22 Armor",
+            "display_string": "24 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1839,9 +1766,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 4,
+            "value": 3,
             "display": {
-              "display_string": "+4 Agility",
+              "display_string": "+3 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1855,9 +1782,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 6,
+            "value": 7,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+7 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1868,56 +1795,55 @@
           }
         ],
         "sell_price": {
-          "value": 1215,
+          "value": 2340,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "12",
-            "copper": "15"
+            "silver": "23",
+            "copper": "40"
           }
         },
         "requirements": {
           "level": {
-            "value": 22,
-            "display_string": "Requires Level 22"
+            "value": 31,
+            "display_string": "Requires Level 31"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/134111?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/6381?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Hidden Cloak",
-            "id": 134111
+            "name": "Bright Cloak",
+            "id": 6381
           },
-          "display_string": "Transmogrified to:\nHidden Cloak",
-          "item_modified_appearance_id": 77345
+          "display_string": "Transmogrified to:\nBright Cloak",
+          "item_modified_appearance_id": 158437
         },
         "is_subclass_hidden": true
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9446?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/868?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9446
+          "id": 868
         },
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Electrocutioner Leg",
+        "name": "Ardent Custodian",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9446?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/868?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9446
+          "id": 868
         },
         "item_class": {
           "key": {
@@ -1928,79 +1854,103 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Sword",
-          "id": 7
+          "name": "Mace",
+          "id": 4
         },
         "inventory_type": {
           "type": "WEAPONMAINHAND",
           "name": "Main Hand"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 26,
-            "max_value": 49,
-            "display_string": "26 - 49 Damage",
+            "min_value": 48,
+            "max_value": 90,
+            "display_string": "48 - 90 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 1700,
-            "display_string": "Speed 1.70"
+            "value": 2100,
+            "display_string": "Speed 2.10"
           },
           "dps": {
-            "value": 22.058823,
-            "display_string": "(22.1 damage per second)"
+            "value": 32.85714,
+            "display_string": "(32.9 damage per second)"
           }
         },
-        "spells": [
+        "stats": [
           {
-            "spell": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1292851?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Lightning Bolt",
-              "id": 1292851
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
-            "description": "Chance on hit: Blasts a target for 19 to 37 Nature damage. Mechanical targets take 2x damage."
+            "value": 5,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+5 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 100,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+100 Bonus Armor",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 7892,
+          "value": 21532,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "78",
-            "copper": "92"
+            "gold": "2",
+            "silver": "15",
+            "copper": "32"
           }
         },
         "requirements": {
           "level": {
-            "value": 29,
-            "display_string": "Requires Level 29"
+            "value": 38,
+            "display_string": "Requires Level 38"
           }
         },
         "transmog": {
           "item": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/14145?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item/9446?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Cursed Felblade",
-            "id": 14145
+            "name": "Electrocutioner Leg",
+            "id": 9446
           },
-          "display_string": "Transmogrified to:\nCursed Felblade",
-          "item_modified_appearance_id": 161278
+          "display_string": "Transmogrified to:\nElectrocutioner Leg",
+          "item_modified_appearance_id": 159366
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 90"
+          "value": 103,
+          "display_string": "Durability 103 / 105"
         }
       },
       {
@@ -2169,20 +2119,9 @@
             "display_string": "Requires Level 29"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/13245?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Kresh's Back",
-            "id": 13245
-          },
-          "display_string": "Transmogrified to:\nKresh's Back",
-          "item_modified_appearance_id": 160906
-        },
         "durability": {
-          "value": 91,
-          "display_string": "Durability 91 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -2318,8 +2257,8 @@
           }
         },
         "durability": {
-          "value": 237,
-          "display_string": "Durability 237 / 240"
+          "value": 240,
+          "display_string": "Durability 240 / 240"
         }
       }
     ],
@@ -2632,15 +2571,15 @@
                     "name": "Bastion",
                     "id": 16538
                   },
-                  "description": "Increases all damage you deal by 6% while a shield is equipped.",
+                  "description": "Increases all damage you deal by 8% while a shield is equipped.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 3
+                "talent_rank": 4
               }
             ],
             "specialization_name": "Protection",
-            "spent_points": 28
+            "spent_points": 29
           }
         ]
       }
@@ -2706,7 +2645,7 @@
         },
         "tiers": [
           {
-            "skill_points": 232,
+            "skill_points": 241,
             "max_skill_points": 300,
             "tier": {
               "name": "Mining",
@@ -2778,6 +2717,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5386?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Truesilver",
+                "id": 5386
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/5387?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Smelt Mithril",
@@ -2804,7 +2750,7 @@
         },
         "tiers": [
           {
-            "skill_points": 193,
+            "skill_points": 210,
             "max_skill_points": 225,
             "tier": {
               "name": "Blacksmithing",
@@ -2978,6 +2924,13 @@
                 },
                 "name": "Heavy Grinding Stone",
                 "id": 1868
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5343?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Blue Glittering Axe",
+                "id": 5343
               },
               {
                 "key": {
@@ -3286,6 +3239,13 @@
                 },
                 "name": "Veteran's Silvered Chain Helm",
                 "id": 54740
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54751?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hard Gold Pauldrons",
+                "id": 54751
               },
               {
                 "key": {
@@ -3618,26 +3578,26 @@
     ]
   },
   "itemIcons": {
+    "868": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
+    "1678": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
     "3844": "https://render.worldofwarcraft.com/forever-us/icons/56/132624.jpg",
+    "4726": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
-    "6340": "https://render.worldofwarcraft.com/forever-us/icons/56/134367.jpg",
     "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
-    "9446": "https://render.worldofwarcraft.com/forever-us/icons/56/135340.jpg",
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "9625": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
     "10329": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
     "10333": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
+    "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
     "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
-    "273842": "https://render.worldofwarcraft.com/forever-us/icons/56/132536.jpg",
-    "274068": "https://render.worldofwarcraft.com/forever-us/icons/56/133278.jpg",
     "274290": "https://render.worldofwarcraft.com/forever-us/icons/56/134953.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
     "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
     "286992": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg"
   },
   "statistics": {
-    "health": 2770,
+    "health": 2986,
     "power": 100,
     "power_type": {
       "key": {
@@ -3652,11 +3612,11 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 72,
-      "effective": 133
+      "base": 74,
+      "effective": 136
     },
     "agility": {
-      "base": 49,
+      "base": 50,
       "effective": 53
     },
     "intellect": {
@@ -3664,12 +3624,12 @@
       "effective": 23
     },
     "stamina": {
-      "base": 69,
-      "effective": 167
+      "base": 70,
+      "effective": 179
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.306,
+      "value": 3.6481998,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3682,7 +3642,7 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 384,
+    "bonus_armor": 460,
     "lifesteal": {
       "rating_bonus": 0,
       "value": 0,
@@ -3697,11 +3657,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 377,
-    "main_hand_damage_min": 76.08529,
-    "main_hand_damage_max": 100.46529,
-    "main_hand_speed": 1.7,
-    "main_hand_dps": 51.926636,
+    "attack_power": 376,
+    "main_hand_damage_min": 112.752,
+    "main_hand_damage_max": 158.112,
+    "main_hand_speed": 2.1,
+    "main_hand_dps": 64.49143,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3716,27 +3676,27 @@
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
-      "base": 384,
-      "effective": 2585
+      "base": 460,
+      "effective": 2695
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.626,
+      "value": 4.6482,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.2799997,
+      "value": 5.44,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.28,
+      "value": 10.44,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.9060001,
+      "value": 3.8082,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3751,11 +3711,11 @@
     },
     "spirit": {
       "base": 38,
-      "effective": 44
+      "effective": 38
     },
     "defense": {
-      "base": 184,
-      "effective": 192
+      "base": 188,
+      "effective": 201
     },
     "fire_resistance": {
       "base": 0,
@@ -3778,9 +3738,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 143,
-    "ranged_damage_min": 48.108856,
-    "ranged_damage_max": 73.54885,
+    "ranged_attack_power": 134,
+    "ranged_damage_min": 47.766857,
+    "ranged_damage_max": 73.68686,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
