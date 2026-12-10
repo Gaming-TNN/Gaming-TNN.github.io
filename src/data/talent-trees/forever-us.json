@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T11:01:03.608Z",
+  "fetchedAt": "2026-12-10T11:16:08.639Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8292,7 +8292,8 @@
                   "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
                   "spellId": 1225214
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg"
             },
             {
               "id": 105901,
@@ -8320,7 +8321,8 @@
                   "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
                   "spellId": 18754
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg"
             },
             {
               "id": 105900,
@@ -8340,7 +8342,8 @@
                   "description": "When activated, sacrifices your summoned Demon to enhance the opposing aspect of your power, granting you an effect that lasts 2 hrs. The effect is canceled if any Demon is summoned.\r\n\r\nImp: Increases your Shadow damage by 15%.\r\n\r\nVoidwalker: Restores 2% of your total Mana every 4 sec.\r\n\r\nSuccubus/Incubus: Increases your Fire damage by 15%.\r\n\r\nFelhunter: Restores 3% of your total Health every 4 sec.",
                   "spellId": 18788
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
             },
             {
               "id": 105898,
@@ -11314,7 +11317,8 @@
                   "description": "Increases your Attack Power by 100% of your Intellect.",
                   "spellId": 1223984
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132217.jpg"
             },
             {
               "id": 105005,
@@ -11378,7 +11382,8 @@
                   "description": "Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.",
                   "spellId": 19454
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132218.jpg"
             },
             {
               "id": 105007,
@@ -11396,7 +11401,8 @@
                   "description": "You deal 15% increased damage with all attacks while you do not have an active pet.",
                   "spellId": 415370
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132266.jpg"
             },
             {
               "id": 105004,
