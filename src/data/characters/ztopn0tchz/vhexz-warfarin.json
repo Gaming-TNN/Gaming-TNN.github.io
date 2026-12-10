@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T06:30:48.576Z",
+  "fetchedAt": "2026-12-10T06:45:52.016Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 7
     },
     "level": 40,
-    "experience": 5926,
+    "experience": 10150,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796707363000,
+    "last_login_timestamp": 1796884424000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -473,8 +473,8 @@
           }
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 60"
+          "value": 57,
+          "display_string": "Durability 57 / 60"
         }
       },
       {
@@ -2405,7 +2405,7 @@
         },
         "tiers": [
           {
-            "skill_points": 251,
+            "skill_points": 253,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
