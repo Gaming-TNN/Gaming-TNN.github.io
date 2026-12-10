@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T17:45:55.802Z",
+  "fetchedAt": "2026-12-10T18:00:53.809Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 39,
-    "experience": 32147,
+    "experience": 32531,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796916903000,
+    "last_login_timestamp": 1796925122000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -651,8 +651,8 @@
           "item_modified_appearance_id": 158793
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 120"
+          "value": 72,
+          "display_string": "Durability 72 / 120"
         }
       },
       {
@@ -2804,7 +2804,7 @@
         },
         "tiers": [
           {
-            "skill_points": 215,
+            "skill_points": 217,
             "max_skill_points": 300,
             "tier": {
               "name": "Blacksmithing",
