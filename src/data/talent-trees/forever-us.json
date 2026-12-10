@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T07:31:15.921Z",
+  "fetchedAt": "2026-12-10T07:37:27.794Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 211 to 223 Holy damage to an enemy, or 358 to 369 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 211 to 223 Holy damage to an enemy, or 359 to 370 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 399 to 418. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 115 Holy damage, 219 to 225 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 108 to 113 Holy damage, 220 to 230 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -6754,7 +6754,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 103 to 112. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8857,7 +8857,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 195 to 210 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 202 to 204 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8938,7 +8938,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 238 to 237 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 219 to 259 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9076,7 +9076,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 318 to 346 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 315 to 339 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
