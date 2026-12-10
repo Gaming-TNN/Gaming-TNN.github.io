@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T04:00:55.663Z",
+  "fetchedAt": "2026-12-10T04:15:54.598Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 38,
-    "experience": 53709,
+    "level": 39,
+    "experience": 4444,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796858665000,
+    "last_login_timestamp": 1796875604000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -651,8 +651,8 @@
           "item_modified_appearance_id": 158793
         },
         "durability": {
-          "value": 117,
-          "display_string": "Durability 117 / 120"
+          "value": 120,
+          "display_string": "Durability 120 / 120"
         }
       },
       {
@@ -806,7 +806,8 @@
                 },
                 "name": "Scarlet Gauntlets",
                 "id": 10331
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -835,8 +836,9 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: +30 Attack Power against Undead.",
-              "required_count": 3
+              "display_string": "Set: +30 Attack Power against Undead.",
+              "required_count": 3,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
@@ -851,7 +853,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Chain of the Scarlet Crusade (2/6)"
+          "display_string": "Chain of the Scarlet Crusade (3/6)"
         },
         "transmog": {
           "item": {
@@ -865,8 +867,8 @@
           "item_modified_appearance_id": 157009
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1000,8 +1002,8 @@
           "item_modified_appearance_id": 157011
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -1122,8 +1124,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1261,7 +1263,8 @@
                 },
                 "name": "Scarlet Gauntlets",
                 "id": 10331
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1290,8 +1293,9 @@
               "is_active": true
             },
             {
-              "display_string": "(3) Set: +30 Attack Power against Undead.",
-              "required_count": 3
+              "display_string": "Set: +30 Attack Power against Undead.",
+              "required_count": 3,
+              "is_active": true
             },
             {
               "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
@@ -1306,7 +1310,7 @@
               "required_count": 6
             }
           ],
-          "display_string": "Chain of the Scarlet Crusade (2/6)"
+          "display_string": "Chain of the Scarlet Crusade (3/6)"
         },
         "transmog": {
           "item": {
@@ -1320,16 +1324,16 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 37,
-          "display_string": "Durability 37 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/286992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10331?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 286992
+          "id": 10331
         },
         "slot": {
           "type": "HANDS",
@@ -1341,12 +1345,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Construct's Grips",
+        "name": "Scarlet Gauntlets",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/286992?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10331?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 286992
+          "id": 10331
         },
         "item_class": {
           "key": {
@@ -1371,9 +1375,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 142,
+          "value": 153,
           "display": {
-            "display_string": "142 Armor",
+            "display_string": "153 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1383,6 +1387,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 10,
+            "display": {
+              "display_string": "+10 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STRENGTH",
@@ -1398,38 +1418,115 @@
                 "a": 1
               }
             }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
           }
         ],
         "sell_price": {
-          "value": 2225,
+          "value": 3403,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "22",
-            "copper": "25"
+            "silver": "34",
+            "copper": "3"
           }
         },
         "requirements": {
           "level": {
-            "value": 28,
-            "display_string": "Requires Level 28"
+            "value": 33,
+            "display_string": "Requires Level 33"
           }
+        },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/163?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Chain of the Scarlet Crusade",
+            "id": 163
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10329?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Belt",
+                "id": 10329
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10332?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Boots",
+                "id": 10332
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10328?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Chestpiece",
+                "id": 10328
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10331?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Gauntlets",
+                "id": 10331
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10330?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Leggings",
+                "id": 10330
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Scarlet Wristguards",
+                "id": 10333
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +10 Shadow Resistance.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: +30 Attack Power against Undead.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Improves your chance to hit by 1.0%.",
+              "required_count": 5
+            },
+            {
+              "display_string": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
+              "required_count": 6
+            }
+          ],
+          "display_string": "Chain of the Scarlet Crusade (3/6)"
         },
         "transmog": {
           "item": {
@@ -1443,8 +1540,8 @@
           "item_modified_appearance_id": 306408
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1955,34 +2052,17 @@
           }
         },
         "durability": {
-          "value": 101,
-          "display_string": "Durability 101 / 105"
+          "value": 105,
+          "display_string": "Durability 105 / 105"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274290?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274290
+          "id": 7726
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Iron Spike (8-12)",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/6042?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Iron Shield Spike",
-              "id": 6042
-            },
-            "enchantment_id": 43,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
@@ -1993,12 +2073,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Painwalker Buckler",
+        "name": "Aegis of the Scarlet Commander",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274290?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274290
+          "id": 7726
         },
         "item_class": {
           "key": {
@@ -2023,9 +2103,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 738,
+          "value": 1548,
           "display": {
-            "display_string": "738 Armor",
+            "display_string": "1,548 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2035,9 +2115,9 @@
           }
         },
         "shield_block": {
-          "value": 1845,
+          "value": 3870,
           "display": {
-            "display_string": "1,845 Block",
+            "display_string": "3,870 Block",
             "color": {
               "r": 255,
               "g": 255,
@@ -2049,12 +2129,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 6,
+            "value": 7,
             "display": {
-              "display_string": "+6 Stamina",
+              "display_string": "+7 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2065,34 +2145,16 @@
           },
           {
             "type": {
-              "type": "SPELL_DAMAGE_DONE",
-              "name": "Spell Damage"
+              "type": "STAMINA",
+              "name": "Stamina"
             },
-            "value": 5,
-            "is_equip_bonus": true,
+            "value": 8,
             "display": {
-              "display_string": "+5 Spell Damage",
+              "display_string": "+8 Stamina",
               "color": {
-                "r": 0,
+                "r": 255,
                 "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPELL_HEALING_DONE",
-              "name": "Spell Healing"
-            },
-            "value": 13,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+13 Spell Healing",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
+                "b": 255,
                 "a": 1
               }
             }
@@ -2102,32 +2164,32 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1293701?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293539?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Painwalker Buckler",
-              "id": 1293701
+              "name": "Scarlet Retribution",
+              "id": 1293539
             },
-            "description": "Equip: 17% chance when struck in combat to gain 12 mana per 5 sec for 10 sec."
+            "description": "Equip: Deals 13 to 15 Holy damage every time you block."
           }
         ],
         "sell_price": {
-          "value": 5083,
+          "value": 11522,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "50",
-            "copper": "83"
+            "gold": "1",
+            "silver": "15",
+            "copper": "22"
           }
         },
         "requirements": {
           "level": {
-            "value": 29,
-            "display_string": "Requires Level 29"
+            "value": 39,
+            "display_string": "Requires Level 39"
           }
         },
         "durability": {
-          "value": 97,
-          "display_string": "Durability 97 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2313,7 +2375,8 @@
               },
               "name": "Scarlet Gauntlets",
               "id": 10331
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2342,8 +2405,9 @@
             "is_active": true
           },
           {
-            "display_string": "(3) Set: +30 Attack Power against Undead.",
-            "required_count": 3
+            "display_string": "Set: +30 Attack Power against Undead.",
+            "required_count": 3,
+            "is_active": true
           },
           {
             "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
@@ -2358,7 +2422,7 @@
             "required_count": 6
           }
         ],
-        "display_string": "Chain of the Scarlet Crusade (2/6)"
+        "display_string": "Chain of the Scarlet Crusade (3/6)"
       }
     ]
   },
@@ -2577,15 +2641,15 @@
                     "name": "Bastion",
                     "id": 16538
                   },
-                  "description": "Increases all damage you deal by 8% while a shield is equipped.",
+                  "description": "Increases all damage you deal by 10% while a shield is equipped.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 4
+                "talent_rank": 5
               }
             ],
             "specialization_name": "Protection",
-            "spent_points": 29
+            "spent_points": 30
           }
         ]
       }
@@ -2756,7 +2820,7 @@
         },
         "tiers": [
           {
-            "skill_points": 210,
+            "skill_points": 214,
             "max_skill_points": 225,
             "tier": {
               "name": "Blacksmithing",
@@ -3591,19 +3655,19 @@
     "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
     "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+    "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "9625": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
     "10329": "https://render.worldofwarcraft.com/forever-us/icons/56/132495.jpg",
+    "10331": "https://render.worldofwarcraft.com/forever-us/icons/56/132953.jpg",
     "10333": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
     "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
-    "274290": "https://render.worldofwarcraft.com/forever-us/icons/56/134953.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
-    "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
-    "286992": "https://render.worldofwarcraft.com/forever-us/icons/56/132938.jpg"
+    "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg"
   },
   "statistics": {
-    "health": 2986,
+    "health": 3014,
     "power": 100,
     "power_type": {
       "key": {
@@ -3618,24 +3682,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 74,
-      "effective": 136
+      "base": 76,
+      "effective": 145
     },
     "agility": {
-      "base": 50,
-      "effective": 53
+      "base": 51,
+      "effective": 64
     },
     "intellect": {
-      "base": 23,
-      "effective": 23
+      "base": 24,
+      "effective": 24
     },
     "stamina": {
-      "base": 70,
+      "base": 72,
       "effective": 179
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.2082,
+      "value": 4.9584002,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3663,16 +3727,16 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 376,
-    "main_hand_damage_min": 112.752,
-    "main_hand_damage_max": 158.112,
+    "attack_power": 397,
+    "main_hand_damage_min": 118.30501,
+    "main_hand_damage_max": 164.505,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 64.49143,
+    "main_hand_dps": 67.33572,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
     "off_hand_dps": 0,
-    "spell_power": 5,
+    "spell_power": 0,
     "spell_penetration": 0,
     "spell_crit": {
       "rating_bonus": 0,
@@ -3683,26 +3747,26 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 460,
-      "effective": 2695
+      "effective": 3538
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.6882,
+      "value": 5.4384003,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.48,
+      "value": 5.44,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.4800005,
+      "value": 10.44,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.9282002,
+      "value": 4.5984,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3716,12 +3780,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 38,
-      "effective": 38
+      "base": 39,
+      "effective": 39
     },
     "defense": {
-      "base": 189,
-      "effective": 202
+      "base": 193,
+      "effective": 206
     },
     "fire_resistance": {
       "base": 0,
@@ -3744,13 +3808,13 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 134,
-    "ranged_damage_min": 47.766857,
-    "ranged_damage_max": 73.68686,
+    "ranged_attack_power": 157,
+    "ranged_damage_min": 51.904285,
+    "ranged_damage_max": 78.30429,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
-    "spell_healing": 13,
+    "spell_healing": 0,
     "melee_hit": {
       "rating_bonus": 0.4,
       "value": 0.4,
