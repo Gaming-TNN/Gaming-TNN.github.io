@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-10T15:30:55.310Z",
+  "fetchedAt": "2026-12-10T15:46:00.314Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 39,
-    "experience": 23260,
+    "experience": 32147,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796884521000,
+    "last_login_timestamp": 1796916903000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 70"
+          "value": 33,
+          "display_string": "Durability 33 / 70"
         }
       },
       {
@@ -448,8 +448,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 70"
+          "value": 41,
+          "display_string": "Durability 41 / 70"
         }
       },
       {
@@ -651,8 +651,8 @@
           "item_modified_appearance_id": 158793
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 120"
+          "value": 73,
+          "display_string": "Durability 73 / 120"
         }
       },
       {
@@ -1002,8 +1002,8 @@
           "item_modified_appearance_id": 157011
         },
         "durability": {
-          "value": 46,
-          "display_string": "Durability 46 / 90"
+          "value": 43,
+          "display_string": "Durability 43 / 90"
         }
       },
       {
@@ -1124,8 +1124,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 60"
+          "value": 33,
+          "display_string": "Durability 33 / 60"
         }
       },
       {
@@ -1324,8 +1324,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 40"
+          "value": 24,
+          "display_string": "Durability 24 / 40"
         }
       },
       {
@@ -1540,8 +1540,8 @@
           "item_modified_appearance_id": 306408
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 40"
+          "value": 23,
+          "display_string": "Durability 23 / 40"
         }
       },
       {
@@ -1941,21 +1941,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Weighted +6",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Solid Weightstone",
-              "id": 7965
-            },
-            "enchantment_id": 484,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
           }
         ],
         "slot": {
@@ -2067,8 +2052,8 @@
           }
         },
         "durability": {
-          "value": 72,
-          "display_string": "Durability 72 / 105"
+          "value": 65,
+          "display_string": "Durability 65 / 105"
         }
       },
       {
@@ -2187,8 +2172,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 89,
+          "display_string": "Durability 89 / 100"
         }
       },
       {
@@ -2714,7 +2699,7 @@
         },
         "tiers": [
           {
-            "skill_points": 246,
+            "skill_points": 249,
             "max_skill_points": 300,
             "tier": {
               "name": "Mining",
@@ -3741,10 +3726,10 @@
       "rating_normalized": 0
     },
     "attack_power": 383,
-    "main_hand_damage_min": 122.59502,
-    "main_hand_damage_max": 168.79501,
+    "main_hand_damage_min": 115.99502,
+    "main_hand_damage_max": 162.19502,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 69.37858,
+    "main_hand_dps": 66.235725,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3764,17 +3749,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.4784,
+      "value": 5.5183997,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 5.48,
+      "value": 5.52,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.4800005,
+      "value": 10.5199995,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -3797,8 +3782,8 @@
       "effective": 39
     },
     "defense": {
-      "base": 194,
-      "effective": 207
+      "base": 195,
+      "effective": 208
     },
     "fire_resistance": {
       "base": 0,
