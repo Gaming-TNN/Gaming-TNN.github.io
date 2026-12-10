@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-09T23:46:59.917Z",
+  "fetchedAt": "2026-12-10T00:01:16.086Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3304,7 +3304,8 @@
                   "description": "Increases the damage dealt by your poisons by 20% and gives your poisons an additional 40% chance to resist dispel effects.",
                   "spellId": 16513
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132293.jpg"
             },
             {
               "id": 105715,
@@ -3322,7 +3323,8 @@
                   "description": "When activated, increases the critical strike chance of your next Sinister Strike, Backstab, Ambush, Eviscerate, or Mutilate by 100%.",
                   "spellId": 14177
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135988.jpg"
             },
             {
               "id": 105713,
@@ -3360,7 +3362,8 @@
                   "description": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
                   "spellId": 14113
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132273.jpg"
             },
             {
               "id": 113633,
