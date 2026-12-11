@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T09:46:09.989Z",
+  "fetchedAt": "2026-12-11T10:00:58.335Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3475,8 +3475,7 @@
                   "description": "Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point.",
                   "spellId": 14186
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
+              ]
             },
             {
               "id": 105709,
@@ -3496,8 +3495,7 @@
                   "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236270.jpg"
+              ]
             }
           ]
         },
@@ -3535,8 +3533,7 @@
                   "description": "Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%.",
                   "spellId": 14162
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
+              ]
             },
             {
               "id": 105741,
@@ -9328,8 +9325,7 @@
                   "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec.",
                   "spellId": 12834
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105949,
@@ -9347,8 +9343,7 @@
                   "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
                   "spellId": 1310222
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135124.jpg"
+              ]
             },
             {
               "id": 105948,
@@ -9376,8 +9371,7 @@
                   "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
                   "spellId": 12163
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg"
+              ]
             },
             {
               "id": 105947,
@@ -12398,8 +12392,7 @@
                   "description": "Reduces damage taken from Fire, Frost, and Nature effects by 10%.",
                   "spellId": 28996
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136094.jpg"
+              ]
             },
             {
               "id": 104764,
@@ -12422,8 +12415,7 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
+              ]
             },
             {
               "id": 104763,
@@ -12451,8 +12443,7 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 29062
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg"
+              ]
             },
             {
               "id": 104762,
