@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T18:16:04.110Z",
+  "fetchedAt": "2026-12-11T18:31:05.052Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4184,7 +4184,8 @@
                   "description": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec.",
                   "spellId": 13975
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132320.jpg"
             },
             {
               "id": 105749,
@@ -4212,7 +4213,8 @@
                   "description": "Increases the critical strike chance of your Ambush ability by 45%.",
                   "spellId": 14079
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg"
             },
             {
               "id": 105757,
@@ -4237,7 +4239,8 @@
                   "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
                   "spellId": 1224782
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132310.jpg"
             },
             {
               "id": 105755,
@@ -4384,8 +4387,7 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
+              ]
             },
             {
               "id": 105747,
@@ -4408,8 +4410,7 @@
                   "description": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 4%.",
                   "spellId": 30894
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132089.jpg"
+              ]
             },
             {
               "id": 105746,
@@ -4429,8 +4430,7 @@
                   "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
                   "spellId": 14185
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136121.jpg"
+              ]
             },
             {
               "id": 105748,
@@ -7134,7 +7134,8 @@
                   "description": "Gives your Shadow damage spells a 10% chance to stun the target for 3 sec.",
                   "spellId": 15326
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136160.jpg"
             },
             {
               "id": 105833,
@@ -7172,7 +7173,8 @@
                   "description": "Gives you a 100% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
                   "spellId": 15270
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136188.jpg"
             },
             {
               "id": 105831,
@@ -7210,7 +7212,8 @@
                   "description": "Reduces the cooldown of your Mind Blast spell by 2.5 sec.",
                   "spellId": 15273
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg"
             },
             {
               "id": 105830,
@@ -7369,8 +7372,7 @@
                   "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
                   "spellId": 1326159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg"
+              ]
             },
             {
               "id": 105820,
@@ -7390,8 +7392,7 @@
                   "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
                   "spellId": 15286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
+              ]
             },
             {
               "id": 105821,
@@ -7419,8 +7420,7 @@
                   "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136123.jpg"
+              ]
             },
             {
               "id": 105824,
@@ -10123,7 +10123,8 @@
                   "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
                   "spellId": 12301
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
             },
             {
               "id": 105976,
@@ -10163,7 +10164,8 @@
                   "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
                   "spellId": 12298
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg"
             },
             {
               "id": 113570,
@@ -10201,7 +10203,8 @@
                   "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
                   "spellId": 12962
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135995.jpg"
             },
             {
               "id": 105975,
@@ -10371,8 +10374,7 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
+              ]
             },
             {
               "id": 110856,
@@ -10400,8 +10402,7 @@
                   "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
                   "spellId": 12792
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg"
+              ]
             },
             {
               "id": 105968,
@@ -10429,8 +10430,7 @@
                   "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
                   "spellId": 12308
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg"
+              ]
             },
             {
               "id": 105966,
@@ -13218,7 +13218,8 @@
                   "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
                   "spellId": 16179
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135859.jpg"
             },
             {
               "id": 104734,
@@ -13246,7 +13247,8 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 1223033
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
             },
             {
               "id": 104736,
@@ -13274,7 +13276,8 @@
                   "description": "Reduces the threat generated by your spells by 15%.",
                   "spellId": 29187
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg"
             },
             {
               "id": 104735,
@@ -13452,8 +13455,7 @@
                   "description": "Increases the critical effect chance of your healing spells by 5%.",
                   "spellId": 16194
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
+              ]
             },
             {
               "id": 104730,
@@ -13491,8 +13493,7 @@
                   "description": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%.",
                   "spellId": 16187
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136053.jpg"
+              ]
             },
             {
               "id": 104728,
@@ -13510,8 +13511,7 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
+              ]
             },
             {
               "id": 104727,
