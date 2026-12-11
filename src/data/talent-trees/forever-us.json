@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T18:31:05.052Z",
+  "fetchedAt": "2026-12-11T18:46:00.041Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4387,7 +4387,8 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
             },
             {
               "id": 105747,
@@ -4410,7 +4411,8 @@
                   "description": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 4%.",
                   "spellId": 30894
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132089.jpg"
             },
             {
               "id": 105746,
@@ -4430,7 +4432,8 @@
                   "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
                   "spellId": 14185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136121.jpg"
             },
             {
               "id": 105748,
@@ -4619,8 +4622,7 @@
                   "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
                   "spellId": 28574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135733.jpg"
+              ]
             },
             {
               "id": 105812,
@@ -4643,8 +4645,7 @@
                   "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
                   "spellId": 11210
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135894.jpg"
+              ]
             },
             {
               "id": 105811,
@@ -4667,8 +4668,7 @@
                   "description": "Increases all your resistances by 10 and causes all spells you fully resist to restore 2% of your total mana. Cannot trigger more often than 1 time per sec.",
                   "spellId": 29441
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136011.jpg"
+              ]
             },
             {
               "id": 105810,
@@ -7372,7 +7372,8 @@
                   "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
                   "spellId": 1326159
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg"
             },
             {
               "id": 105820,
@@ -7392,7 +7393,8 @@
                   "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
                   "spellId": 15286
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
             },
             {
               "id": 105821,
@@ -7420,7 +7422,8 @@
                   "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136123.jpg"
             },
             {
               "id": 105824,
@@ -7587,8 +7590,7 @@
                   "description": "Increases the amount of Mana awarded by your Life Tap spell by 20%.",
                   "spellId": 18182
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
+              ]
             },
             {
               "id": 105925,
@@ -7626,8 +7628,7 @@
                   "description": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
                   "spellId": 18174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
+              ]
             },
             {
               "id": 105924,
@@ -10374,7 +10375,8 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
             },
             {
               "id": 110856,
@@ -10402,7 +10404,8 @@
                   "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
                   "spellId": 12792
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg"
             },
             {
               "id": 105968,
@@ -10430,7 +10433,8 @@
                   "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
                   "spellId": 12308
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg"
             },
             {
               "id": 105966,
@@ -10546,8 +10550,7 @@
                   "description": "Reduces the Rage cost of your offensive abilities by 3.",
                   "spellId": 29787
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132345.jpg"
+              ]
             },
             {
               "id": 105962,
@@ -10585,8 +10588,7 @@
                   "description": "Increases all damage you deal by 10% while a shield is equipped.",
                   "spellId": 16538
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134950.jpg"
+              ]
             },
             {
               "id": 105959,
@@ -13455,7 +13457,8 @@
                   "description": "Increases the critical effect chance of your healing spells by 5%.",
                   "spellId": 16194
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
             },
             {
               "id": 104730,
@@ -13493,7 +13496,8 @@
                   "description": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%.",
                   "spellId": 16187
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136053.jpg"
             },
             {
               "id": 104728,
@@ -13511,7 +13515,8 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
             },
             {
               "id": 104727,
@@ -13620,8 +13625,7 @@
                   "description": "Heals a friendly target for 600 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
                   "spellId": 408521
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252995.jpg"
+              ]
             }
           ]
         }
