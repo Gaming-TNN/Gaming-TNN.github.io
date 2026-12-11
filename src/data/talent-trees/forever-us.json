@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T08:16:07.702Z",
+  "fetchedAt": "2026-12-11T08:31:10.945Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4492,8 +4492,7 @@
                   "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135342.jpg"
+              ]
             },
             {
               "id": 110866,
@@ -4513,8 +4512,7 @@
                   "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132094.jpg"
+              ]
             }
           ]
         }
@@ -4554,8 +4552,7 @@
                   "description": "Increases your damage with Wands by 25%.",
                   "spellId": 6057
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135463.jpg"
+              ]
             },
             {
               "id": 105813,
@@ -7468,8 +7465,7 @@
                   "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
                   "spellId": 1309950
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg"
+              ]
             },
             {
               "id": 110854,
@@ -7492,8 +7488,7 @@
                   "description": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
                   "spellId": 1310076
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136149.jpg"
+              ]
             },
             {
               "id": 105818,
@@ -7531,8 +7526,7 @@
                   "description": "Increases your Shadow damage done by 10%.",
                   "spellId": 15259
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 105817,
@@ -10481,8 +10475,7 @@
                   "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
                   "spellId": 12311
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132357.jpg"
+              ]
             },
             {
               "id": 105964,
@@ -10505,8 +10498,7 @@
                   "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
                   "spellId": 12312
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132362.jpg"
+              ]
             },
             {
               "id": 105965,
@@ -10526,8 +10518,7 @@
                   "description": "Stuns the target for 5 sec.",
                   "spellId": 12809
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
+              ]
             },
             {
               "id": 105961,
@@ -13553,8 +13544,7 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
+              ]
             },
             {
               "id": 104726,
@@ -13611,8 +13601,7 @@
                   "description": "Increases the effectiveness of your healing spells by 10%.",
                   "spellId": 16178
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
+              ]
             },
             {
               "id": 104724,
@@ -13632,8 +13621,7 @@
                   "description": "Heals a friendly target for 600 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
                   "spellId": 408521
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252995.jpg"
+              ]
             }
           ]
         }
