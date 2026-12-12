@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-11T23:46:09.454Z",
+  "fetchedAt": "2026-12-12T00:00:57.643Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5355,8 +5355,7 @@
                   "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
                   "spellId": 11094
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135806.jpg"
+              ]
             },
             {
               "id": 105786,
@@ -5405,8 +5404,7 @@
                   "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
                   "spellId": 29074
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg"
+              ]
             },
             {
               "id": 105784,
