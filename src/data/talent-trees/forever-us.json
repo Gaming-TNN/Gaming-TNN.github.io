@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T01:31:17.944Z",
+  "fetchedAt": "2026-12-12T01:45:58.783Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4759,8 +4759,7 @@
                   "description": "Increases the range of your Arcane spells by 6 yards.",
                   "spellId": 11247
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/6035311.jpg"
+              ]
             },
             {
               "id": 105807,
@@ -7719,8 +7718,7 @@
                   "description": "Killing a non-trivial target afflicted by your Drain Soul increases your Mana regeneration by 100% for 10 sec and allows 100% of normal Mana regeneration to continue while casting.",
                   "spellId": 437032
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132851.jpg"
+              ]
             },
             {
               "id": 105920,
@@ -7748,8 +7746,7 @@
                   "description": "Increases Health drained, damage done, or Mana drained by your Drain Life, Drain Soul, and Drain Mana spells by 20%.",
                   "spellId": 403511
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136163.jpg"
+              ]
             },
             {
               "id": 105919,
