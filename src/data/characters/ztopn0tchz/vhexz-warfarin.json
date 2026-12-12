@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T07:00:51.786Z",
+  "fetchedAt": "2026-12-12T07:15:49.135Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -36,7 +36,7 @@
       "id": 7
     },
     "level": 40,
-    "experience": 10150,
+    "experience": 51774,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -53,7 +53,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1796884424000,
+    "last_login_timestamp": 1797058949000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -222,8 +222,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 50,
+          "display_string": "Durability 50 / 60"
         }
       },
       {
@@ -473,8 +473,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 60"
+          "value": 50,
+          "display_string": "Durability 50 / 60"
         }
       },
       {
@@ -658,8 +658,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
@@ -801,8 +801,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 35"
+          "value": 23,
+          "display_string": "Durability 23 / 35"
         }
       },
       {
@@ -933,8 +933,8 @@
           }
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 65"
+          "value": 42,
+          "display_string": "Durability 42 / 65"
         }
       },
       {
@@ -1061,8 +1061,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 50"
+          "value": 43,
+          "display_string": "Durability 43 / 50"
         }
       },
       {
@@ -1193,8 +1193,8 @@
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 30"
+          "value": 20,
+          "display_string": "Durability 20 / 30"
         }
       },
       {
@@ -1322,8 +1322,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1776,8 +1776,8 @@
           }
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 100"
+          "value": 75,
+          "display_string": "Durability 75 / 100"
         }
       },
       {
@@ -2405,7 +2405,7 @@
         },
         "tiers": [
           {
-            "skill_points": 253,
+            "skill_points": 254,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2757,7 +2757,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 11.390699,
+      "value": 11.470699,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2809,17 +2809,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4307,
+      "value": 6.5106997,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.64,
+      "value": 4.7200003,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.64,
+      "value": 4.7200003,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2842,8 +2842,8 @@
       "effective": 74
     },
     "defense": {
-      "base": 191,
-      "effective": 191
+      "base": 193,
+      "effective": 193
     },
     "fire_resistance": {
       "base": 0,
