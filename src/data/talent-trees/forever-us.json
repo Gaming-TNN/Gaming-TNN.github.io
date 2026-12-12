@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T00:31:05.087Z",
+  "fetchedAt": "2026-12-12T00:46:01.404Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -2943,8 +2943,7 @@
                   "description": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
                   "spellId": 20049
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 110882,
@@ -2982,8 +2981,7 @@
                   "description": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
                   "spellId": 1311084
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg"
+              ]
             },
             {
               "id": 105692,
@@ -3003,8 +3001,7 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
+              ]
             }
           ]
         }
@@ -4239,7 +4236,8 @@
                   "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
                   "spellId": 1224782
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132310.jpg"
             },
             {
               "id": 105755,
@@ -4267,7 +4265,8 @@
                   "description": "Gives you a 100% chance to add an additional combo point to your target when using your Ambush, Garrote, or Cheap Shot ability.",
                   "spellId": 13976
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136159.jpg"
             },
             {
               "id": 105743,
@@ -4285,7 +4284,8 @@
                   "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
                   "spellId": 14183
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136183.jpg"
             },
             {
               "id": 105752,
@@ -5847,8 +5847,7 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
+              ]
             },
             {
               "id": 105768,
@@ -5876,8 +5875,7 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
+              ]
             },
             {
               "id": 105765,
@@ -5905,8 +5903,7 @@
                   "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
                   "spellId": 11190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135852.jpg"
+              ]
             },
             {
               "id": 105766,
@@ -7212,7 +7209,8 @@
                   "description": "Reduces the cooldown of your Mind Blast spell by 2.5 sec.",
                   "spellId": 15273
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg"
             },
             {
               "id": 105830,
@@ -7235,7 +7233,8 @@
                   "description": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
                   "spellId": 15275
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
             },
             {
               "id": 105829,
@@ -7258,7 +7257,8 @@
                   "description": "Increases the range of your offensive Shadow spells by 20%.",
                   "spellId": 17322
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
             },
             {
               "id": 105828,
@@ -8885,8 +8885,7 @@
                   "description": "Gives your Destruction spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 18135
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg"
+              ]
             },
             {
               "id": 105879,
@@ -8914,8 +8913,7 @@
                   "description": "Increases the critical strike chance of your Searing Pain spell by 10% and the damage done by all your Destruction spells by 10%.",
                   "spellId": 17927
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
+              ]
             },
             {
               "id": 105880,
@@ -8935,8 +8933,7 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 219 to 259 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
+              ]
             },
             {
               "id": 105878,
@@ -10203,7 +10200,8 @@
                   "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
                   "spellId": 12962
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135995.jpg"
             },
             {
               "id": 105975,
@@ -10241,7 +10239,8 @@
                   "description": "Increases your Defense Skill by 20.",
                   "spellId": 12297
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 105969,
@@ -10269,7 +10268,8 @@
                   "description": "Increases damage dealt by your Revenge ability by 60%.",
                   "spellId": 12797
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132353.jpg"
             },
             {
               "id": 105972,
@@ -11944,8 +11944,7 @@
                   "description": "Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%.",
                   "spellId": 1310627
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 104989,
@@ -11965,8 +11964,7 @@
                   "description": "A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 13 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
                   "spellId": 19306
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
+              ]
             },
             {
               "id": 104983,
@@ -11989,8 +11987,7 @@
                   "description": "Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
                   "spellId": 440529
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg"
+              ]
             },
             {
               "id": 104985,
@@ -13276,7 +13273,8 @@
                   "description": "Reduces the threat generated by your spells by 15%.",
                   "spellId": 29187
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg"
             },
             {
               "id": 104735,
@@ -13314,7 +13312,8 @@
                   "description": "Reduces the Mana cost of your totems and any spells that summon or move them by 25%.",
                   "spellId": 16173
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
             },
             {
               "id": 104737,
@@ -13337,7 +13336,8 @@
                   "description": "Reduces the cooldown of your Reincarnation spell by 20 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 20%.",
                   "spellId": 16184
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
             },
             {
               "id": 104731,
