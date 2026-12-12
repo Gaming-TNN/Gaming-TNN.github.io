@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T17:31:00.240Z",
+  "fetchedAt": "2026-12-12T17:46:06.546Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4024,7 +4024,8 @@
                   "description": "Increases your Energy regeneration rate by 100% for 15 sec.",
                   "spellId": 13750
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
             }
           ]
         },
@@ -4062,7 +4063,8 @@
                   "description": "Gives you a 45% chance to add a Combo Point to your target after Dodging their attack or fully resisting one of their spells.",
                   "spellId": 13983
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 105761,
@@ -4090,7 +4092,8 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
             },
             {
               "id": 105760,
@@ -5275,8 +5278,7 @@
                   "description": "Hurls an immense fiery boulder that causes 425 to 459 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg"
+              ]
             },
             {
               "id": 105797,
@@ -5299,8 +5301,7 @@
                   "description": "Reduces the cooldown of your Fire Blast spell by 2 sec and increases its range by 15 yards.",
                   "spellId": 11078
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg"
+              ]
             },
             {
               "id": 105788,
@@ -5328,8 +5329,7 @@
                   "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
                   "spellId": 11095
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
+              ]
             },
             {
               "id": 105787,
@@ -6955,7 +6955,8 @@
                   "description": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
                   "spellId": 20711
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132864.jpg"
             },
             {
               "id": 105853,
@@ -6993,7 +6994,8 @@
                   "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
                   "spellId": 14901
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg"
             },
             {
               "id": 105852,
@@ -7021,7 +7023,8 @@
                   "description": "Increases the amount healed by your spells by 10%.",
                   "spellId": 14898
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
             },
             {
               "id": 105851,
@@ -8262,8 +8265,7 @@
                   "description": "Increases the maximum health and Mana of your Imp, Voidwalker, Succubus, Incubus, and Felhunter by 15%, and increases your maximum Mana by 15%.",
                   "spellId": 18731
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136150.jpg"
+              ]
             },
             {
               "id": 105899,
@@ -8286,8 +8288,7 @@
                   "description": "You heal your pet for 15% of all spell damage you deal. When you gain Mana from Life Tap, your summoned demon gains 100% of the Mana you gain.",
                   "spellId": 1225214
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237564.jpg"
+              ]
             },
             {
               "id": 105901,
@@ -8315,8 +8316,7 @@
                   "description": "Increases the effect of your Succubus' and Incubus' Lash of Pain and Soothing Kiss spells by 30%, and increases the duration of your Succubus' and Incubus' Seduction and Lesser Invisibility spells by 30%.",
                   "spellId": 18754
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4352493.jpg"
+              ]
             },
             {
               "id": 105900,
@@ -9991,7 +9991,8 @@
                   "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
                   "spellId": 1323967
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135727.jpg"
             },
             {
               "id": 105926,
@@ -10014,7 +10015,8 @@
                   "description": "Reduces the cooldown of your Intercept ability by 10 sec.",
                   "spellId": 20504
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
             },
             {
               "id": 105977,
@@ -10037,7 +10039,8 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
             },
             {
               "id": 105928,
@@ -11308,8 +11311,7 @@
                   "description": "Increases your Attack Power by 100% of your Intellect.",
                   "spellId": 1223984
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132217.jpg"
+              ]
             },
             {
               "id": 105005,
@@ -11334,8 +11336,7 @@
                   "description": "Reduces the cooldown on your Rapid Fire ability by 2 min. In addition, when you kill a non-trivial enemy or it dies while afflicted by your Serpent Sting, you gain Rapid Killing, increasing the damage of your next Shot ability within 20 sec by 20%.",
                   "spellId": 415405
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132205.jpg"
+              ]
             },
             {
               "id": 105006,
@@ -11373,8 +11374,7 @@
                   "description": "Reduces the cooldown of your Arcane Shot by 1.5 sec. Does not affect the cooldown of abilities which share a cooldown with Arcane Shot.",
                   "spellId": 19454
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132218.jpg"
+              ]
             },
             {
               "id": 105007,
@@ -13044,7 +13044,8 @@
                   "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
                   "spellId": 30812
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
             },
             {
               "id": 104742,
@@ -13069,7 +13070,8 @@
                   "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry.",
                   "spellId": 1223031
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237581.jpg"
             },
             {
               "id": 104741,
@@ -13107,7 +13109,8 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
             },
             {
               "id": 104740,
