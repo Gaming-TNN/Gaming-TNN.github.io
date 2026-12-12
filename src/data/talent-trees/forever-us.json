@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T07:16:13.681Z",
+  "fetchedAt": "2026-12-12T07:30:58.333Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6416,8 +6416,7 @@
                   "description": "Reduces the casting time of your Mana Burn spell by 1.0 sec.",
                   "spellId": 14750
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
+              ]
             },
             {
               "id": 105839,
@@ -6439,8 +6438,7 @@
                   "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
                   "spellId": 402000
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135948.jpg"
+              ]
             },
             {
               "id": 105834,
@@ -6460,8 +6458,7 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
+              ]
             },
             {
               "id": 105835,
@@ -12422,8 +12419,7 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
+              ]
             },
             {
               "id": 104763,
@@ -12451,8 +12447,7 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 29062
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg"
+              ]
             },
             {
               "id": 104762,
