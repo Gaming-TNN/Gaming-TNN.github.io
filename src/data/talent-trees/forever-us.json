@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T10:31:04.847Z",
+  "fetchedAt": "2026-12-12T10:46:03.066Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4318,8 +4318,7 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
+              ]
             },
             {
               "id": 105753,
@@ -4342,8 +4341,7 @@
                   "description": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
                   "spellId": 13981
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg"
+              ]
             },
             {
               "id": 105754,
@@ -4361,8 +4359,7 @@
                   "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point.",
                   "spellId": 14278
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136136.jpg"
+              ]
             },
             {
               "id": 110867,
@@ -7289,8 +7286,7 @@
                   "description": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
                   "spellId": 15392
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
+              ]
             },
             {
               "id": 105826,
@@ -7310,8 +7306,7 @@
                   "description": "Assault the target's mind with Shadow energy, causing 159 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
                   "spellId": 15407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 105825,
@@ -7336,8 +7331,7 @@
                   "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg"
+              ]
             },
             {
               "id": 105823,
@@ -10306,8 +10300,7 @@
                   "description": "Reduces the Rage cost of your Thunder Clap ability by 6.",
                   "spellId": 12287
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132326.jpg"
+              ]
             },
             {
               "id": 105970,
@@ -10325,8 +10318,7 @@
                   "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
                   "spellId": 12975
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135871.jpg"
+              ]
             },
             {
               "id": 105971,
@@ -10351,8 +10343,7 @@
                   "description": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
                   "spellId": 1310316
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132359.jpg"
+              ]
             },
             {
               "id": 105967,
@@ -13377,8 +13368,7 @@
                   "description": "Increases your target's armor value by 25% for 15 sec after getting a critical effect from one of your healing spells.",
                   "spellId": 16176
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136109.jpg"
+              ]
             },
             {
               "id": 104733,
@@ -13406,8 +13396,7 @@
                   "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 16181
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136043.jpg"
+              ]
             },
             {
               "id": 104732,
@@ -13425,8 +13414,7 @@
                   "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
                   "spellId": 408510
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132315.jpg"
+              ]
             },
             {
               "id": 104738,
