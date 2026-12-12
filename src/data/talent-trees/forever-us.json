@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T03:16:07.661Z",
+  "fetchedAt": "2026-12-12T03:31:09.900Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4809,7 +4809,8 @@
                   "description": "Blasts the target with energy, dealing 166 to 174 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135735.jpg"
             },
             {
               "id": 105805,
@@ -4832,7 +4833,8 @@
                   "description": "Decreases the Mana lost per point of damage taken when your Mana Shield spell is active by 33% and increases the resistances granted by your Mage Armor spell by 50%.",
                   "spellId": 11252
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136153.jpg"
             },
             {
               "id": 105804,
@@ -4855,7 +4857,8 @@
                   "description": "Your Counterspell also Silences the target for 4 sec.",
                   "spellId": 11255
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135856.jpg"
             },
             {
               "id": 105803,
@@ -7798,7 +7801,8 @@
                   "description": "Gives your Drain Life, Drain Mana, Drain Soul, and Wrack spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 17783
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136157.jpg"
             },
             {
               "id": 105916,
@@ -7818,7 +7822,8 @@
                   "description": "Increases the effect of your next Curse of Weakness or Bane of Agony by 50%, or your next Curse of Exhaustion by 20%.  Lasts 30 sec.",
                   "spellId": 18288
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136132.jpg"
             },
             {
               "id": 105917,
@@ -7846,7 +7851,8 @@
                   "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 100%.",
                   "spellId": 427712
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136227.jpg"
             },
             {
               "id": 110876,
@@ -10805,7 +10811,8 @@
                   "description": "Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 6%.",
                   "spellId": 19559
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132242.jpg"
             },
             {
               "id": 104970,
@@ -10825,7 +10832,8 @@
                   "description": "Increases the movement speed of your pets by 30%.",
                   "spellId": 19596
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132120.jpg"
             },
             {
               "id": 104969,
@@ -10863,7 +10871,8 @@
                   "description": "Increases the damage done by your pets and hawks by 15%.",
                   "spellId": 19616
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg"
             },
             {
               "id": 104968,
