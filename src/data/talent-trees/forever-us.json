@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T13:02:10.219Z",
+  "fetchedAt": "2026-12-12T13:16:05.581Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3496,7 +3496,8 @@
                   "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236270.jpg"
             }
           ]
         },
@@ -3534,7 +3535,8 @@
                   "description": "Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%.",
                   "spellId": 14162
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
             },
             {
               "id": 105741,
@@ -3557,7 +3559,8 @@
                   "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5.",
                   "spellId": 13732
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136189.jpg"
             },
             {
               "id": 113398,
@@ -5167,8 +5170,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -5196,8 +5198,7 @@
                   "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
                   "spellId": 11103
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135821.jpg"
+              ]
             },
             {
               "id": 105789,
@@ -5225,8 +5226,7 @@
                   "description": "Gives your Fire spells a 70% chance to not lose casting time when you take damage and reduces the threat caused by your Fire spells by 30%.",
                   "spellId": 11083
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
+              ]
             },
             {
               "id": 105791,
@@ -6389,7 +6389,8 @@
                   "description": "Increases the Armor bonus of your Inner Fire spell by 45% and increases its total charges by 12.",
                   "spellId": 14747
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135926.jpg"
             },
             {
               "id": 105838,
@@ -6435,7 +6436,8 @@
                   "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
                   "spellId": 402000
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135948.jpg"
             },
             {
               "id": 105834,
@@ -6455,7 +6457,8 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
             },
             {
               "id": 105835,
@@ -8141,8 +8144,7 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
+              ]
             },
             {
               "id": 105906,
@@ -8180,8 +8182,7 @@
                   "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
                   "spellId": 18769
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
+              ]
             },
             {
               "id": 105902,
@@ -8204,8 +8205,7 @@
                   "description": "Increases the effectiveness of your Demon Skin and Demon Armor spells by 30%.",
                   "spellId": 1235316
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136185.jpg"
+              ]
             },
             {
               "id": 105904,
@@ -9420,7 +9420,8 @@
                   "description": "Grants your Main Hand melee attacks against enemies afflicted by your Rend a 20% chance to allow an activation of Overpower.",
                   "spellId": 1289682
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135271.jpg"
             },
             {
               "id": 105945,
@@ -9440,7 +9441,8 @@
                   "description": "Your next 5 melee attacks strike an additional nearby opponent.",
                   "spellId": 12292
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132306.jpg"
             },
             {
               "id": 105944,
@@ -11161,8 +11163,7 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
+              ]
             },
             {
               "id": 105011,
@@ -11200,8 +11201,7 @@
                   "description": "Increases your critical strike chance with all attacks by 5%.",
                   "spellId": 19426
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg"
+              ]
             },
             {
               "id": 110870,
@@ -11229,8 +11229,7 @@
                   "description": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
                   "spellId": 1310661
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
+              ]
             },
             {
               "id": 105009,
