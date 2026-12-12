@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T17:16:03.257Z",
+  "fetchedAt": "2026-12-12T17:31:00.240Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4024,8 +4024,7 @@
                   "description": "Increases your Energy regeneration rate by 100% for 15 sec.",
                   "spellId": 13750
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
+              ]
             }
           ]
         },
@@ -4063,8 +4062,7 @@
                   "description": "Gives you a 45% chance to add a Combo Point to your target after Dodging their attack or fully resisting one of their spells.",
                   "spellId": 13983
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 105761,
@@ -4092,8 +4090,7 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105760,
@@ -6958,8 +6955,7 @@
                   "description": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
                   "spellId": 20711
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132864.jpg"
+              ]
             },
             {
               "id": 105853,
@@ -6997,8 +6993,7 @@
                   "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
                   "spellId": 14901
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg"
+              ]
             },
             {
               "id": 105852,
@@ -7026,8 +7021,7 @@
                   "description": "Increases the amount healed by your spells by 10%.",
                   "spellId": 14898
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
+              ]
             },
             {
               "id": 105851,
@@ -9997,8 +9991,7 @@
                   "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
                   "spellId": 1323967
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135727.jpg"
+              ]
             },
             {
               "id": 105926,
@@ -10021,8 +10014,7 @@
                   "description": "Reduces the cooldown of your Intercept ability by 10 sec.",
                   "spellId": 20504
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105977,
@@ -10045,8 +10037,7 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
+              ]
             },
             {
               "id": 105928,
@@ -13053,8 +13044,7 @@
                   "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
                   "spellId": 30812
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 104742,
@@ -13079,8 +13069,7 @@
                   "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry.",
                   "spellId": 1223031
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237581.jpg"
+              ]
             },
             {
               "id": 104741,
@@ -13118,8 +13107,7 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
+              ]
             },
             {
               "id": 104740,
