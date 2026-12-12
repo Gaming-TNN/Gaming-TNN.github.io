@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-12T07:30:58.333Z",
+  "fetchedAt": "2026-12-12T07:46:00.100Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4239,8 +4239,7 @@
                   "description": "Reduces the Energy cost of your Sap and Blind abilities by 50%.",
                   "spellId": 1224782
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132310.jpg"
+              ]
             },
             {
               "id": 105755,
@@ -4287,8 +4286,7 @@
                   "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
                   "spellId": 14183
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136183.jpg"
+              ]
             },
             {
               "id": 105752,
@@ -4318,8 +4316,7 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
+              ]
             },
             {
               "id": 105753,
@@ -6416,7 +6413,8 @@
                   "description": "Reduces the casting time of your Mana Burn spell by 1.0 sec.",
                   "spellId": 14750
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
             },
             {
               "id": 105839,
@@ -6438,7 +6436,8 @@
                   "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
                   "spellId": 402000
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135948.jpg"
             },
             {
               "id": 105834,
@@ -6458,7 +6457,8 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
             },
             {
               "id": 105835,
@@ -7236,8 +7236,7 @@
                   "description": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
                   "spellId": 15275
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
+              ]
             },
             {
               "id": 105829,
@@ -7260,8 +7259,7 @@
                   "description": "Increases the range of your offensive Shadow spells by 20%.",
                   "spellId": 17322
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
+              ]
             },
             {
               "id": 105828,
@@ -7286,8 +7284,7 @@
                   "description": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
                   "spellId": 15392
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
+              ]
             },
             {
               "id": 105826,
@@ -10245,8 +10242,7 @@
                   "description": "Increases your Defense Skill by 20.",
                   "spellId": 12297
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 105969,
@@ -10274,8 +10270,7 @@
                   "description": "Increases damage dealt by your Revenge ability by 60%.",
                   "spellId": 12797
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132353.jpg"
+              ]
             },
             {
               "id": 105972,
@@ -10303,8 +10298,7 @@
                   "description": "Reduces the Rage cost of your Thunder Clap ability by 6.",
                   "spellId": 12287
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132326.jpg"
+              ]
             },
             {
               "id": 105970,
@@ -12419,7 +12413,8 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
             },
             {
               "id": 104763,
@@ -12447,7 +12442,8 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 29062
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg"
             },
             {
               "id": 104762,
@@ -13280,8 +13276,7 @@
                   "description": "Reduces the threat generated by your spells by 15%.",
                   "spellId": 29187
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136041.jpg"
+              ]
             },
             {
               "id": 104735,
@@ -13343,8 +13338,7 @@
                   "description": "Reduces the cooldown of your Reincarnation spell by 20 min, increases your maximum health by 4%, and increases the amount of health and Mana you reincarnate with by an additional 20%.",
                   "spellId": 16184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
+              ]
             },
             {
               "id": 104731,
@@ -13372,8 +13366,7 @@
                   "description": "Increases your target's armor value by 25% for 15 sec after getting a critical effect from one of your healing spells.",
                   "spellId": 16176
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136109.jpg"
+              ]
             },
             {
               "id": 104733,
