@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:30:58.180Z",
+  "fetchedAt": "2026-12-13T14:45:57.722Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4092,7 +4092,8 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
             },
             {
               "id": 105760,
@@ -4154,7 +4155,8 @@
                   "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target.",
                   "spellId": 14082
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136220.jpg"
             },
             {
               "id": 105756,
@@ -4928,8 +4930,7 @@
                   "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
                   "spellId": 12043
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105800,
@@ -4967,8 +4968,7 @@
                   "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
                   "spellId": 11232
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105799,
@@ -4996,8 +4996,7 @@
                   "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
                   "spellId": 15058
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136222.jpg"
+              ]
             },
             {
               "id": 105798,
@@ -10869,8 +10868,7 @@
                   "description": "Increases the damage done by your pets and hawks by 15%.",
                   "spellId": 19616
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg"
+              ]
             },
             {
               "id": 104968,
@@ -10893,8 +10891,7 @@
                   "description": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
                   "spellId": 19572
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132179.jpg"
+              ]
             },
             {
               "id": 104967,
@@ -12920,7 +12917,8 @@
                   "description": "Increases your Stamina by 10%.",
                   "spellId": 16252
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg"
             },
             {
               "id": 104747,
@@ -12960,7 +12958,8 @@
                   "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 16256
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
             },
             {
               "id": 104743,
@@ -12980,7 +12979,8 @@
                   "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
                   "spellId": 17364
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132314.jpg"
             },
             {
               "id": 104752,
