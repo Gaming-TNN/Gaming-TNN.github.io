@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T01:45:51.620Z",
+  "fetchedAt": "2026-12-13T02:00:51.938Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 40,
-    "experience": 76760,
+    "level": 41,
+    "experience": 43960,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797101081000,
+    "last_login_timestamp": 1797127158000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 64,
-          "display_string": "Durability 64 / 70"
+          "value": 55,
+          "display_string": "Durability 55 / 70"
         }
       },
       {
@@ -448,8 +448,8 @@
           }
         },
         "durability": {
-          "value": 68,
-          "display_string": "Durability 68 / 70"
+          "value": 53,
+          "display_string": "Durability 53 / 70"
         }
       },
       {
@@ -519,9 +519,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/3844?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/7930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3844
+          "id": 7930
         },
         "slot": {
           "type": "CHEST",
@@ -529,15 +529,15 @@
         },
         "quantity": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "UNCOMMON",
+          "name": "Uncommon"
         },
-        "name": "Green Iron Hauberk",
+        "name": "Heavy Mithril Breastplate",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/3844?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7930?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 3844
+          "id": 7930
         },
         "item_class": {
           "key": {
@@ -548,10 +548,10 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Plate",
+          "id": 4
         },
         "inventory_type": {
           "type": "CHEST",
@@ -562,9 +562,9 @@
           "name": "Binds when equipped"
         },
         "armor": {
-          "value": 238,
+          "value": 446,
           "display": {
-            "display_string": "238 Armor",
+            "display_string": "446 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -576,28 +576,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 11,
+            "value": 15,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+15 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -611,10 +595,10 @@
               "type": "EXTRA_ARMOR",
               "name": "Bonus Armor"
             },
-            "value": 120,
+            "value": 90,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+120 Bonus Armor",
+              "display_string": "+90 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -625,34 +609,23 @@
           }
         ],
         "sell_price": {
-          "value": 5658,
+          "value": 7045,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "56",
-            "copper": "58"
+            "silver": "70",
+            "copper": "45"
           }
         },
         "requirements": {
           "level": {
-            "value": 31,
-            "display_string": "Requires Level 31"
+            "value": 41,
+            "display_string": "Requires Level 41"
           }
         },
-        "transmog": {
-          "item": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/7133?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Brutal Hauberk",
-            "id": 7133
-          },
-          "display_string": "Transmogrified to:\nBrutal Hauberk",
-          "item_modified_appearance_id": 158793
-        },
         "durability": {
-          "value": 114,
-          "display_string": "Durability 114 / 120"
+          "value": 90,
+          "display_string": "Durability 90 / 115"
         }
       },
       {
@@ -763,8 +736,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 33,
+          "display_string": "Durability 33 / 40"
         }
       },
       {
@@ -898,8 +871,8 @@
           "item_modified_appearance_id": 157011
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 90"
+          "value": 62,
+          "display_string": "Durability 62 / 90"
         }
       },
       {
@@ -1020,8 +993,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 50,
+          "display_string": "Durability 50 / 60"
         }
       },
       {
@@ -1216,8 +1189,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -1405,8 +1378,8 @@
           "display_string": "Krol'dok Battlegear (1/5)"
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
@@ -1917,8 +1890,8 @@
           }
         },
         "durability": {
-          "value": 96,
-          "display_string": "Durability 96 / 105"
+          "value": 86,
+          "display_string": "Durability 86 / 105"
         }
       },
       {
@@ -2037,8 +2010,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 87,
+          "display_string": "Durability 87 / 100"
         }
       },
       {
@@ -2174,8 +2147,8 @@
           }
         },
         "durability": {
-          "value": 234,
-          "display_string": "Durability 234 / 240"
+          "value": 212,
+          "display_string": "Durability 212 / 240"
         }
       }
     ],
@@ -2513,11 +2486,11 @@
                     "name": "Improved Shield Wall",
                     "id": 12312
                   },
-                  "description": "Reduces the cooldown of your Shield Wall ability by 5.5 min.",
+                  "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 1
+                "talent_rank": 2
               },
               {
                 "talent": {
@@ -2588,7 +2561,7 @@
               }
             ],
             "specialization_name": "Protection",
-            "spent_points": 31
+            "spent_points": 32
           }
         ]
       }
@@ -3425,6 +3398,13 @@
                 },
                 "name": "Tasty Raptor Bites",
                 "id": 54504
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/58468?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Briny Seafood Stew",
+                "id": 58468
               }
             ]
           }
@@ -3475,7 +3455,7 @@
         },
         "tiers": [
           {
-            "skill_points": 220,
+            "skill_points": 225,
             "max_skill_points": 225,
             "tier": {
               "name": "First Aid",
@@ -3603,11 +3583,11 @@
   "itemIcons": {
     "868": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
     "1678": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
-    "3844": "https://render.worldofwarcraft.com/forever-us/icons/56/132624.jpg",
     "4726": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
     "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+    "7930": "https://render.worldofwarcraft.com/forever-us/icons/56/132745.jpg",
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "9625": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
@@ -3620,7 +3600,7 @@
     "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg"
   },
   "statistics": {
-    "health": 3114,
+    "health": 3236,
     "power": 100,
     "power_type": {
       "key": {
@@ -3635,24 +3615,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 78,
-      "effective": 126
+      "base": 79,
+      "effective": 120
     },
     "agility": {
-      "base": 52,
-      "effective": 55
+      "base": 54,
+      "effective": 57
     },
     "intellect": {
       "base": 24,
       "effective": 24
     },
     "stamina": {
-      "base": 73,
-      "effective": 183
+      "base": 75,
+      "effective": 189
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.169,
+      "value": 4.1495004,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3665,7 +3645,7 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 460,
+    "bonus_armor": 430,
     "lifesteal": {
       "rating_bonus": 0,
       "value": 0,
@@ -3680,11 +3660,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 362,
-    "main_hand_damage_min": 112.53001,
-    "main_hand_damage_max": 158.73001,
+    "attack_power": 353,
+    "main_hand_damage_min": 111.045006,
+    "main_hand_damage_max": 157.24501,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 64.58572,
+    "main_hand_dps": 63.87858,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3699,27 +3679,27 @@
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
-      "base": 460,
-      "effective": 3419
+      "base": 430,
+      "effective": 3601
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.6889997,
+      "value": 4.6295004,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 6.4512463,
+      "value": 6.3712463,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.5199995,
+      "value": 10.44,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.929,
+      "value": 3.7495003,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3733,12 +3713,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 39,
-      "effective": 39
+      "base": 40,
+      "effective": 40
     },
     "defense": {
-      "base": 200,
-      "effective": 213
+      "base": 203,
+      "effective": 216
     },
     "fire_resistance": {
       "base": 0,
@@ -3761,9 +3741,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 140,
-    "ranged_damage_min": 49.5,
-    "ranged_damage_max": 75.9,
+    "ranged_attack_power": 145,
+    "ranged_damage_min": 50.207146,
+    "ranged_damage_max": 76.60715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
