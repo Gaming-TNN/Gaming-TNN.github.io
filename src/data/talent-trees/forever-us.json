@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T17:16:12.234Z",
+  "fetchedAt": "2026-12-13T17:30:59.050Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -7531,8 +7531,7 @@
                   "description": "Increases your Shadow damage done by 10%.",
                   "spellId": 15259
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 105817,
@@ -7552,8 +7551,7 @@
                   "description": "Assume Shadowform, increasing your Shadow damage by 10%, reducing the Mana cost of all Shadow spells by 50%, increasing the critical strike damage bonus of your Shadow spells by 100%, and reducing Physical damage taken by you by 15%. However, you may not cast healing spells while in this form.",
                   "spellId": 15473
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136200.jpg"
+              ]
             }
           ]
         }
