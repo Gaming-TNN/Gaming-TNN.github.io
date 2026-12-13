@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T05:01:10.587Z",
+  "fetchedAt": "2026-12-13T05:15:59.348Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3496,8 +3496,7 @@
                   "description": "Instantly attacks with both weapons for 100% weapon damage plus an additional 44 with each weapon. Damage increased by 50% against Poisoned targets. Awards 2 Combo Points.",
                   "spellId": 399956
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236270.jpg"
+              ]
             }
           ]
         },
@@ -3535,8 +3534,7 @@
                   "description": "Increases the damage done by your Eviscerate ability by 20%, and the damage and storage rate of your Death Mark ability by 20%.",
                   "spellId": 14162
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
+              ]
             },
             {
               "id": 105741,
@@ -3559,8 +3557,7 @@
                   "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5.",
                   "spellId": 13732
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136189.jpg"
+              ]
             },
             {
               "id": 113398,
@@ -9328,8 +9325,7 @@
                   "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec.",
                   "spellId": 12834
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105949,
@@ -9376,8 +9372,7 @@
                   "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
                   "spellId": 12163
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg"
+              ]
             },
             {
               "id": 105947,
