@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T06:30:56.571Z",
+  "fetchedAt": "2026-12-13T06:46:06.663Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5539,7 +5539,8 @@
                   "description": "Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by 30%, gives your Frost Ward a 20% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by 20%.",
                   "spellId": 11189
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
             },
             {
               "id": 105779,
@@ -5577,7 +5578,8 @@
                   "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
                   "spellId": 11070
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135846.jpg"
             },
             {
               "id": 105778,
@@ -5605,7 +5607,8 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
             },
             {
               "id": 105777,
@@ -8520,7 +8523,8 @@
                   "description": "Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active.",
                   "spellId": 412732
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg"
             },
             {
               "id": 105891,
@@ -11533,7 +11537,8 @@
                   "description": "A short-range shot that deals 50% weapon damage and disorients the target for 4 sec.  Any damage caused will remove the effect.  Turns off your attack when used.",
                   "spellId": 19503
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132153.jpg"
             },
             {
               "id": 104998,
@@ -11571,7 +11576,8 @@
                   "description": "Increases the damage you deal with ranged weapons by 5%.",
                   "spellId": 19507
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135615.jpg"
             },
             {
               "id": 104997,
