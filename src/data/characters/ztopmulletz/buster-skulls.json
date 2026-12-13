@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T08:45:54.090Z",
+  "fetchedAt": "2026-12-13T09:00:51.328Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 41,
-    "experience": 43960,
+    "level": 42,
+    "experience": 40563,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797127158000,
+    "last_login_timestamp": 1797152026000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 70"
+          "value": 21,
+          "display_string": "Durability 21 / 70"
         }
       },
       {
@@ -448,8 +448,8 @@
           }
         },
         "durability": {
-          "value": 53,
-          "display_string": "Durability 53 / 70"
+          "value": 20,
+          "display_string": "Durability 20 / 70"
         }
       },
       {
@@ -624,8 +624,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 115"
+          "value": 44,
+          "display_string": "Durability 44 / 115"
         }
       },
       {
@@ -736,33 +736,33 @@
           }
         },
         "durability": {
-          "value": 33,
-          "display_string": "Durability 33 / 40"
+          "value": 13,
+          "display_string": "Durability 13 / 40"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9625?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/287013?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9625
+          "id": 287013
         },
         "slot": {
           "type": "LEGS",
           "name": "Legs"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Dual Reinforced Leggings",
+        "name": "Krol'dok Warplate Legplates",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9625?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/287013?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9625
+          "id": 287013
         },
         "item_class": {
           "key": {
@@ -773,23 +773,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Plate",
+          "id": 4
         },
         "inventory_type": {
           "type": "LEGS",
           "name": "Legs"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 211,
+          "value": 429,
           "display": {
-            "display_string": "211 Armor",
+            "display_string": "429 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -804,9 +804,25 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 12,
+            "value": 8,
             "display": {
-              "display_string": "+12 Strength",
+              "display_string": "+8 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 19,
+            "display": {
+              "display_string": "+19 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -820,27 +836,10 @@
               "type": "DEFENSE_SKILL_RATING",
               "name": "Defense"
             },
-            "value": 5,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Defense",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "EXTRA_ARMOR",
-              "name": "Bonus Armor"
-            },
-            "value": 120,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+120 Bonus Armor",
+              "display_string": "+8 Defense",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -851,28 +850,101 @@
           }
         ],
         "sell_price": {
-          "value": 6303,
+          "value": 14168,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "63",
-            "copper": "3"
+            "gold": "1",
+            "silver": "41",
+            "copper": "68"
           }
         },
-        "transmog": {
-          "item": {
+        "requirements": {
+          "level": {
+            "value": 41,
+            "display_string": "Requires Level 41"
+          }
+        },
+        "set": {
+          "item_set": {
             "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item/2865?namespace=static-1.60.1_70399-forever-us"
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2135?namespace=static-1.60.1_70399-forever-us"
             },
-            "name": "Rough Bronze Leggings",
-            "id": 2865
+            "name": "Krol'dok Battlegear",
+            "id": 2135
           },
-          "display_string": "Transmogrified to:\nRough Bronze Leggings",
-          "item_modified_appearance_id": 157011
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/275006?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Helmet",
+                "id": 275006
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287014?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Pauldrons",
+                "id": 287014
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/275005?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Chest",
+                "id": 275005
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287013?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Legplates",
+                "id": 287013
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287012?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Gauntlets",
+                "id": 287012
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +100 Armor.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "(3) Set: Increased Defense +5.",
+              "required_count": 3
+            },
+            {
+              "display_string": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+              "required_count": 4
+            },
+            {
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 90"
+          "value": 47,
+          "display_string": "Durability 47 / 100"
         }
       },
       {
@@ -993,16 +1065,16 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 60"
+          "value": 22,
+          "display_string": "Durability 22 / 60"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/274600?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10333
+          "id": 274600
         },
         "slot": {
           "type": "WRIST",
@@ -1014,12 +1086,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Scarlet Wristguards",
+        "name": "Berserker Shackles",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10333?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274600?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10333
+          "id": 274600
         },
         "item_class": {
           "key": {
@@ -1040,13 +1112,13 @@
           "name": "Wrist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 104,
+          "value": 109,
           "display": {
-            "display_string": "104 Armor",
+            "display_string": "109 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1058,12 +1130,12 @@
         "stats": [
           {
             "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
+              "type": "STRENGTH",
+              "name": "Strength"
             },
-            "value": 11,
+            "value": 7,
             "display": {
-              "display_string": "+11 Stamina",
+              "display_string": "+7 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1071,111 +1143,39 @@
                 "a": 1
               }
             }
+          },
+          {
+            "type": {
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
           }
         ],
         "sell_price": {
-          "value": 2864,
+          "value": 3848,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "28",
-            "copper": "64"
+            "silver": "38",
+            "copper": "48"
           }
         },
         "requirements": {
           "level": {
-            "value": 31,
-            "display_string": "Requires Level 31"
+            "value": 34,
+            "display_string": "Requires Level 34"
           }
-        },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/163?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Chain of the Scarlet Crusade",
-            "id": 163
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10329?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Belt",
-                "id": 10329
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10332?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Boots",
-                "id": 10332
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10328?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Chestpiece",
-                "id": 10328
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10331?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Gauntlets",
-                "id": 10331
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10330?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Leggings",
-                "id": 10330
-              }
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Scarlet Wristguards",
-                "id": 10333
-              },
-              "is_equipped": true
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "(2) Set: +10 Shadow Resistance.",
-              "required_count": 2
-            },
-            {
-              "display_string": "(3) Set: +30 Attack Power against Undead.",
-              "required_count": 3
-            },
-            {
-              "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
-              "required_count": 4
-            },
-            {
-              "display_string": "(5) Set: Improves your chance to hit by 1.0%.",
-              "required_count": 5
-            },
-            {
-              "display_string": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
-              "required_count": 6
-            }
-          ],
-          "display_string": "Chain of the Scarlet Crusade (1/6)"
         },
         "transmog": {
           "item": {
@@ -1189,8 +1189,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 27,
+          "display_string": "Durability 27 / 40"
         }
       },
       {
@@ -1344,7 +1344,8 @@
                 },
                 "name": "Krol'dok Warplate Legplates",
                 "id": 287013
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1359,8 +1360,9 @@
           ],
           "effects": [
             {
-              "display_string": "(2) Set: +100 Armor.",
-              "required_count": 2
+              "display_string": "Set: +100 Armor.",
+              "required_count": 2,
+              "is_active": true
             },
             {
               "display_string": "(3) Set: Increased Defense +5.",
@@ -1375,104 +1377,12 @@
               "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (1/5)"
+          "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 22,
+          "display_string": "Durability 22 / 45"
         }
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6414?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6414
-        },
-        "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Seal of Sylvanas",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6414?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6414
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 1960,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "19",
-            "copper": "60"
-          }
-        },
-        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1482,8 +1392,8 @@
           "id": 9588
         },
         "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
+          "type": "FINGER_1",
+          "name": "Ring 1"
         },
         "quantity": 1,
         "context": 11,
@@ -1563,6 +1473,98 @@
             "gold": "0",
             "silver": "42",
             "copper": "2"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/6414?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 6414
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Seal of Sylvanas",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/6414?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 6414
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 6,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+6 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 1960,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "19",
+            "copper": "60"
           }
         },
         "is_subclass_hidden": true
@@ -1779,6 +1781,21 @@
               "id": 0,
               "type": "PERMANENT"
             }
+          },
+          {
+            "display_string": "Weighted +6",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Solid Weightstone",
+              "id": 7965
+            },
+            "enchantment_id": 484,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
           }
         ],
         "slot": {
@@ -1890,17 +1907,34 @@
           }
         },
         "durability": {
-          "value": 86,
-          "display_string": "Durability 86 / 105"
+          "value": 60,
+          "display_string": "Durability 60 / 105"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274608?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274608
+          "id": 7726
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Shield Spike",
+              "id": 7967
+            },
+            "enchantment_id": 463,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
@@ -1911,12 +1945,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Maw of Min'loth",
+        "name": "Aegis of the Scarlet Commander",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274608?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274608
+          "id": 7726
         },
         "item_class": {
           "key": {
@@ -1941,9 +1975,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 1287,
+          "value": 1548,
           "display": {
-            "display_string": "1,287 Armor",
+            "display_string": "1,548 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1953,9 +1987,9 @@
           }
         },
         "shield_block": {
-          "value": 3217,
+          "value": 3870,
           "display": {
-            "display_string": "3,217 Block",
+            "display_string": "3,870 Block",
             "color": {
               "r": 255,
               "g": 255,
@@ -1965,6 +1999,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STAMINA",
@@ -1986,32 +2036,32 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295064?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293539?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Maw of Min'loth",
-              "id": 1295064
+              "name": "Scarlet Retribution",
+              "id": 1293539
             },
-            "description": "Equip: When struck in melee combat, has a 10% chance of stealing 44 life from the target enemy."
+            "description": "Equip: Deals 13 to 15 Holy damage every time you block."
           }
         ],
         "sell_price": {
-          "value": 9907,
+          "value": 11522,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "99",
-            "copper": "7"
+            "gold": "1",
+            "silver": "15",
+            "copper": "22"
           }
         },
         "requirements": {
           "level": {
-            "value": 37,
-            "display_string": "Requires Level 37"
+            "value": 39,
+            "display_string": "Requires Level 39"
           }
         },
         "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 100"
+          "value": 46,
+          "display_string": "Durability 46 / 100"
         }
       },
       {
@@ -2147,101 +2197,12 @@
           }
         },
         "durability": {
-          "value": 212,
-          "display_string": "Durability 212 / 240"
+          "value": 192,
+          "display_string": "Durability 192 / 240"
         }
       }
     ],
     "equipped_item_sets": [
-      {
-        "item_set": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-set/163?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Chain of the Scarlet Crusade",
-          "id": 163
-        },
-        "items": [
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10329?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Belt",
-              "id": 10329
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10332?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Boots",
-              "id": 10332
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10328?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Chestpiece",
-              "id": 10328
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10331?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Gauntlets",
-              "id": 10331
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10330?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Leggings",
-              "id": 10330
-            }
-          },
-          {
-            "item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/10333?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Scarlet Wristguards",
-              "id": 10333
-            },
-            "is_equipped": true
-          }
-        ],
-        "effects": [
-          {
-            "display_string": "(2) Set: +10 Shadow Resistance.",
-            "required_count": 2
-          },
-          {
-            "display_string": "(3) Set: +30 Attack Power against Undead.",
-            "required_count": 3
-          },
-          {
-            "display_string": "(4) Set: Taking damage has a 15% chance to grant Enraging Light for 10 sec, causing your melee attacks to deal 20 Holy damage. Deals 3 times as much damage to Undead.",
-            "required_count": 4
-          },
-          {
-            "display_string": "(5) Set: Improves your chance to hit by 1.0%.",
-            "required_count": 5
-          },
-          {
-            "display_string": "(6) Set: Taking damage while at or below 20% health grants you a shield, absorbing 480 damage for 10 sec. This effect can only trigger once every 4 min.",
-            "required_count": 6
-          }
-        ],
-        "display_string": "Chain of the Scarlet Crusade (1/6)"
-      },
       {
         "item_set": {
           "key": {
@@ -2285,7 +2246,8 @@
               },
               "name": "Krol'dok Warplate Legplates",
               "id": 287013
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2300,8 +2262,9 @@
         ],
         "effects": [
           {
-            "display_string": "(2) Set: +100 Armor.",
-            "required_count": 2
+            "display_string": "Set: +100 Armor.",
+            "required_count": 2,
+            "is_active": true
           },
           {
             "display_string": "(3) Set: Increased Defense +5.",
@@ -2316,7 +2279,7 @@
             "required_count": 5
           }
         ],
-        "display_string": "Krol'dok Battlegear (1/5)"
+        "display_string": "Krol'dok Battlegear (2/5)"
       }
     ]
   },
@@ -2339,6 +2302,35 @@
       {
         "is_active": true,
         "specializations": [
+          {
+            "specialization": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/playable-specialization/256?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Fury",
+              "id": 256
+            },
+            "talents": [
+              {
+                "talent": {
+                  "name": "Cruelty",
+                  "id": 135470
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Cruelty",
+                    "id": 12320
+                  },
+                  "description": "Improves your chance to get a critical strike with melee attacks by 1%.",
+                  "cast_time": "Passive",
+                  "power_cost": null
+                },
+                "talent_rank": 1
+              }
+            ],
+            "specialization_name": "Fury",
+            "spent_points": 1
+          },
           {
             "specialization": {
               "key": {
@@ -3338,6 +3330,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11740?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Undermine Clam Chowder",
+                "id": 11740
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4353?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Brilliant Smallfish",
@@ -3587,20 +3586,20 @@
     "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
     "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+    "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "7930": "https://render.worldofwarcraft.com/forever-us/icons/56/132745.jpg",
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
-    "9625": "https://render.worldofwarcraft.com/forever-us/icons/56/134583.jpg",
-    "10333": "https://render.worldofwarcraft.com/forever-us/icons/56/132602.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
     "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
-    "274608": "https://render.worldofwarcraft.com/forever-us/icons/56/135461.jpg",
+    "274600": "https://render.worldofwarcraft.com/forever-us/icons/56/132614.jpg",
     "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
-    "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg"
+    "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
+    "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg"
   },
   "statistics": {
-    "health": 3236,
+    "health": 3420,
     "power": 100,
     "power_type": {
       "key": {
@@ -3615,24 +3614,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 79,
-      "effective": 120
+      "base": 81,
+      "effective": 132
     },
     "agility": {
-      "base": 54,
-      "effective": 57
+      "base": 55,
+      "effective": 58
     },
     "intellect": {
       "base": 24,
       "effective": 24
     },
     "stamina": {
-      "base": 75,
-      "effective": 189
+      "base": 77,
+      "effective": 199
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 4.1495004,
+      "value": 5.2050004,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3645,7 +3644,7 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 430,
+    "bonus_armor": 310,
     "lifesteal": {
       "rating_bonus": 0,
       "value": 0,
@@ -3660,11 +3659,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 353,
-    "main_hand_damage_min": 111.045006,
-    "main_hand_damage_max": 157.24501,
+    "attack_power": 380,
+    "main_hand_damage_min": 122.10001,
+    "main_hand_damage_max": 168.3,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 63.87858,
+    "main_hand_dps": 69.14287,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3679,27 +3678,27 @@
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
-      "base": 430,
-      "effective": 3601
+      "base": 410,
+      "effective": 4067
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.6295004,
+      "value": 5.085,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 6.3712463,
+      "value": 6.8112464,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.44,
+      "value": 10.879999,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.7495003,
+      "value": 3.765,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3717,8 +3716,8 @@
       "effective": 40
     },
     "defense": {
-      "base": 203,
-      "effective": 216
+      "base": 210,
+      "effective": 232
     },
     "fire_resistance": {
       "base": 0,
@@ -3741,9 +3740,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 145,
-    "ranged_damage_min": 50.207146,
-    "ranged_damage_max": 76.60715,
+    "ranged_attack_power": 148,
+    "ranged_damage_min": 50.63143,
+    "ranged_damage_max": 77.03143,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
