@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T01:16:04.579Z",
+  "fetchedAt": "2026-12-13T01:31:06.141Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5146,7 +5146,8 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
             },
             {
               "id": 105793,
@@ -5169,7 +5170,8 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
             },
             {
               "id": 105792,
@@ -5197,7 +5199,8 @@
                   "description": "Gives your Fire spells a 10% chance to stun the target for 2 sec.",
                   "spellId": 11103
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135821.jpg"
             },
             {
               "id": 105789,
@@ -6910,8 +6913,7 @@
                   "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
                   "spellId": 1328569
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135883.jpg"
+              ]
             },
             {
               "id": 105855,
@@ -6934,8 +6936,7 @@
                   "description": "When you cast a healing spell, gain Mana equal to 10% of the base cost of the spell if your previous heal was a different spell.",
                   "spellId": 1317006
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134943.jpg"
+              ]
             },
             {
               "id": 105854,
@@ -6955,8 +6956,7 @@
                   "description": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
                   "spellId": 20711
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132864.jpg"
+              ]
             },
             {
               "id": 105853,
@@ -8105,7 +8105,8 @@
                   "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
                   "spellId": 18694
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
             },
             {
               "id": 105907,
@@ -8143,7 +8144,8 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
             },
             {
               "id": 105906,
@@ -8181,7 +8183,8 @@
                   "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
                   "spellId": 18769
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
             },
             {
               "id": 105902,
@@ -9944,8 +9947,7 @@
                   "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
                   "spellId": 20500
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136009.jpg"
+              ]
             },
             {
               "id": 105927,
@@ -9965,8 +9967,7 @@
                   "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
                   "spellId": 12328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 113569,
@@ -9991,8 +9992,7 @@
                   "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
                   "spellId": 1323967
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135727.jpg"
+              ]
             },
             {
               "id": 105926,
@@ -11124,7 +11124,8 @@
                   "description": "Increases the range of your ranged weapons by 6 yards.",
                   "spellId": 19498
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132327.jpg"
             },
             {
               "id": 105012,
@@ -11162,7 +11163,8 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105011,
@@ -11200,7 +11202,8 @@
                   "description": "Increases your critical strike chance with all attacks by 5%.",
                   "spellId": 19426
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg"
             },
             {
               "id": 110870,
@@ -12999,8 +13002,7 @@
                   "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
                   "spellId": 16262
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136095.jpg"
+              ]
             },
             {
               "id": 104745,
@@ -13018,8 +13020,7 @@
                   "description": "Gives a chance to parry enemy melee attacks, reduces all threat generated by your attacks by 30% while Rockbiter Weapon is not active, and increases all threat generated by 30% while Rockbiter Weapon is active.",
                   "spellId": 16268
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
+              ]
             },
             {
               "id": 104744,
@@ -13044,8 +13045,7 @@
                   "description": "Increases your spell damage and healing by up to 30% of your Intellect.",
                   "spellId": 30812
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 104742,
