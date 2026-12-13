@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T04:31:00.262Z",
+  "fetchedAt": "2026-12-13T04:46:01.495Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6894,7 +6894,8 @@
                   "description": "Increases your Holy damage done by 5%, and gives a 10% chance each time your Holy Fire spell deals periodic damage for your next Holy Nova to cost no Mana.",
                   "spellId": 14909
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135973.jpg"
             },
             {
               "id": 105856,
@@ -6936,7 +6937,8 @@
                   "description": "When you cast a healing spell, gain Mana equal to 10% of the base cost of the spell if your previous heal was a different spell.",
                   "spellId": 1317006
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134943.jpg"
             },
             {
               "id": 105854,
@@ -12852,7 +12854,8 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
             },
             {
               "id": 104748,
@@ -12880,7 +12883,8 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 104746,
