@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T18:31:10.870Z",
+  "fetchedAt": "2026-12-13T18:46:03.157Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -10074,8 +10074,7 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 105930,
@@ -13079,8 +13078,7 @@
                   "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry.",
                   "spellId": 1223031
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237581.jpg"
+              ]
             },
             {
               "id": 104741,
