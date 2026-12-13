@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T06:16:02.559Z",
+  "fetchedAt": "2026-12-13T06:30:56.571Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5539,8 +5539,7 @@
                   "description": "Increases the Armor and resistances granted by your Frost Armor and Ice Armor spells by 30%, gives your Frost Ward a 20% chance to negate the warded damage spell, and increases the amount absorbed by your Ice Barrier and Frost Ward by 20%.",
                   "spellId": 11189
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 105779,
@@ -5578,8 +5577,7 @@
                   "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
                   "spellId": 11070
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135846.jpg"
+              ]
             },
             {
               "id": 105778,
@@ -5607,8 +5605,7 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
+              ]
             },
             {
               "id": 105777,
@@ -5646,7 +5643,8 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
             },
             {
               "id": 105774,
@@ -5674,7 +5672,8 @@
                   "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
                   "spellId": 11071
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135842.jpg"
             },
             {
               "id": 105775,
@@ -5697,7 +5696,8 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
             },
             {
               "id": 105776,
@@ -8520,8 +8520,7 @@
                   "description": "Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active.",
                   "spellId": 412732
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg"
+              ]
             },
             {
               "id": 105891,
@@ -11534,8 +11533,7 @@
                   "description": "A short-range shot that deals 50% weapon damage and disorients the target for 4 sec.  Any damage caused will remove the effect.  Turns off your attack when used.",
                   "spellId": 19503
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132153.jpg"
+              ]
             },
             {
               "id": 104998,
@@ -11573,8 +11571,7 @@
                   "description": "Increases the damage you deal with ranged weapons by 5%.",
                   "spellId": 19507
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135615.jpg"
+              ]
             },
             {
               "id": 104997,
@@ -11594,7 +11591,8 @@
                   "description": "A long-range shot that deals ranged damage plus 320 and increases the range of your next 3 Shots by 10 yards for 10 sec.",
                   "spellId": 1310687
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1412205.jpg"
             }
           ]
         },
@@ -11642,7 +11640,8 @@
                   "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
                   "spellId": 24293
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg"
             },
             {
               "id": 104995,
@@ -11680,7 +11679,8 @@
                   "description": "Increases your Parry chance by 5%.",
                   "spellId": 19295
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
             },
             {
               "id": 104994,
