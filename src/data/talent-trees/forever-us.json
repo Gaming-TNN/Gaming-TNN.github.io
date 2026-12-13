@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-13T14:15:58.126Z",
+  "fetchedAt": "2026-12-13T14:30:58.180Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4092,8 +4092,7 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105760,
@@ -4155,8 +4154,7 @@
                   "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target.",
                   "spellId": 14082
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136220.jpg"
+              ]
             },
             {
               "id": 105756,
@@ -4287,7 +4285,8 @@
                   "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
                   "spellId": 14183
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136183.jpg"
             },
             {
               "id": 105752,
@@ -4317,7 +4316,8 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
             },
             {
               "id": 105753,
@@ -4340,7 +4340,8 @@
                   "description": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
                   "spellId": 13981
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg"
             },
             {
               "id": 105754,
@@ -10167,7 +10168,8 @@
                   "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
                   "spellId": 12298
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg"
             },
             {
               "id": 113570,
@@ -10205,7 +10207,8 @@
                   "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
                   "spellId": 12962
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135995.jpg"
             },
             {
               "id": 105975,
@@ -10243,7 +10246,8 @@
                   "description": "Increases your Defense Skill by 20.",
                   "spellId": 12297
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 105969,
@@ -12916,8 +12920,7 @@
                   "description": "Increases your Stamina by 10%.",
                   "spellId": 16252
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg"
+              ]
             },
             {
               "id": 104747,
@@ -12957,8 +12960,7 @@
                   "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 16256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 104743,
@@ -12978,8 +12980,7 @@
                   "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
                   "spellId": 17364
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132314.jpg"
+              ]
             },
             {
               "id": 104752,
@@ -13250,7 +13251,8 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 1223033
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
             },
             {
               "id": 104736,
