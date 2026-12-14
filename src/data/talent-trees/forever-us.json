@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T17:01:11.159Z",
+  "fetchedAt": "2026-12-14T17:15:59.049Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4513,8 +4513,7 @@
                   "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132094.jpg"
+              ]
             }
           ]
         }
@@ -7444,8 +7443,7 @@
                   "description": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
                   "spellId": 15487
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg"
+              ]
             },
             {
               "id": 105819,
@@ -7468,8 +7466,7 @@
                   "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
                   "spellId": 1309950
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg"
+              ]
             },
             {
               "id": 110854,
@@ -7492,8 +7489,7 @@
                   "description": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
                   "spellId": 1310076
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136149.jpg"
+              ]
             },
             {
               "id": 105818,
@@ -10457,8 +10453,7 @@
                   "description": "Your Charge ability is now usable while in Defensive Stance.",
                   "spellId": 1310317
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4667427.jpg"
+              ]
             },
             {
               "id": 105963,
@@ -10481,8 +10476,7 @@
                   "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
                   "spellId": 12311
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132357.jpg"
+              ]
             },
             {
               "id": 105964,
@@ -13522,8 +13516,7 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
+              ]
             },
             {
               "id": 104727,
@@ -13553,8 +13546,7 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
+              ]
             },
             {
               "id": 104726,
@@ -13572,8 +13564,7 @@
                   "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
                   "spellId": 16188
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
+              ]
             },
             {
               "id": 104725,
