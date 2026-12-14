@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T21:31:10.784Z",
+  "fetchedAt": "2026-12-14T21:46:01.729Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5146,8 +5146,7 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
+              ]
             },
             {
               "id": 105793,
@@ -5170,8 +5169,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -8079,8 +8077,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
