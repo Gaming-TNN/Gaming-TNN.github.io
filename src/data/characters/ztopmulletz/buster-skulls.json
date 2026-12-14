@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T07:30:57.688Z",
+  "fetchedAt": "2026-12-14T07:45:52.234Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 42,
-    "experience": 69969,
+    "experience": 95021,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797220530000,
+    "last_login_timestamp": 1797233930000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 47,
+          "display_string": "Durability 47 / 70"
         }
       },
       {
@@ -448,8 +448,8 @@
           }
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 51,
+          "display_string": "Durability 51 / 70"
         }
       },
       {
@@ -624,8 +624,8 @@
           }
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 115"
+          "value": 89,
+          "display_string": "Durability 89 / 115"
         }
       },
       {
@@ -736,8 +736,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 40"
         }
       },
       {
@@ -943,8 +943,8 @@
           "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 82,
+          "display_string": "Durability 82 / 100"
         }
       },
       {
@@ -954,6 +954,23 @@
           },
           "id": 1678
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spurs",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7969?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Spurs",
+              "id": 7969
+            },
+            "enchantment_id": 464,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "FEET",
           "name": "Feet"
@@ -1065,8 +1082,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 46,
+          "display_string": "Durability 46 / 60"
         }
       },
       {
@@ -1189,8 +1206,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 30,
+          "display_string": "Durability 30 / 40"
         }
       },
       {
@@ -1380,8 +1397,8 @@
           "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -1892,8 +1909,8 @@
           }
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 88,
+          "display_string": "Durability 88 / 105"
         }
       },
       {
@@ -2045,8 +2062,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 83,
+          "display_string": "Durability 83 / 100"
         }
       },
       {
@@ -2182,8 +2199,8 @@
           }
         },
         "durability": {
-          "value": 240,
-          "display_string": "Durability 240 / 240"
+          "value": 216,
+          "display_string": "Durability 216 / 240"
         }
       }
     ],
@@ -3079,6 +3096,13 @@
                 },
                 "name": "Heavy Mithril Breastplate",
                 "id": 5328
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5330?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Spurs",
+                "id": 5330
               },
               {
                 "key": {
