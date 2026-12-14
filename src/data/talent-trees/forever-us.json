@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T05:31:01.579Z",
+  "fetchedAt": "2026-12-14T05:46:11.707Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5607,7 +5607,8 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
             },
             {
               "id": 105777,
@@ -8522,7 +8523,8 @@
                   "description": "Increases your spell damage and your Demon pet's spell damage by up to 100% of your level while you have a summoned Demon pet active.",
                   "spellId": 412732
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136165.jpg"
             },
             {
               "id": 105891,
