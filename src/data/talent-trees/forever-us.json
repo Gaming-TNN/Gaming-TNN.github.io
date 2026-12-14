@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T02:31:13.130Z",
+  "fetchedAt": "2026-12-14T02:45:58.089Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4492,8 +4492,7 @@
                   "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135342.jpg"
+              ]
             },
             {
               "id": 110866,
@@ -4513,8 +4512,7 @@
                   "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132094.jpg"
+              ]
             }
           ]
         }
@@ -10380,8 +10378,7 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
+              ]
             },
             {
               "id": 110856,
@@ -13406,8 +13403,7 @@
                   "description": "Gives your healing spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 16181
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136043.jpg"
+              ]
             },
             {
               "id": 104732,
