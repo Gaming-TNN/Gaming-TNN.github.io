@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-14T01:15:51.063Z",
+  "fetchedAt": "2026-12-14T01:30:52.904Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 42,
-    "experience": 43245,
+    "experience": 69969,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797189206000,
+    "last_login_timestamp": 1797211503000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -243,8 +243,8 @@
           "item_modified_appearance_id": 316190
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 70"
+          "value": 34,
+          "display_string": "Durability 34 / 70"
         }
       },
       {
@@ -448,8 +448,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 70"
+          "value": 38,
+          "display_string": "Durability 38 / 70"
         }
       },
       {
@@ -624,8 +624,8 @@
           }
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 115"
+          "value": 51,
+          "display_string": "Durability 51 / 115"
         }
       },
       {
@@ -736,8 +736,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
@@ -943,8 +943,8 @@
           "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 77,
-          "display_string": "Durability 77 / 100"
+          "value": 57,
+          "display_string": "Durability 57 / 100"
         }
       },
       {
@@ -1065,8 +1065,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 60"
+          "value": 33,
+          "display_string": "Durability 33 / 60"
         }
       },
       {
@@ -1189,8 +1189,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 20,
+          "display_string": "Durability 20 / 40"
         }
       },
       {
@@ -1380,8 +1380,8 @@
           "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 35,
-          "display_string": "Durability 35 / 45"
+          "value": 30,
+          "display_string": "Durability 30 / 45"
         }
       },
       {
@@ -1892,17 +1892,34 @@
           }
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 105"
+          "value": 69,
+          "display_string": "Durability 69 / 105"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/274608?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274608
+          "id": 7726
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Shield Spike",
+              "id": 7967
+            },
+            "enchantment_id": 463,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "OFF_HAND",
           "name": "Off Hand"
@@ -1913,12 +1930,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Maw of Min'loth",
+        "name": "Aegis of the Scarlet Commander",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/274608?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7726?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 274608
+          "id": 7726
         },
         "item_class": {
           "key": {
@@ -1943,9 +1960,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 1287,
+          "value": 1548,
           "display": {
-            "display_string": "1,287 Armor",
+            "display_string": "1,548 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1955,9 +1972,9 @@
           }
         },
         "shield_block": {
-          "value": 3217,
+          "value": 3870,
           "display": {
-            "display_string": "3,217 Block",
+            "display_string": "3,870 Block",
             "color": {
               "r": 255,
               "g": 255,
@@ -1967,6 +1984,22 @@
           }
         },
         "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
           {
             "type": {
               "type": "STAMINA",
@@ -1988,27 +2021,27 @@
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1295064?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293539?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Maw of Min'loth",
-              "id": 1295064
+              "name": "Scarlet Retribution",
+              "id": 1293539
             },
-            "description": "Equip: When struck in melee combat, has a 10% chance of stealing 44 life from the target enemy."
+            "description": "Equip: Deals 13 to 15 Holy damage every time you block."
           }
         ],
         "sell_price": {
-          "value": 9907,
+          "value": 11522,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "99",
-            "copper": "7"
+            "gold": "1",
+            "silver": "15",
+            "copper": "22"
           }
         },
         "requirements": {
           "level": {
-            "value": 37,
-            "display_string": "Requires Level 37"
+            "value": 39,
+            "display_string": "Requires Level 39"
           }
         },
         "durability": {
@@ -3538,6 +3571,7 @@
     "6125": "https://render.worldofwarcraft.com/forever-us/icons/56/132719.jpg",
     "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "6686": "https://render.worldofwarcraft.com/forever-us/icons/56/133077.jpg",
+    "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "7930": "https://render.worldofwarcraft.com/forever-us/icons/56/132745.jpg",
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
@@ -3545,7 +3579,6 @@
     "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
     "274600": "https://render.worldofwarcraft.com/forever-us/icons/56/132614.jpg",
-    "274608": "https://render.worldofwarcraft.com/forever-us/icons/56/135461.jpg",
     "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
     "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
     "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg"
@@ -3567,7 +3600,7 @@
     },
     "strength": {
       "base": 81,
-      "effective": 125
+      "effective": 132
     },
     "agility": {
       "base": 55,
@@ -3611,11 +3644,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 366,
-    "main_hand_damage_min": 113.19001,
-    "main_hand_damage_max": 159.39001,
+    "attack_power": 380,
+    "main_hand_damage_min": 115.50001,
+    "main_hand_damage_max": 161.7,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 64.90001,
+    "main_hand_dps": 66.00001,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3631,7 +3664,7 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 410,
-      "effective": 3806
+      "effective": 4067
     },
     "dodge": {
       "rating_bonus": 0,
