@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T10:31:03.382Z",
+  "fetchedAt": "2026-12-15T10:45:59.128Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -2982,7 +2982,8 @@
                   "description": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
                   "spellId": 1311084
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg"
             },
             {
               "id": 105692,
@@ -3002,7 +3003,8 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
             }
           ]
         }
@@ -3047,7 +3049,8 @@
                   "description": "Increases the duration of your Gouge ability by 1.5 sec.",
                   "spellId": 13741
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132155.jpg"
             },
             {
               "id": 105723,
@@ -4152,8 +4155,7 @@
                   "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target.",
                   "spellId": 14082
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136220.jpg"
+              ]
             },
             {
               "id": 105756,
@@ -4181,8 +4183,7 @@
                   "description": "Reduces your speed penalty from your Stealth ability by 15% and reduces its cooldown by 6 sec.",
                   "spellId": 13975
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132320.jpg"
+              ]
             },
             {
               "id": 105749,
@@ -4210,8 +4211,7 @@
                   "description": "Increases the critical strike chance of your Ambush ability by 45%.",
                   "spellId": 14079
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132282.jpg"
+              ]
             },
             {
               "id": 105757,
@@ -5876,7 +5876,8 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
             },
             {
               "id": 105765,
@@ -5904,7 +5905,8 @@
                   "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
                   "spellId": 11190
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135852.jpg"
             },
             {
               "id": 105766,
@@ -5924,7 +5926,8 @@
                   "description": "Finishes the remaining cooldown on all your other Frost spells.",
                   "spellId": 12472
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
             },
             {
               "id": 105764,
@@ -7090,8 +7093,7 @@
                   "description": "Improves your chance to hit with Shadow spells by 5%.",
                   "spellId": 15260
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
+              ]
             },
             {
               "id": 105832,
@@ -7131,8 +7133,7 @@
                   "description": "Gives your Shadow damage spells a 10% chance to stun the target for 3 sec.",
                   "spellId": 15326
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136160.jpg"
+              ]
             },
             {
               "id": 105833,
@@ -7170,8 +7171,7 @@
                   "description": "Gives you a 100% chance to increase your Spirit by 100% for 15 sec after killing a non-trivial target or when an enemy afflicted by your Vampiric Embrace dies. For the duration, 50% of your Mana regeneration will continue while casting.",
                   "spellId": 15270
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136188.jpg"
+              ]
             },
             {
               "id": 105831,
@@ -8914,7 +8914,8 @@
                   "description": "Increases the critical strike chance of your Searing Pain spell by 10% and the damage done by all your Destruction spells by 10%.",
                   "spellId": 17927
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
             },
             {
               "id": 105880,
@@ -8934,7 +8935,8 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 210 to 258 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
             },
             {
               "id": 105878,
@@ -8959,7 +8961,8 @@
                   "description": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
                   "spellId": 18073
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
             },
             {
               "id": 105876,
@@ -10086,8 +10089,7 @@
                   "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
                   "spellId": 23881
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
+              ]
             }
           ]
         },
@@ -10120,8 +10122,7 @@
                   "description": "Increases all the Rage generated by your Bloodrage ability by 50%.",
                   "spellId": 12301
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 105976,
@@ -10161,8 +10162,7 @@
                   "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
                   "spellId": 12298
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg"
+              ]
             },
             {
               "id": 113570,
@@ -11965,7 +11965,8 @@
                   "description": "A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 13 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
                   "spellId": 19306
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
             },
             {
               "id": 104983,
@@ -11988,7 +11989,8 @@
                   "description": "Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
                   "spellId": 440529
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg"
             },
             {
               "id": 104985,
@@ -12013,7 +12015,8 @@
                   "description": "Grants your melee and ranged attacks against enemies afflicted by Hunter's Mark a 10% chance to allow an activation of Mongoose Bite. Lasts 10 sec.",
                   "spellId": 1310532
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132215.jpg"
             },
             {
               "id": 110860,
@@ -13176,8 +13179,7 @@
                   "description": "Reduces the casting time of your Healing Wave spell by 0.5 sec.",
                   "spellId": 16182
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136052.jpg"
+              ]
             },
             {
               "id": 104729,
@@ -13215,8 +13217,7 @@
                   "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
                   "spellId": 16179
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135859.jpg"
+              ]
             },
             {
               "id": 104734,
@@ -13244,8 +13245,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 1223033
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 104736,
