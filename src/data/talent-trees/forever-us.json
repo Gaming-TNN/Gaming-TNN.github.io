@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T15:46:10.489Z",
+  "fetchedAt": "2026-12-15T16:01:06.224Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3689,8 +3689,7 @@
                   "description": "Improves your chance to hit by 3%.",
                   "spellId": 13705
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg"
+              ]
             },
             {
               "id": 105732,
@@ -3713,8 +3712,7 @@
                   "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
                   "spellId": 13743
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105736,
@@ -3737,8 +3735,7 @@
                   "description": "Reduces the cooldown of your Sprint and Evasion abilities by 60%.",
                   "spellId": 13742
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136205.jpg"
+              ]
             },
             {
               "id": 105735,
@@ -6590,8 +6587,7 @@
                   "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 14913
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg"
+              ]
             },
             {
               "id": 105866,
@@ -6619,8 +6615,7 @@
                   "description": "Increases the amount healed by your Renew spell by 15%.",
                   "spellId": 14908
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135953.jpg"
+              ]
             },
             {
               "id": 110855,
@@ -6658,8 +6653,7 @@
                   "description": "Increases the critical effect chance of your Holy spells by 5%.",
                   "spellId": 14889
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135967.jpg"
+              ]
             },
             {
               "id": 105864,
@@ -9609,8 +9603,7 @@
                   "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
                   "spellId": 12321
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136075.jpg"
+              ]
             },
             {
               "id": 105939,
@@ -9648,8 +9641,7 @@
                   "description": "Improves your chance to get a critical strike with melee attacks by 5%.",
                   "spellId": 12320
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132292.jpg"
+              ]
             },
             {
               "id": 110857,
@@ -9687,8 +9679,7 @@
                   "description": "Increases the time before your Rage begins to decay after leaving combat by 10 sec.",
                   "spellId": 1323964
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132356.jpg"
+              ]
             },
             {
               "id": 105937,
@@ -12673,8 +12664,7 @@
                   "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
                   "spellId": 16255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
+              ]
             },
             {
               "id": 104756,
@@ -12712,8 +12702,7 @@
                   "description": "Increases your Intellect by 10%.",
                   "spellId": 17485
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg"
+              ]
             },
             {
               "id": 104754,
@@ -12736,8 +12725,7 @@
                   "description": "Increases the amount of damage reduced by your Stoneskin Totem and Windwall Totem by 20% and reduces the cooldown of your Grounding Totem by 2 sec.",
                   "spellId": 16258
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136098.jpg"
+              ]
             },
             {
               "id": 104755,
