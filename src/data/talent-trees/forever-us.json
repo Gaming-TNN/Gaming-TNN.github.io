@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T07:31:10.911Z",
+  "fetchedAt": "2026-12-15T07:46:06.183Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 211 to 223 Holy damage to an enemy, or 359 to 370 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 207 to 218 Holy damage to an enemy, or 352 to 363 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 399 to 418. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 108 to 113 Holy damage, 220 to 230 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 113 Holy damage, 217 to 228 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -3851,8 +3851,7 @@
                   "description": "Reduces the chance for your attacks to be Dodged or Parried by 2%.",
                   "spellId": 30919
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg"
+              ]
             },
             {
               "id": 105730,
@@ -3880,8 +3879,7 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 113635,
@@ -3904,8 +3902,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -4806,7 +4803,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 166 to 174 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 169 to 177 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4903,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 455 to 486 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 446 to 486 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5275,7 +5272,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 425 to 459 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 440 to 442 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5449,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 197 to 223 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -5971,27 +5968,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 20% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
                   "spellId": 11180
                 },
                 {
                   "rank": 2,
-                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 40% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
                   "spellId": 11180
                 },
                 {
                   "rank": 3,
-                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 60% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
                   "spellId": 11180
                 },
                 {
                   "rank": 4,
-                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 80% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
                   "spellId": 11180
                 },
                 {
                   "rank": 5,
-                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times.",
+                  "description": "Gives your Frostbolt and Fingers of Frost empowered Ice Lance spells a 100% chance to apply Winter's Chill, increasing the target's damage taken from your next Cone of Cold by 20% and it gains an additional 7% of your spell damage, stacking up to 5 times. Frostbolt's chance is reduced for ranks with shorter base cast times.",
                   "spellId": 11180
                 }
               ],
@@ -6012,7 +6009,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Shield yourself, absorbing 480 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
+                  "description": "Shield yourself, absorbing 570 damage and increasing your Frost damage by 15% for 1 min. While shielded, your Frost damage is increased by an additional 5% and you do not lose casting time when you take damage.",
                   "spellId": 11426
                 }
               ],
@@ -6754,7 +6751,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 107 to 116. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 46 to 50 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 105 to 114. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -6815,8 +6812,7 @@
                   "description": "Your non-periodic critical heals increase your target's Armor by 25% for 15 sec.",
                   "spellId": 14892
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135928.jpg"
+              ]
             },
             {
               "id": 105859,
@@ -6839,8 +6835,7 @@
                   "description": "Increases the range of your Smite and Holy Fire spells and the radius of your Prayer of Healing and Holy Nova spells by 20%.",
                   "spellId": 27789
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135949.jpg"
+              ]
             },
             {
               "id": 105858,
@@ -6868,8 +6863,7 @@
                   "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
                   "spellId": 14912
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135916.jpg"
+              ]
             },
             {
               "id": 105857,
@@ -8857,7 +8851,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 202 to 204 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 198 to 217 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8938,7 +8932,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 219 to 259 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 210 to 258 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9076,7 +9070,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 315 to 339 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 328 to 331 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -9844,8 +9838,7 @@
                   "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
                   "spellId": 12317
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg"
+              ]
             },
             {
               "id": 105933,
@@ -9883,8 +9876,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 25% and the Rage generated by your off-hand attacks by 50%.",
                   "spellId": 23584
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 113636,
@@ -9902,8 +9894,7 @@
                   "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
                   "spellId": 1329555
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132334.jpg"
+              ]
             },
             {
               "id": 105932,
@@ -12883,8 +12874,7 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 104746,
@@ -12922,8 +12912,7 @@
                   "description": "Increases your Stamina by 10%.",
                   "spellId": 16252
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135892.jpg"
+              ]
             },
             {
               "id": 104747,
@@ -12963,8 +12952,7 @@
                   "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 16256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 104743,
