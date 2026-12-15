@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-15T15:31:19.692Z",
+  "fetchedAt": "2026-12-15T15:46:10.489Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1776,27 +1776,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 50% of the base cost of the spell.",
+                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 20% chance to gain Mana equal to 70% of the base cost of the spell.",
                   "spellId": 20210
                 },
                 {
                   "rank": 2,
-                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 50% of the base cost of the spell.",
+                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 40% chance to gain Mana equal to 70% of the base cost of the spell.",
                   "spellId": 20210
                 },
                 {
                   "rank": 3,
-                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 50% of the base cost of the spell.",
+                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 60% chance to gain Mana equal to 70% of the base cost of the spell.",
                   "spellId": 20210
                 },
                 {
                   "rank": 4,
-                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 50% of the base cost of the spell.",
+                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 80% chance to gain Mana equal to 70% of the base cost of the spell.",
                   "spellId": 20210
                 },
                 {
                   "rank": 5,
-                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 50% of the base cost of the spell.",
+                  "description": "After getting a critical effect from your Flash of Light, Holy Light, Light's Vigil, or Holy Shock heal spell you have a 100% chance to gain Mana equal to 70% of the base cost of the spell.",
                   "spellId": 20210
                 }
               ],
@@ -1863,12 +1863,12 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 0.5 sec.",
+                  "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 0.5 sec for 15 sec.",
                   "spellId": 426065
                 },
                 {
                   "rank": 2,
-                  "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your next Holy Light cast within 15 sec by 1.0 sec.",
+                  "description": "Your Holy Shock and Flash of Light critical hits reduce the cast time of your Holy Light by 1.0 sec for 15 sec.",
                   "spellId": 426065
                 }
               ],
@@ -1887,7 +1887,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 175, and your Holy Shock by up to 345. Only one Oath of Light may be sworn by the Paladin at any one time.",
+                  "description": "Swear an Oath to protect target ally for 1 hour, increasing the healing of your Holy Light on them by up to 600, your Flash of Light by up to 350, and your Holy Shock by up to 600. Only one Oath of Light may be sworn by the Paladin at any one time.",
                   "spellId": 1328548
                 }
               ],
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 207 to 218 Holy damage to an enemy, or 352 to 363 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 210 to 218 Holy damage to an enemy, or 487 to 508 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 396 to 415. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 110 to 113 Holy damage, 217 to 228 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 114 Holy damage, 220 to 228 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -4806,7 +4806,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 169 to 177 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 166 to 185 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4906,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 446 to 486 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 413 to 492 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5275,7 +5275,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 440 to 442 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 404 to 463 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5452,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 197 to 223 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 199 to 230 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6436,7 +6436,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 15%.",
+                  "description": "Reduces the cooldown on your Power Word: Shield spell by 4 sec and reduces its mana cost by 60%.",
                   "spellId": 402000
                 }
               ],
@@ -6457,7 +6457,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 232 healing to an ally, instantly and every 1 sec for 2 sec.",
+                  "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 358 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
               ],
@@ -6548,7 +6548,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Infuses the target with power, increasing their spell damage and healing done by 20% for 15 sec.",
+                  "description": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
               ],
@@ -6754,7 +6754,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 46 to 50 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 105 to 114. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 45 to 50 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 102 to 111. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8857,7 +8857,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 198 to 217 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 210 to 206 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8938,7 +8938,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 210 to 258 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 230 to 258 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9076,7 +9076,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 328 to 331 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 345 to 343 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -9344,7 +9344,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A brutal attack that deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, and mounted targets. Mounted targets are dismounted.",
+                  "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
                   "spellId": 1310222
                 }
               ],
@@ -9557,7 +9557,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A vicious strike that deals weapon damage plus 85 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
+                  "description": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
                   "spellId": 12294
                 }
               ],
@@ -9821,27 +9821,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives you a 30% chance to deal 2% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+                  "description": "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 },
                 {
                   "rank": 2,
-                  "description": "Gives you a 30% chance to deal 4% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+                  "description": "Gives you a 30% chance to deal 4% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 },
                 {
                   "rank": 3,
-                  "description": "Gives you a 30% chance to deal 6% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+                  "description": "Gives you a 30% chance to deal 6% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 },
                 {
                   "rank": 4,
-                  "description": "Gives you a 30% chance to deal 8% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+                  "description": "Gives you a 30% chance to deal 8% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 },
                 {
                   "rank": 5,
-                  "description": "Gives you a 30% chance to deal 10% increased Physical damage for 12 sec after being the victim of any damaging attack.",
+                  "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 0% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 }
               ],
@@ -10178,7 +10178,7 @@
               "talentId": 145864,
               "spellId": 12962,
               "name": "Iron Will",
-              "maxRank": 5,
+              "maxRank": 3,
               "row": 1,
               "col": 16,
               "lockedBy": [],
@@ -10186,26 +10186,16 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 3%.",
+                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 5%.",
                   "spellId": 12962
                 },
                 {
                   "rank": 2,
-                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 6%.",
+                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 10%.",
                   "spellId": 12962
                 },
                 {
                   "rank": 3,
-                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 9%.",
-                  "spellId": 12962
-                },
-                {
-                  "rank": 4,
-                  "description": "Reduces the duration of Stun and Fear effects inflicted on you by 12%.",
-                  "spellId": 12962
-                },
-                {
-                  "rank": 5,
                   "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
                   "spellId": 12962
                 }
@@ -13204,27 +13194,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Reduces the Mana cost of your healing spells by 1% and improves your chance to hit by 1%.",
+                  "description": "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 1%.",
                   "spellId": 16179
                 },
                 {
                   "rank": 2,
-                  "description": "Reduces the Mana cost of your healing spells by 2% and improves your chance to hit by 2%.",
+                  "description": "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 2%.",
                   "spellId": 16179
                 },
                 {
                   "rank": 3,
-                  "description": "Reduces the Mana cost of your healing spells by 3% and improves your chance to hit by 3%.",
+                  "description": "Reduces the Mana cost of your healing spells by 6% and improves your chance to hit by 3%.",
                   "spellId": 16179
                 },
                 {
                   "rank": 4,
-                  "description": "Reduces the Mana cost of your healing spells by 4% and improves your chance to hit by 4%.",
+                  "description": "Reduces the Mana cost of your healing spells by 8% and improves your chance to hit by 4%.",
                   "spellId": 16179
                 },
                 {
                   "rank": 5,
-                  "description": "Reduces the Mana cost of your healing spells by 5% and improves your chance to hit by 5%.",
+                  "description": "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%.",
                   "spellId": 16179
                 }
               ],
@@ -13519,7 +13509,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 88 mana every 3 seconds to group members within 30 yards.",
+                  "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
               ],
@@ -13588,27 +13578,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases the effectiveness of your healing spells by 2%.",
+                  "description": "Increases the effectiveness of your healing spells by 2% and reduces the cast time of Healing Wave and Chain Heal by 0.1 sec.",
                   "spellId": 16178
                 },
                 {
                   "rank": 2,
-                  "description": "Increases the effectiveness of your healing spells by 4%.",
+                  "description": "Increases the effectiveness of your healing spells by 4% and reduces the cast time of Healing Wave and Chain Heal by 0.2 sec.",
                   "spellId": 16178
                 },
                 {
                   "rank": 3,
-                  "description": "Increases the effectiveness of your healing spells by 6%.",
+                  "description": "Increases the effectiveness of your healing spells by 6% and reduces the cast time of Healing Wave and Chain Heal by 0.3 sec.",
                   "spellId": 16178
                 },
                 {
                   "rank": 4,
-                  "description": "Increases the effectiveness of your healing spells by 8%.",
+                  "description": "Increases the effectiveness of your healing spells by 8% and reduces the cast time of Healing Wave and Chain Heal by 0.4 sec.",
                   "spellId": 16178
                 },
                 {
                   "rank": 5,
-                  "description": "Increases the effectiveness of your healing spells by 10%.",
+                  "description": "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec.",
                   "spellId": 16178
                 }
               ],
@@ -13629,7 +13619,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Heals a friendly target for 600 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 25%.",
+                  "description": "Heals a friendly target for 906 over 15 sec, and increases the effectiveness of your Chain Heal casts directly on that target by 50%.",
                   "spellId": 408521
                 }
               ],
