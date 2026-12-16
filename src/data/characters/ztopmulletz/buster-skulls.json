@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T03:15:51.783Z",
+  "fetchedAt": "2026-12-16T03:30:48.519Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797385620000,
+    "last_login_timestamp": 1797391235000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -3121,6 +3121,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5333?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Mithril Helm",
+                "id": 5333
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/5338?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Copper Claymore",
@@ -3303,7 +3310,7 @@
         },
         "tiers": [
           {
-            "skill_points": 259,
+            "skill_points": 300,
             "max_skill_points": 300,
             "tier": {
               "name": "Cooking",
