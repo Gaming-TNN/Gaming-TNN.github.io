@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T01:45:52.331Z",
+  "fetchedAt": "2026-12-16T02:00:52.857Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 44,
-    "experience": 29454,
+    "experience": 46372,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797377644000,
+    "last_login_timestamp": 1797385620000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -946,8 +946,8 @@
           "display_string": "Krol'dok Battlegear (2/5)"
         },
         "durability": {
-          "value": 98,
-          "display_string": "Durability 98 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -1085,8 +1085,8 @@
           "item_modified_appearance_id": 157648
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 60"
+          "value": 60,
+          "display_string": "Durability 60 / 60"
         }
       },
       {
@@ -1209,8 +1209,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1924,8 +1924,8 @@
           }
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 104,
+          "display_string": "Durability 104 / 105"
         }
       },
       {
@@ -2636,7 +2636,7 @@
         },
         "tiers": [
           {
-            "skill_points": 255,
+            "skill_points": 256,
             "max_skill_points": 300,
             "tier": {
               "name": "Mining",
@@ -3697,7 +3697,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 6.7558,
+      "value": 6.8758,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3749,22 +3749,22 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 4.8758,
+      "value": 4.9558,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 6.8512464,
+      "value": 6.9312463,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 10.92,
+      "value": 11,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.1557999,
+      "value": 3.1958003,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3782,8 +3782,8 @@
       "effective": 44
     },
     "defense": {
-      "base": 214,
-      "effective": 243
+      "base": 216,
+      "effective": 245
     },
     "fire_resistance": {
       "base": 0,
