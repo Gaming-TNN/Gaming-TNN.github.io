@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T07:46:01.096Z",
+  "fetchedAt": "2026-12-16T08:01:08.591Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4318,7 +4318,8 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
             },
             {
               "id": 105753,
@@ -4341,7 +4342,8 @@
                   "description": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
                   "spellId": 13981
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg"
             },
             {
               "id": 105754,
@@ -4359,7 +4361,8 @@
                   "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point.",
                   "spellId": 14278
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136136.jpg"
             },
             {
               "id": 110867,
@@ -5016,8 +5019,7 @@
                   "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
                   "spellId": 12042
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136048.jpg"
+              ]
             }
           ]
         },
@@ -5065,8 +5067,7 @@
                   "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
                   "spellId": 18459
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg"
+              ]
             },
             {
               "id": 105795,
@@ -5104,8 +5105,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -7286,7 +7286,8 @@
                   "description": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
                   "spellId": 15392
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
             },
             {
               "id": 105826,
@@ -7306,7 +7307,8 @@
                   "description": "Assault the target's mind with Shadow energy, causing 159 Shadow damage over 3 sec  and slowing their movement speed by 50%.",
                   "spellId": 15407
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
             },
             {
               "id": 105825,
@@ -7331,7 +7333,8 @@
                   "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg"
             },
             {
               "id": 105823,
@@ -8018,8 +8021,7 @@
                   "description": "Increases the damage dealt or life drained by your Shadow spells by 10%.",
                   "spellId": 18271
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136195.jpg"
+              ]
             },
             {
               "id": 105909,
@@ -8039,8 +8041,7 @@
                   "description": "Tears the target apart from within for 6 sec, inflicting 124 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
                   "spellId": 1316697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460687.jpg"
+              ]
             }
           ]
         },
@@ -8073,8 +8074,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -10290,7 +10290,8 @@
                   "description": "Reduces the Rage cost of your Thunder Clap ability by 6.",
                   "spellId": 12287
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132326.jpg"
             },
             {
               "id": 105970,
@@ -10308,7 +10309,8 @@
                   "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
                   "spellId": 12975
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135871.jpg"
             },
             {
               "id": 105971,
@@ -10333,7 +10335,8 @@
                   "description": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
                   "spellId": 1310316
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132359.jpg"
             },
             {
               "id": 105967,
@@ -11008,8 +11011,7 @@
                   "description": "Increases the Focus regeneration of your pets by 20% and allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 19590
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136006.jpg"
+              ]
             },
             {
               "id": 104962,
@@ -11049,8 +11051,7 @@
                   "description": "Gives your pet a 100% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
                   "spellId": 19621
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134296.jpg"
+              ]
             },
             {
               "id": 104961,
@@ -11072,8 +11073,7 @@
                   "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
                   "spellId": 19574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg"
+              ]
             }
           ]
         },
