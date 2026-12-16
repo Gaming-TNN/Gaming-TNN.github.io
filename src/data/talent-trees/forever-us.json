@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T04:01:02.577Z",
+  "fetchedAt": "2026-12-16T04:16:01.185Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -9971,8 +9971,7 @@
                   "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
                   "spellId": 12328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 113569,
@@ -9997,8 +9996,7 @@
                   "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
                   "spellId": 1323967
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135727.jpg"
+              ]
             },
             {
               "id": 105926,
