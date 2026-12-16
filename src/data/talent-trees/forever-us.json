@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T02:46:09.897Z",
+  "fetchedAt": "2026-12-16T03:00:59.552Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8583,8 +8583,7 @@
                   "description": "Your Demonic Sacrifice effect is no longer cancelled by summoning a different Demon pet. Resummoning the sacrificed pet will still cancel the effect.\r\n",
                   "spellId": 425464
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/5927650.jpg"
+              ]
             }
           ]
         },
@@ -8617,8 +8616,7 @@
                   "description": "Increases the range of your Destruction spells by 20%.",
                   "spellId": 17917
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136133.jpg"
+              ]
             },
             {
               "id": 105889,
