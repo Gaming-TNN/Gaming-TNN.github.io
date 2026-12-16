@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-16T04:16:01.185Z",
+  "fetchedAt": "2026-12-16T04:30:58.760Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4888,8 +4888,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 18462
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 113627,
@@ -4909,8 +4908,7 @@
                   "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 413 to 492 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236222.jpg"
+              ]
             },
             {
               "id": 105801,
@@ -4930,8 +4928,7 @@
                   "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
                   "spellId": 12043
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105800,
@@ -9971,7 +9968,8 @@
                   "description": "When activated, increases your Physical damage done by 20% and makes you immune to Fear effects, but increases all damage you take by 5%. Lasts 30 sec.",
                   "spellId": 12328
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
             },
             {
               "id": 113569,
@@ -9996,7 +9994,8 @@
                   "description": "Your Enrage, Berserker Rage, Bloodrage, Death Wish, Reckless Swings, and Bloodthirst abilities cause your next 3 melee attacks to restore 1.0% of your maximum Health.",
                   "spellId": 1323967
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135727.jpg"
             },
             {
               "id": 105926,
@@ -10799,8 +10798,7 @@
                   "description": "Increases the speed bonus of your Aspect of the Cheetah and Aspect of the Pack by 6%.",
                   "spellId": 19559
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132242.jpg"
+              ]
             },
             {
               "id": 104970,
@@ -10859,8 +10857,7 @@
                   "description": "Increases the damage done by your pets and hawks by 15%.",
                   "spellId": 19616
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg"
+              ]
             },
             {
               "id": 104968,
