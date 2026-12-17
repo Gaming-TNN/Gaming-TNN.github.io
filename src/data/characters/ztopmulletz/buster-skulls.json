@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T06:30:53.859Z",
+  "fetchedAt": "2026-12-17T06:45:54.598Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 44,
-    "experience": 66760,
+    "level": 45,
+    "experience": 12483,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797469664000,
+    "last_login_timestamp": 1797489066000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -253,8 +253,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 53,
+          "display_string": "Durability 53 / 70"
         }
       },
       {
@@ -352,9 +352,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/273028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/287014?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273028
+          "id": 287014
         },
         "slot": {
           "type": "SHOULDER",
@@ -366,12 +366,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Reliquary Mantle",
+        "name": "Krol'dok Warplate Pauldrons",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/273028?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/287014?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 273028
+          "id": 287014
         },
         "item_class": {
           "key": {
@@ -382,23 +382,23 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/3?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mail",
-          "id": 3
+          "name": "Plate",
+          "id": 4
         },
         "inventory_type": {
           "type": "SHOULDER",
           "name": "Shoulder"
         },
         "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "armor": {
-          "value": 171,
+          "value": 368,
           "display": {
-            "display_string": "171 Armor",
+            "display_string": "368 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -413,9 +413,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 14,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -429,10 +429,27 @@
               "type": "HIT_RATING",
               "name": "Hit"
             },
-            "value": 4,
+            "value": 10,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+4 Hit",
+              "display_string": "+10 Hit",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 50,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+50 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -443,23 +460,105 @@
           }
         ],
         "sell_price": {
-          "value": 3276,
+          "value": 10647,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "32",
-            "copper": "76"
+            "gold": "1",
+            "silver": "6",
+            "copper": "47"
           }
         },
         "requirements": {
           "level": {
-            "value": 28,
-            "display_string": "Requires Level 28"
+            "value": 41,
+            "display_string": "Requires Level 41"
           }
         },
+        "set": {
+          "item_set": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item-set/2135?namespace=static-1.60.1_70399-forever-us"
+            },
+            "name": "Krol'dok Battlegear",
+            "id": 2135
+          },
+          "items": [
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/275006?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Helmet",
+                "id": 275006
+              }
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287014?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Pauldrons",
+                "id": 287014
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/275005?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Chest",
+                "id": 275005
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287013?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Legplates",
+                "id": 287013
+              },
+              "is_equipped": true
+            },
+            {
+              "item": {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/item/287012?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Krol'dok Warplate Gauntlets",
+                "id": 287012
+              },
+              "is_equipped": true
+            }
+          ],
+          "effects": [
+            {
+              "display_string": "Set: +100 Armor.",
+              "required_count": 2,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Increased Defense +5.",
+              "required_count": 3,
+              "is_active": true
+            },
+            {
+              "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+              "required_count": 4,
+              "is_active": true
+            },
+            {
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
+            }
+          ],
+          "display_string": "Krol'dok Battlegear (4/5)"
+        },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 74,
+          "display_string": "Durability 74 / 80"
         }
       },
       {
@@ -679,7 +778,8 @@
                 },
                 "name": "Krol'dok Warplate Pauldrons",
                 "id": 287014
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -724,19 +824,20 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-              "required_count": 4
+              "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
               "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (3/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 135,
-          "display_string": "Durability 135 / 135"
+          "value": 112,
+          "display_string": "Durability 112 / 135"
         }
       },
       {
@@ -847,8 +948,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 30,
+          "display_string": "Durability 30 / 40"
         }
       },
       {
@@ -1000,7 +1101,8 @@
                 },
                 "name": "Krol'dok Warplate Pauldrons",
                 "id": 287014
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1045,19 +1147,20 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-              "required_count": 4
+              "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
               "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (3/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 83,
+          "display_string": "Durability 83 / 100"
         }
       },
       {
@@ -1184,8 +1287,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 44,
+          "display_string": "Durability 44 / 60"
         }
       },
       {
@@ -1308,8 +1411,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 34,
+          "display_string": "Durability 34 / 40"
         }
       },
       {
@@ -1445,7 +1548,8 @@
                 },
                 "name": "Krol'dok Warplate Pauldrons",
                 "id": 287014
-              }
+              },
+              "is_equipped": true
             },
             {
               "item": {
@@ -1490,27 +1594,28 @@
               "is_active": true
             },
             {
-              "display_string": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-              "required_count": 4
+              "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+              "required_count": 4,
+              "is_active": true
             },
             {
               "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
               "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (3/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 38,
+          "display_string": "Durability 38 / 45"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9588?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/9533?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9588
+          "id": 9533
         },
         "slot": {
           "type": "FINGER_1",
@@ -1522,12 +1627,103 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Nogg's Gold Ring",
+        "name": "Masons Fraternity Ring",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9588?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/9533?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9588
+          "id": 9533
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 14,
+            "display": {
+              "display_string": "+14 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 5,
+            "display": {
+              "display_string": "+5 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 10483,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "4",
+            "copper": "83"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/274642?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274642
+        },
+        "slot": {
+          "type": "FINGER_2",
+          "name": "Ring 2"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Blood Ritual Ring",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/274642?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 274642
         },
         "item_class": {
           "key": {
@@ -1558,9 +1754,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 13,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1588,104 +1784,18 @@
           }
         ],
         "sell_price": {
-          "value": 4202,
+          "value": 9607,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "42",
-            "copper": "2"
+            "silver": "96",
+            "copper": "7"
           }
         },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6414?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6414
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 11,
-        "quality": {
-          "type": "RARE",
-          "name": "Rare"
-        },
-        "name": "Seal of Sylvanas",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6414?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 6414
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_ACQUIRE",
-          "name": "Binds when picked up"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 8,
-            "display": {
-              "display_string": "+8 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "ATTACK_POWER",
-              "name": "Attack Power"
-            },
-            "value": 6,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+6 Attack Power",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 1960,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "19",
-            "copper": "60"
+        "requirements": {
+          "level": {
+            "value": 43,
+            "display_string": "Requires Level 43"
           }
         },
         "is_subclass_hidden": true
@@ -2025,8 +2135,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 93,
+          "display_string": "Durability 93 / 105"
         }
       },
       {
@@ -2178,8 +2288,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 76,
+          "display_string": "Durability 76 / 100"
         }
       },
       {
@@ -2315,8 +2425,8 @@
           }
         },
         "durability": {
-          "value": 240,
-          "display_string": "Durability 240 / 240"
+          "value": 213,
+          "display_string": "Durability 213 / 240"
         }
       }
     ],
@@ -2346,7 +2456,8 @@
               },
               "name": "Krol'dok Warplate Pauldrons",
               "id": 287014
-            }
+            },
+            "is_equipped": true
           },
           {
             "item": {
@@ -2391,15 +2502,16 @@
             "is_active": true
           },
           {
-            "display_string": "(4) Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-            "required_count": 4
+            "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
+            "required_count": 4,
+            "is_active": true
           },
           {
             "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
             "required_count": 5
           }
         ],
-        "display_string": "Krol'dok Battlegear (3/5)"
+        "display_string": "Krol'dok Battlegear (4/5)"
       }
     ]
   },
@@ -2441,15 +2553,15 @@
                     "name": "Cruelty",
                     "id": 12320
                   },
-                  "description": "Improves your chance to get a critical strike with melee attacks by 3%.",
+                  "description": "Improves your chance to get a critical strike with melee attacks by 4%.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 3
+                "talent_rank": 4
               }
             ],
             "specialization_name": "Fury",
-            "spent_points": 3
+            "spent_points": 4
           },
           {
             "specialization": {
@@ -3588,7 +3700,7 @@
         },
         "tiers": [
           {
-            "skill_points": 157,
+            "skill_points": 158,
             "max_skill_points": 225,
             "tier": {
               "name": "Fishing",
@@ -3623,7 +3735,7 @@
         },
         "tiers": [
           {
-            "skill_points": 253,
+            "skill_points": 300,
             "max_skill_points": 300,
             "tier": {
               "name": "First Aid",
@@ -3632,10 +3744,24 @@
             "known_recipes": [
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10488?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Runecloth Bandage",
+                "id": 10488
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4414?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Silk Bandage",
                 "id": 4414
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54196?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Major Healing Potion",
+                "id": 54196
               },
               {
                 "key": {
@@ -3650,6 +3776,13 @@
                 },
                 "name": "Heavy Wool Bandage",
                 "id": 1841
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10489?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Runecloth Bandage",
+                "id": 10489
               },
               {
                 "key": {
@@ -3671,6 +3804,13 @@
                 },
                 "name": "Mageweave Bandage",
                 "id": 5767
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54195?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Superior Healing Potion",
+                "id": 54195
               },
               {
                 "key": {
@@ -3758,24 +3898,24 @@
   "itemIcons": {
     "868": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
     "1678": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
-    "6414": "https://render.worldofwarcraft.com/forever-us/icons/56/133357.jpg",
     "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
-    "9588": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
+    "9533": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
     "20640": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
     "270334": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
-    "273028": "https://render.worldofwarcraft.com/forever-us/icons/56/135058.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
     "274600": "https://render.worldofwarcraft.com/forever-us/icons/56/132614.jpg",
+    "274642": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
     "275005": "https://render.worldofwarcraft.com/forever-us/icons/56/132736.jpg",
     "279884": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
     "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
-    "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg"
+    "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
+    "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 3699,
+    "health": 3799,
     "power": 100,
     "power_type": {
       "key": {
@@ -3790,24 +3930,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 85,
-      "effective": 139
+      "base": 87,
+      "effective": 141
     },
     "agility": {
-      "base": 57,
-      "effective": 57
+      "base": 58,
+      "effective": 72
     },
     "intellect": {
-      "base": 24,
-      "effective": 24
+      "base": 25,
+      "effective": 25
     },
     "stamina": {
-      "base": 80,
-      "effective": 212
+      "base": 82,
+      "effective": 216
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 6.9158,
+      "value": 8.7472,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3820,7 +3960,7 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 100,
+    "bonus_armor": 150,
     "lifesteal": {
       "rating_bonus": 0,
       "value": 0,
@@ -3835,11 +3975,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 400,
-    "main_hand_damage_min": 118.8,
-    "main_hand_damage_max": 165,
+    "attack_power": 401,
+    "main_hand_damage_min": 118.96501,
+    "main_hand_damage_max": 165.16501,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 67.57143,
+    "main_hand_dps": 67.65,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -3854,27 +3994,27 @@
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
-      "base": 200,
-      "effective": 4070
+      "base": 250,
+      "effective": 4347
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 5.7957997,
+      "value": 6.6271996,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.771247,
+      "value": 7.691246,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.84,
+      "value": 11.759999,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 3.3158,
+      "value": 4.0272,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -3888,12 +4028,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 41,
-      "effective": 44
+      "base": 42,
+      "effective": 45
     },
     "defense": {
-      "base": 219,
-      "effective": 266
+      "base": 222,
+      "effective": 269
     },
     "fire_resistance": {
       "base": 0,
@@ -3916,32 +4056,32 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 148,
-    "ranged_damage_min": 50.63143,
-    "ranged_damage_max": 77.03143,
+    "ranged_attack_power": 173,
+    "ranged_damage_min": 54.167145,
+    "ranged_damage_max": 80.56715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
     "spell_healing": 0,
     "melee_hit": {
-      "rating_bonus": 0.4,
-      "value": 0.4,
-      "rating_normalized": 4
+      "rating_bonus": 1,
+      "value": 1,
+      "rating_normalized": 10
     },
     "off_hand_hit": {
-      "rating_bonus": 0.4,
-      "value": 0.4,
-      "rating_normalized": 4
+      "rating_bonus": 1,
+      "value": 1,
+      "rating_normalized": 10
     },
     "ranged_hit": {
-      "rating_bonus": 0.4,
-      "value": 0.4,
-      "rating_normalized": 4
+      "rating_bonus": 1,
+      "value": 1,
+      "rating_normalized": 10
     },
     "spell_hit": {
-      "rating_bonus": 0.4,
-      "value": 0.4,
-      "rating_normalized": 4
+      "rating_bonus": 1,
+      "value": 1,
+      "rating_normalized": 10
     }
   }
 }
