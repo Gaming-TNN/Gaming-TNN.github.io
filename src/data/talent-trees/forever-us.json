@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T05:31:08.147Z",
+  "fetchedAt": "2026-12-17T05:45:59.448Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8941,8 +8941,7 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 230 to 258 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
+              ]
             },
             {
               "id": 105878,
@@ -8967,8 +8966,7 @@
                   "description": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
                   "spellId": 18073
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
+              ]
             },
             {
               "id": 105876,
@@ -8988,8 +8986,7 @@
                   "description": "Afflicts the target for 5 min, causing 15% of all damage done by the Warlock to other targets to also be dealt to the cursed target. Bane of Havoc is limited to 1 target, and only one Bane per Warlock can be active on any one target.",
                   "spellId": 1225228
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460695.jpg"
+              ]
             },
             {
               "id": 105877,
