@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T20:15:52.381Z",
+  "fetchedAt": "2026-12-17T20:30:58.042Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 45,
-    "experience": 29322,
+    "experience": 29712,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797534173000,
+    "last_login_timestamp": 1797539035000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -253,8 +253,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 70"
+          "value": 70,
+          "display_string": "Durability 70 / 70"
         }
       },
       {
@@ -557,8 +557,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -836,8 +836,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 134,
-          "display_string": "Durability 134 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1411,8 +1411,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1994,26 +1994,42 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/6365?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/868?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6365
+          "id": 868
         },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Recovery",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Enchant Weapon - Recovery",
+              "id": 273628
+            },
+            "enchantment_id": 8721,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
         },
         "quantity": 1,
-        "context": 14,
         "quality": {
-          "type": "COMMON",
-          "name": "Common"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "Strong Fishing Pole",
+        "name": "Ardent Custodian",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/6365?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/868?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 6365
+          "id": 868
         },
         "item_class": {
           "key": {
@@ -2024,44 +2040,65 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/20?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Fishing Pole",
-          "id": 20
+          "name": "Mace",
+          "id": 4
         },
         "inventory_type": {
-          "type": "TWOHWEAPON",
-          "name": "Two-Hand"
+          "type": "WEAPONMAINHAND",
+          "name": "Main Hand"
+        },
+        "binding": {
+          "type": "ON_EQUIP",
+          "name": "Binds when equipped"
         },
         "weapon": {
           "damage": {
-            "min_value": 13,
-            "max_value": 21,
-            "display_string": "13 - 21 Damage",
+            "min_value": 48,
+            "max_value": 90,
+            "display_string": "48 - 90 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 3000,
-            "display_string": "Speed 3.00"
+            "value": 2100,
+            "display_string": "Speed 2.10"
           },
           "dps": {
-            "value": 5.666666,
-            "display_string": "(5.7 damage per second)"
+            "value": 32.85714,
+            "display_string": "(32.9 damage per second)"
           }
         },
         "stats": [
           {
             "type": {
-              "type": "BONUS_STAT_FISHING_SKILL,",
-              "name": "Fishing Skill"
+              "type": "DEFENSE_SKILL_RATING",
+              "name": "Defense"
             },
             "value": 5,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+5 Fishing Skill",
+              "display_string": "+5 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "EXTRA_ARMOR",
+              "name": "Bonus Armor"
+            },
+            "value": 100,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+100 Bonus Armor",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -2072,34 +2109,187 @@
           }
         ],
         "sell_price": {
-          "value": 180,
+          "value": 21532,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "1",
-            "copper": "80"
+            "gold": "2",
+            "silver": "15",
+            "copper": "32"
           }
         },
         "requirements": {
           "level": {
-            "value": 5,
-            "display_string": "Requires Level 5"
-          },
-          "skill": {
-            "profession": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/profession/356?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Fishing",
-              "id": 356
+            "value": 38,
+            "display_string": "Requires Level 38"
+          }
+        },
+        "transmog": {
+          "item": {
+            "key": {
+              "href": "https://us.api.blizzard.com/data/wow/item/286650?namespace=static-1.60.1_70399-forever-us"
             },
-            "level": 10,
-            "display_string": "Requires Fishing (10)"
+            "name": "Pyromancer's Baton",
+            "id": 286650
+          },
+          "display_string": "Transmogrified to:\nPyromancer's Baton",
+          "item_modified_appearance_id": 317388
+        },
+        "durability": {
+          "value": 105,
+          "display_string": "Durability 105 / 105"
+        }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/7726?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 7726
+        },
+        "enchantments": [
+          {
+            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mithril Shield Spike",
+              "id": 7967
+            },
+            "enchantment_id": 463,
+            "enchantment_slot": {
+              "id": 0,
+              "type": "PERMANENT"
+            }
+          }
+        ],
+        "slot": {
+          "type": "OFF_HAND",
+          "name": "Off Hand"
+        },
+        "quantity": 1,
+        "context": 1,
+        "quality": {
+          "type": "RARE",
+          "name": "Rare"
+        },
+        "name": "Aegis of the Scarlet Commander",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/7726?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 7726
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/6?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Shield",
+          "id": 6
+        },
+        "inventory_type": {
+          "type": "SHIELD",
+          "name": "Off Hand"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "armor": {
+          "value": 1548,
+          "display": {
+            "display_string": "1,548 Armor",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "shield_block": {
+          "value": 3870,
+          "display": {
+            "display_string": "3,870 Block",
+            "color": {
+              "r": 255,
+              "g": 255,
+              "b": 255,
+              "a": 1
+            }
+          }
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "STRENGTH",
+              "name": "Strength"
+            },
+            "value": 7,
+            "display": {
+              "display_string": "+7 Strength",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "STAMINA",
+              "name": "Stamina"
+            },
+            "value": 8,
+            "display": {
+              "display_string": "+8 Stamina",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293539?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Scarlet Retribution",
+              "id": 1293539
+            },
+            "description": "Equip: Deals 13 to 15 Holy damage every time you block."
+          }
+        ],
+        "sell_price": {
+          "value": 11522,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "1",
+            "silver": "15",
+            "copper": "22"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 39,
+            "display_string": "Requires Level 39"
           }
         },
         "durability": {
-          "value": 25,
-          "display_string": "Durability 25 / 25"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2585,7 +2775,7 @@
                     "name": "Shield Slam",
                     "id": 23922
                   },
-                  "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
+                  "description": "Slam the target with your shield, causing 463 to 483 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
                   "cast_time": "Instant",
                   "power_cost": "17 Rage",
                   "range": "Melee Range",
@@ -3510,7 +3700,7 @@
         },
         "tiers": [
           {
-            "skill_points": 225,
+            "skill_points": 243,
             "max_skill_points": 300,
             "tier": {
               "name": "Fishing",
@@ -3706,8 +3896,9 @@
     ]
   },
   "itemIcons": {
+    "868": "https://render.worldofwarcraft.com/forever-us/icons/56/133488.jpg",
     "1678": "https://render.worldofwarcraft.com/forever-us/icons/56/132535.jpg",
-    "6365": "https://render.worldofwarcraft.com/forever-us/icons/56/132932.jpg",
+    "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9533": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
@@ -3724,7 +3915,7 @@
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 3679,
+    "health": 3799,
     "power": 100,
     "power_type": {
       "key": {
@@ -3740,7 +3931,7 @@
     },
     "strength": {
       "base": 87,
-      "effective": 134
+      "effective": 141
     },
     "agility": {
       "base": 58,
@@ -3752,11 +3943,11 @@
     },
     "stamina": {
       "base": 82,
-      "effective": 208
+      "effective": 216
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 5.0672,
+      "value": 8.7472,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3769,7 +3960,7 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "bonus_armor": 50,
+    "bonus_armor": 150,
     "lifesteal": {
       "rating_bonus": 0,
       "value": 0,
@@ -3784,15 +3975,15 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 387,
-    "main_hand_damage_min": 95.92858,
-    "main_hand_damage_max": 103.92858,
-    "main_hand_speed": 3,
-    "main_hand_dps": 33.30953,
-    "off_hand_damage_min": 28.142859,
-    "off_hand_damage_max": 28.142859,
+    "attack_power": 401,
+    "main_hand_damage_min": 118.96501,
+    "main_hand_damage_max": 165.16501,
+    "main_hand_speed": 2.1,
+    "main_hand_dps": 67.65,
+    "off_hand_damage_min": 0,
+    "off_hand_damage_max": 0,
     "off_hand_speed": 2,
-    "off_hand_dps": 14.071429,
+    "off_hand_dps": 0,
     "spell_power": 0,
     "spell_penetration": 0,
     "spell_crit": {
@@ -3803,22 +3994,22 @@
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
-      "base": 150,
-      "effective": 2699
+      "base": 250,
+      "effective": 4347
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4272003,
+      "value": 6.6271996,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.4912467,
+      "value": 7.691246,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.559999,
+      "value": 11.759999,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -3842,7 +4033,7 @@
     },
     "defense": {
       "base": 222,
-      "effective": 264
+      "effective": 269
     },
     "fire_resistance": {
       "base": 0,
@@ -3866,8 +4057,8 @@
     },
     "movement_speed": 100,
     "ranged_attack_power": 173,
-    "ranged_damage_min": 49.24286,
-    "ranged_damage_max": 73.24286,
+    "ranged_damage_min": 54.167145,
+    "ranged_damage_max": 80.56715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
