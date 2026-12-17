@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T22:16:15.999Z",
+  "fetchedAt": "2026-12-17T22:30:57.038Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 45,
-    "experience": 29712,
+    "experience": 31594,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797545200000,
+    "last_login_timestamp": 1797546243000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -557,8 +557,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -948,8 +948,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 38,
+          "display_string": "Durability 38 / 40"
         }
       },
       {
@@ -1159,8 +1159,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -1411,8 +1411,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -2135,8 +2135,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 103,
+          "display_string": "Durability 103 / 105"
         }
       },
       {
@@ -2288,8 +2288,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -3947,7 +3947,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 8.7472,
+      "value": 8.7872,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -3999,17 +3999,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.6271996,
+      "value": 6.6672006,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.691246,
+      "value": 7.731247,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.759999,
+      "value": 11.8,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -4032,8 +4032,8 @@
       "effective": 45
     },
     "defense": {
-      "base": 222,
-      "effective": 269
+      "base": 223,
+      "effective": 270
     },
     "fire_resistance": {
       "base": 0,
