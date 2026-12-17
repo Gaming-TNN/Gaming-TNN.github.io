@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T21:16:00.629Z",
+  "fetchedAt": "2026-12-17T21:31:02.803Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5831,7 +5831,8 @@
                   "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
                   "spellId": 16757
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg"
             },
             {
               "id": 105769,
@@ -5849,7 +5850,8 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
             },
             {
               "id": 105768,
@@ -5877,7 +5879,8 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
             },
             {
               "id": 105765,
@@ -11827,7 +11830,8 @@
                   "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
                   "spellId": 19239
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg"
             },
             {
               "id": 104987,
@@ -11855,7 +11859,8 @@
                   "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
                   "spellId": 19290
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 104986,
