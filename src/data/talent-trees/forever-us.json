@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T12:31:01.511Z",
+  "fetchedAt": "2026-12-17T12:46:25.114Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4063,8 +4063,7 @@
                   "description": "Gives you a 45% chance to add a Combo Point to your target after Dodging their attack or fully resisting one of their spells.",
                   "spellId": 13983
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 105761,
@@ -4092,8 +4091,7 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105760,
@@ -4131,8 +4129,7 @@
                   "description": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 20%.",
                   "spellId": 14057
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132366.jpg"
+              ]
             },
             {
               "id": 105745,
@@ -5757,7 +5754,8 @@
                   "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
                   "spellId": 11160
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105771,
@@ -5785,7 +5783,8 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
             },
             {
               "id": 105767,
@@ -5805,7 +5804,8 @@
                   "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
                   "spellId": 1312002
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135844.jpg"
             },
             {
               "id": 105770,
@@ -6994,8 +6994,7 @@
                   "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
                   "spellId": 14901
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg"
+              ]
             },
             {
               "id": 105852,
@@ -7023,8 +7022,7 @@
                   "description": "Increases the amount healed by your spells by 10%.",
                   "spellId": 14898
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136057.jpg"
+              ]
             },
             {
               "id": 105851,
@@ -7044,8 +7042,7 @@
                   "description": "Places a spell on the target that heals them for 395 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
                   "spellId": 401859
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135944.jpg"
+              ]
             }
           ]
         },
@@ -8760,7 +8757,8 @@
                   "description": "Reduces the Mana cost of your Destruction spells by 10%.",
                   "spellId": 17778
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135831.jpg"
             },
             {
               "id": 105886,
@@ -8798,7 +8796,8 @@
                   "description": "Increases the initial damage of your Immolate spell by 50% and your Conflagrate spell has a 100% chance to Daze the target, reducing the target's movement speed by 50% for 5 sec.",
                   "spellId": 18119
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
             },
             {
               "id": 105883,
@@ -8836,7 +8835,8 @@
                   "description": "Increases the critical strike damage bonus of your Destruction spells by 100%.",
                   "spellId": 17959
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
             },
             {
               "id": 105884,
@@ -10015,8 +10015,7 @@
                   "description": "Reduces the cooldown of your Intercept ability by 10 sec.",
                   "spellId": 20504
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105977,
@@ -10039,8 +10038,7 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
+              ]
             },
             {
               "id": 105928,
@@ -10068,8 +10066,7 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 105930,
@@ -11824,7 +11821,8 @@
                   "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
                   "spellId": 19239
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg"
             },
             {
               "id": 104987,
@@ -11852,7 +11850,8 @@
                   "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
                   "spellId": 19290
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 104986,
@@ -13061,8 +13060,7 @@
                   "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry.",
                   "spellId": 1223031
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237581.jpg"
+              ]
             },
             {
               "id": 104741,
@@ -13100,8 +13098,7 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
+              ]
             },
             {
               "id": 104740,
@@ -13121,8 +13118,7 @@
                   "description": "Increases your attack speed by 30% for 25 sec.",
                   "spellId": 425336
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
+              ]
             }
           ]
         },
