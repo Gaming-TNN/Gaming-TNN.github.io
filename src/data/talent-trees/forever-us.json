@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T02:01:09.893Z",
+  "fetchedAt": "2026-12-17T02:16:04.730Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -10945,8 +10945,7 @@
                   "description": "Command a hawk to dive-bomb your targeted enemy, dealing 44 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
                   "spellId": 1293241
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg"
+              ]
             },
             {
               "id": 104965,
