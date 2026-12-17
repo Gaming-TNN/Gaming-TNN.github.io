@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-17T01:45:50.195Z",
+  "fetchedAt": "2026-12-17T02:00:49.612Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 41,
-    "experience": 12577,
+    "experience": 21080,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797470552000,
+    "last_login_timestamp": 1797472778000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -234,8 +234,8 @@
           }
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 60"
+          "value": 24,
+          "display_string": "Durability 24 / 60"
         }
       },
       {
@@ -670,8 +670,8 @@
           }
         },
         "durability": {
-          "value": 49,
-          "display_string": "Durability 49 / 100"
+          "value": 48,
+          "display_string": "Durability 48 / 100"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 19,
-          "display_string": "Durability 19 / 65"
+          "value": 16,
+          "display_string": "Durability 16 / 65"
         }
       },
       {
@@ -1205,8 +1205,8 @@
           }
         },
         "durability": {
-          "value": 8,
-          "display_string": "Durability 8 / 30"
+          "value": 7,
+          "display_string": "Durability 7 / 30"
         }
       },
       {
@@ -2860,17 +2860,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4948,
+      "value": 6.5348,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.6,
+      "value": 4.64,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.6,
+      "value": 4.64,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2893,8 +2893,8 @@
       "effective": 75
     },
     "defense": {
-      "base": 195,
-      "effective": 195
+      "base": 196,
+      "effective": 196
     },
     "fire_resistance": {
       "base": 0,
