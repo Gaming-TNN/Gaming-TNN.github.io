@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T04:31:13.338Z",
+  "fetchedAt": "2026-12-18T04:46:02.704Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4969,8 +4969,7 @@
                   "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
                   "spellId": 11232
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
+              ]
             },
             {
               "id": 105799,
@@ -4998,8 +4997,7 @@
                   "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
                   "spellId": 15058
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136222.jpg"
+              ]
             },
             {
               "id": 105798,
@@ -5019,8 +5017,7 @@
                   "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
                   "spellId": 12042
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136048.jpg"
+              ]
             }
           ]
         },
@@ -10885,8 +10882,7 @@
                   "description": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
                   "spellId": 19572
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132179.jpg"
+              ]
             },
             {
               "id": 104967,
@@ -10926,8 +10922,7 @@
                   "description": "Increases the critical strike chance of your pets and hawks by 10%.",
                   "spellId": 19598
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134297.jpg"
+              ]
             },
             {
               "id": 104966,
@@ -10945,8 +10940,7 @@
                   "description": "Command a hawk to dive-bomb your targeted enemy, dealing 44 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
                   "spellId": 1293241
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg"
+              ]
             },
             {
               "id": 104965,
