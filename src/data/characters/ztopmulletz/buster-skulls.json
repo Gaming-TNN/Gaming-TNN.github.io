@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T21:30:55.054Z",
+  "fetchedAt": "2026-12-18T21:45:56.187Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 45,
-    "experience": 102693,
+    "experience": 103381,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797612305000,
+    "last_login_timestamp": 1797630241000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -3175,6 +3175,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54703?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Acolyte's Chain Shirt",
+                "id": 54703
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1635?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Runed Copper Bracers",
@@ -3392,6 +3399,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/12136?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Edge of Winter",
+                "id": 12136
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1799?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Heavy Weightstone",
@@ -3522,6 +3536,13 @@
                 },
                 "name": "Coarse Grinding Stone",
                 "id": 1861
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54704?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Crusader's Chain Shirt",
+                "id": 54704
               },
               {
                 "key": {
