@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T11:31:19.191Z",
+  "fetchedAt": "2026-12-18T11:46:17.555Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3782,7 +3782,8 @@
                   "description": "Increases the Energy cost reduction of your Poised ability by 10.",
                   "spellId": 1329265
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132296.jpg"
             },
             {
               "id": 105733,
@@ -3805,7 +3806,8 @@
                   "description": "Gives your Kick ability a 100% chance to Silence the target for 2 sec.",
                   "spellId": 13754
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 108100,
@@ -3823,7 +3825,8 @@
                   "description": "Reduces the Energy cost of your Eviscerate ability by 15.",
                   "spellId": 1310711
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg"
             },
             {
               "id": 105726,
@@ -5104,8 +5107,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -5143,8 +5145,7 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
+              ]
             },
             {
               "id": 105793,
@@ -5167,8 +5168,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -6735,7 +6735,8 @@
                   "description": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
                   "spellId": 18530
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135971.jpg"
             },
             {
               "id": 105862,
@@ -6753,7 +6754,8 @@
                   "description": "Causes an explosion of holy light around the caster, causing 45 to 50 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 102 to 111. These effects cause no threat.",
                   "spellId": 15237
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135922.jpg"
             },
             {
               "id": 105861,
@@ -6781,7 +6783,8 @@
                   "description": "After being struck by a melee or ranged critical hit, or suffering more than 30% of your maximum Health from a single attack, heal 25% of the damage taken over 6 sec. Refreshing this effect carries over any remaining healing.",
                   "spellId": 27811
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135877.jpg"
             },
             {
               "id": 105860,
@@ -8073,8 +8076,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -8102,8 +8104,7 @@
                   "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
                   "spellId": 18694
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105907,
@@ -8141,8 +8142,7 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
+              ]
             },
             {
               "id": 105906,
@@ -9749,7 +9749,8 @@
                   "description": "Increases your chance to hit with off-hand attacks by 10%.",
                   "spellId": 1323963
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236309.jpg"
             },
             {
               "id": 105935,
@@ -9767,7 +9768,8 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
             },
             {
               "id": 105934,
@@ -9797,7 +9799,8 @@
                   "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
                   "spellId": 16487
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
             },
             {
               "id": 105931,
@@ -11072,8 +11075,7 @@
                   "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
                   "spellId": 19574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg"
+              ]
             }
           ]
         },
@@ -11111,8 +11113,7 @@
                   "description": "Increases the range of your ranged weapons by 6 yards.",
                   "spellId": 19498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132327.jpg"
+              ]
             },
             {
               "id": 105012,
@@ -11150,8 +11151,7 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
+              ]
             },
             {
               "id": 105011,
@@ -12787,7 +12787,8 @@
                   "description": "Increases the damage done by your Lightning Shield orbs by 15%.",
                   "spellId": 16261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136051.jpg"
             },
             {
               "id": 104750,
@@ -12815,7 +12816,8 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
             },
             {
               "id": 104749,
@@ -12833,7 +12835,8 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
             },
             {
               "id": 104748,
