@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T03:46:03.342Z",
+  "fetchedAt": "2026-12-18T04:00:57.245Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 41,
-    "experience": 21080,
+    "experience": 27390,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797472778000,
+    "last_login_timestamp": 1797565591000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -234,8 +234,8 @@
           }
         },
         "durability": {
-          "value": 24,
-          "display_string": "Durability 24 / 60"
+          "value": 54,
+          "display_string": "Durability 54 / 60"
         }
       },
       {
@@ -485,8 +485,8 @@
           }
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 60"
+          "value": 54,
+          "display_string": "Durability 54 / 60"
         }
       },
       {
@@ -670,8 +670,8 @@
           }
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 100"
+          "value": 88,
+          "display_string": "Durability 88 / 100"
         }
       },
       {
@@ -813,8 +813,8 @@
           }
         },
         "durability": {
-          "value": 11,
-          "display_string": "Durability 11 / 35"
+          "value": 32,
+          "display_string": "Durability 32 / 35"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 65"
+          "value": 58,
+          "display_string": "Durability 58 / 65"
         }
       },
       {
@@ -1073,8 +1073,8 @@
           }
         },
         "durability": {
-          "value": 23,
-          "display_string": "Durability 23 / 50"
+          "value": 44,
+          "display_string": "Durability 44 / 50"
         }
       },
       {
@@ -1205,8 +1205,8 @@
           }
         },
         "durability": {
-          "value": 7,
-          "display_string": "Durability 7 / 30"
+          "value": 27,
+          "display_string": "Durability 27 / 30"
         }
       },
       {
@@ -1334,9 +1334,101 @@
           }
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 40"
+          "value": 36,
+          "display_string": "Durability 36 / 40"
         }
+      },
+      {
+        "item": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/270052?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 270052
+        },
+        "slot": {
+          "type": "FINGER_1",
+          "name": "Ring 1"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Swamp Ring",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/270052?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 270052
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "FINGER",
+          "name": "Finger"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "stats": [
+          {
+            "type": {
+              "type": "AGILITY",
+              "name": "Agility"
+            },
+            "value": 2,
+            "display": {
+              "display_string": "+2 Agility",
+              "color": {
+                "r": 255,
+                "g": 255,
+                "b": 255,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "ATTACK_POWER",
+              "name": "Attack Power"
+            },
+            "value": 14,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+14 Attack Power",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          }
+        ],
+        "sell_price": {
+          "value": 2144,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "21",
+            "copper": "44"
+          }
+        },
+        "is_subclass_hidden": true
       },
       {
         "item": {
@@ -1346,8 +1438,8 @@
           "id": 281673
         },
         "slot": {
-          "type": "FINGER_1",
-          "name": "Ring 1"
+          "type": "FINGER_2",
+          "name": "Ring 2"
         },
         "quantity": 1,
         "context": 11,
@@ -1425,122 +1517,6 @@
             "gold": "0",
             "silver": "14",
             "copper": "13"
-          }
-        },
-        "is_subclass_hidden": true
-      },
-      {
-        "item": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/11972?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11972
-        },
-        "slot": {
-          "type": "FINGER_2",
-          "name": "Ring 2"
-        },
-        "quantity": 1,
-        "context": 1,
-        "bonus_list": [
-          12752
-        ],
-        "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
-        },
-        "name": "Carnelian Loop of the Beast",
-        "media": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/11972?namespace=static-1.60.1_70399-forever-us"
-          },
-          "id": 11972
-        },
-        "item_class": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Armor",
-          "id": 4
-        },
-        "item_subclass": {
-          "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
-          },
-          "name": "Miscellaneous",
-          "id": 0
-        },
-        "inventory_type": {
-          "type": "FINGER",
-          "name": "Finger"
-        },
-        "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
-        },
-        "stats": [
-          {
-            "type": {
-              "type": "AGILITY",
-              "name": "Agility"
-            },
-            "value": 4,
-            "display": {
-              "display_string": "+4 Agility",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
-            },
-            "value": 3,
-            "display": {
-              "display_string": "+3 Strength",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "STAMINA",
-              "name": "Stamina"
-            },
-            "value": 7,
-            "display": {
-              "display_string": "+7 Stamina",
-              "color": {
-                "r": 255,
-                "g": 255,
-                "b": 255,
-                "a": 1
-              }
-            }
-          }
-        ],
-        "sell_price": {
-          "value": 4649,
-          "display_strings": {
-            "header": "Sell Price:",
-            "gold": "0",
-            "silver": "46",
-            "copper": "49"
-          }
-        },
-        "requirements": {
-          "level": {
-            "value": 35,
-            "display_string": "Requires Level 35"
           }
         },
         "is_subclass_hidden": true
@@ -1696,13 +1672,6 @@
               "id": 0,
               "type": "PERMANENT"
             }
-          },
-          {
-            "display_string": "Windfury 2",
-            "enchantment_id": 284,
-            "enchantment_slot": {
-              "id": 8
-            }
           }
         ],
         "slot": {
@@ -1812,8 +1781,8 @@
           }
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 100"
+          "value": 90,
+          "display_string": "Durability 90 / 100"
         }
       },
       {
@@ -2456,7 +2425,7 @@
         },
         "tiers": [
           {
-            "skill_points": 254,
+            "skill_points": 255,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2769,14 +2738,14 @@
     "9435": "https://render.worldofwarcraft.com/forever-us/icons/56/132945.jpg",
     "9886": "https://render.worldofwarcraft.com/forever-us/icons/56/132605.jpg",
     "9902": "https://render.worldofwarcraft.com/forever-us/icons/56/133139.jpg",
-    "11972": "https://render.worldofwarcraft.com/forever-us/icons/56/133344.jpg",
     "13084": "https://render.worldofwarcraft.com/forever-us/icons/56/133282.jpg",
     "252459": "https://render.worldofwarcraft.com/forever-us/icons/56/236918.jpg",
     "263412": "https://render.worldofwarcraft.com/forever-us/icons/56/134919.jpg",
+    "270052": "https://render.worldofwarcraft.com/forever-us/icons/56/133350.jpg",
     "281673": "https://render.worldofwarcraft.com/forever-us/icons/56/133368.jpg"
   },
   "statistics": {
-    "health": 1767,
+    "health": 1662,
     "power": 2379,
     "power_type": {
       "key": {
@@ -2792,11 +2761,11 @@
     },
     "strength": {
       "base": 64,
-      "effective": 190
+      "effective": 187
     },
     "agility": {
       "base": 36,
-      "effective": 74
+      "effective": 72
     },
     "intellect": {
       "base": 57,
@@ -2804,11 +2773,11 @@
     },
     "stamina": {
       "base": 67,
-      "effective": 97
+      "effective": 90
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 11.654799,
+      "value": 11.5543995,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2836,15 +2805,15 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 576,
-    "main_hand_damage_min": 226.65717,
-    "main_hand_damage_max": 274.65717,
+    "attack_power": 584,
+    "main_hand_damage_min": 228.48572,
+    "main_hand_damage_max": 276.48572,
     "main_hand_speed": 3.2,
-    "main_hand_dps": 78.33036,
-    "off_hand_damage_min": 41.64286,
-    "off_hand_damage_max": 41.64286,
+    "main_hand_dps": 78.90179,
+    "off_hand_damage_min": 42.214287,
+    "off_hand_damage_max": 42.214287,
     "off_hand_speed": 2,
-    "off_hand_dps": 20.82143,
+    "off_hand_dps": 21.107143,
     "spell_power": 33,
     "spell_penetration": 0,
     "spell_crit": {
@@ -2856,26 +2825,26 @@
     "mana_regen_combat": 13,
     "armor": {
       "base": 96,
-      "effective": 1386
+      "effective": 1382
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.5348,
+      "value": 6.4343996,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.64,
+      "value": 4.6800003,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.64,
+      "value": 4.6800003,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 5.8148003,
+      "value": 5.6744,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -2893,8 +2862,8 @@
       "effective": 75
     },
     "defense": {
-      "base": 196,
-      "effective": 196
+      "base": 197,
+      "effective": 197
     },
     "fire_resistance": {
       "base": 0,
@@ -2917,9 +2886,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 24,
-    "ranged_damage_min": 6.485715,
-    "ranged_damage_max": 6.485715,
+    "ranged_attack_power": 38,
+    "ranged_damage_min": 9.685715,
+    "ranged_damage_max": 9.685715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
