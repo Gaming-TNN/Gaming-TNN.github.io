@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T00:46:20.485Z",
+  "fetchedAt": "2026-12-18T01:00:59.042Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4622,8 +4622,7 @@
                   "description": "Increases your Armor by an amount equal to 75% of your Intellect.",
                   "spellId": 28574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135733.jpg"
+              ]
             },
             {
               "id": 105812,
@@ -5405,7 +5404,8 @@
                   "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
                   "spellId": 29074
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg"
             },
             {
               "id": 105784,
@@ -5435,7 +5435,8 @@
                   "description": "Increases the critical strike chance of your Fire spells by 6%.",
                   "spellId": 11115
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg"
             },
             {
               "id": 105783,
@@ -5453,7 +5454,8 @@
                   "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 199 to 230 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135903.jpg"
             },
             {
               "id": 105782,
@@ -8389,7 +8391,8 @@
                   "description": "Reduces the cooldown of your Soul Fire spell by 90%. When you cast Shadow Bolt or Searing Pain on an enemy below 35% health, they deal 6% increased damage, and for the next 10 sec your Soul Fire spell has its cast time reduced by 40% and costs no Soul Shards.",
                   "spellId": 440870
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135808.jpg"
             },
             {
               "id": 105895,
@@ -8409,7 +8412,8 @@
                   "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
                   "spellId": 18708
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg"
             },
             {
               "id": 105896,
@@ -8437,7 +8441,8 @@
                   "description": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
                   "spellId": 1293695
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg"
             },
             {
               "id": 105894,
@@ -10441,8 +10446,7 @@
                   "description": "Your Charge ability is now usable while in Defensive Stance.",
                   "spellId": 1310317
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4667427.jpg"
+              ]
             },
             {
               "id": 105963,
@@ -10465,8 +10469,7 @@
                   "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
                   "spellId": 12311
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132357.jpg"
+              ]
             },
             {
               "id": 105964,
@@ -10489,8 +10492,7 @@
                   "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
                   "spellId": 12312
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132362.jpg"
+              ]
             },
             {
               "id": 105965,
@@ -11447,7 +11449,8 @@
                   "description": "Increases the critical strike damage bonus on all ranged abilities by 30%.",
                   "spellId": 19485
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132271.jpg"
             },
             {
               "id": 104999,
@@ -11472,7 +11475,8 @@
                   "description": "Afflicting a target with Serpent Sting allows 50% of your Mana Regeneration to continue while casting for 15 sec, increased to 100% when Rapid Killing is consumed.",
                   "spellId": 1223987
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236201.jpg"
             },
             {
               "id": 105001,
@@ -11500,7 +11504,8 @@
                   "description": "Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 15%.",
                   "spellId": 19461
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132330.jpg"
             },
             {
               "id": 105000,
