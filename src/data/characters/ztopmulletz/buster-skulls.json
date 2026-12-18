@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-18T06:45:56.440Z",
+  "fetchedAt": "2026-12-18T07:01:03.788Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 45,
-    "experience": 31594,
+    "experience": 102693,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797554520000,
+    "last_login_timestamp": 1797577152000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -1873,6 +1873,76 @@
       {
         "item": {
           "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "slot": {
+          "type": "TRINKET_2",
+          "name": "Trinket 2"
+        },
+        "quantity": 1,
+        "context": 11,
+        "quality": {
+          "type": "UNCOMMON",
+          "name": "Uncommon"
+        },
+        "name": "Carrot on a Stick",
+        "media": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/media/item/11122?namespace=static-1.60.1_70399-forever-us"
+          },
+          "id": 11122
+        },
+        "item_class": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Armor",
+          "id": 4
+        },
+        "item_subclass": {
+          "key": {
+            "href": "https://us.api.blizzard.com/data/wow/item-class/4/item-subclass/0?namespace=static-1.60.1_70399-forever-us"
+          },
+          "name": "Miscellaneous",
+          "id": 0
+        },
+        "inventory_type": {
+          "type": "TRINKET",
+          "name": "Trinket"
+        },
+        "binding": {
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
+        },
+        "unique_equipped": "Unique-Equipped",
+        "spells": [
+          {
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/13587?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Mount Speed",
+              "id": 13587
+            },
+            "description": "Equip: Increases mount speed by 3%."
+          }
+        ],
+        "sell_price": {
+          "value": 9347,
+          "display_strings": {
+            "header": "Sell Price:",
+            "gold": "0",
+            "silver": "93",
+            "copper": "47"
+          }
+        },
+        "is_subclass_hidden": true
+      },
+      {
+        "item": {
+          "key": {
             "href": "https://us.api.blizzard.com/data/wow/item/279884?namespace=static-1.60.1_70399-forever-us"
           },
           "id": 279884
@@ -2956,7 +3026,7 @@
         },
         "tiers": [
           {
-            "skill_points": 225,
+            "skill_points": 226,
             "max_skill_points": 300,
             "tier": {
               "name": "Blacksmithing",
@@ -3692,6 +3762,13 @@
                 },
                 "name": "Roasted Boar Meat",
                 "id": 1537
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10245?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Filet of Redgill",
+                "id": 10245
               }
             ]
           }
@@ -3707,7 +3784,7 @@
         },
         "tiers": [
           {
-            "skill_points": 266,
+            "skill_points": 280,
             "max_skill_points": 300,
             "tier": {
               "name": "Fishing",
@@ -3909,6 +3986,7 @@
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9533": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+    "11122": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
     "20640": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
     "270334": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
     "274292": "https://render.worldofwarcraft.com/forever-us/icons/56/135646.jpg",
@@ -3954,7 +4032,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 8.7872,
+      "value": 8.8672,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -4006,22 +4084,22 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.6672006,
+      "value": 6.7072005,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.731247,
+      "value": 7.771247,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.8,
+      "value": 11.84,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.0272,
+      "value": 4.0672,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -4039,8 +4117,8 @@
       "effective": 45
     },
     "defense": {
-      "base": 223,
-      "effective": 270
+      "base": 224,
+      "effective": 271
     },
     "fire_resistance": {
       "base": 0,
