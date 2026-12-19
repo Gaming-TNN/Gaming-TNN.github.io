@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T16:01:14.107Z",
+  "fetchedAt": "2026-12-19T16:16:03.131Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4318,8 +4318,7 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
+              ]
             },
             {
               "id": 105753,
@@ -4342,8 +4341,7 @@
                   "description": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
                   "spellId": 13981
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg"
+              ]
             },
             {
               "id": 105754,
@@ -4361,8 +4359,7 @@
                   "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point.",
                   "spellId": 14278
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136136.jpg"
+              ]
             },
             {
               "id": 110867,
@@ -10199,8 +10196,7 @@
                   "description": "Reduces the duration of Stun and Fear effects inflicted on you by 15%.",
                   "spellId": 12962
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135995.jpg"
+              ]
             },
             {
               "id": 105975,
