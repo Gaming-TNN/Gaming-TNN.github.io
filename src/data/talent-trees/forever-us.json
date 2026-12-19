@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T09:01:14.086Z",
+  "fetchedAt": "2026-12-19T09:16:01.292Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3627,8 +3627,7 @@
                   "description": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
                   "spellId": 1224716
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105738,
@@ -3658,8 +3657,7 @@
                   "description": "Increases your Parry chance by 6%.",
                   "spellId": 13713
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
+              ]
             },
             {
               "id": 105737,
@@ -3689,8 +3687,7 @@
                   "description": "Improves your chance to hit by 3%.",
                   "spellId": 13705
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg"
+              ]
             },
             {
               "id": 105732,
@@ -6530,8 +6527,7 @@
                   "description": "Your non-periodic critical heals create a protective shield on the target, absorbing 15% of the amount healed. Shields up to 1,200 damage and lasts 12 sec.",
                   "spellId": 431622
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237539.jpg"
+              ]
             },
             {
               "id": 105836,
@@ -6551,8 +6547,7 @@
                   "description": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135939.jpg"
+              ]
             }
           ]
         },
@@ -6590,8 +6585,7 @@
                   "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 14913
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg"
+              ]
             },
             {
               "id": 105866,
@@ -9539,8 +9533,7 @@
                   "description": "Gives your Hamstring ability a 15% chance to immobilize the target for 5 sec.",
                   "spellId": 12289
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132316.jpg"
+              ]
             },
             {
               "id": 105941,
@@ -9560,8 +9553,7 @@
                   "description": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
                   "spellId": 12294
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132355.jpg"
+              ]
             }
           ]
         },
@@ -9609,8 +9601,7 @@
                   "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
                   "spellId": 12321
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136075.jpg"
+              ]
             },
             {
               "id": 105939,
