@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T21:31:04.234Z",
+  "fetchedAt": "2026-12-19T21:46:02.703Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5107,8 +5107,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -5146,8 +5145,7 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
+              ]
             },
             {
               "id": 105793,
@@ -5170,8 +5168,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -10993,8 +10990,7 @@
                   "description": "Command your pet to Stun the target for 3 sec on its next successful attack, which also gains 100% increased critical strike chance. Generates high threat.",
                   "spellId": 19577
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132111.jpg"
+              ]
             },
             {
               "id": 104963,
@@ -11017,8 +11013,7 @@
                   "description": "Increases the Focus regeneration of your pets by 20% and allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 19590
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136006.jpg"
+              ]
             },
             {
               "id": 104962,
