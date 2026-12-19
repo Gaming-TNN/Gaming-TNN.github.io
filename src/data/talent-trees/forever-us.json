@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-19T11:01:04.164Z",
+  "fetchedAt": "2026-12-19T11:16:15.749Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -7047,7 +7047,8 @@
                   "description": "Places a spell on the target that heals them for 395 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
                   "spellId": 401859
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135944.jpg"
             }
           ]
         },
@@ -7095,7 +7096,8 @@
                   "description": "Improves your chance to hit with Shadow spells by 5%.",
                   "spellId": 15260
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
             },
             {
               "id": 105832,
@@ -7135,7 +7137,8 @@
                   "description": "Gives your Shadow damage spells a 10% chance to stun the target for 3 sec.",
                   "spellId": 15326
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136160.jpg"
             },
             {
               "id": 105833,
@@ -10071,7 +10074,8 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
             },
             {
               "id": 105930,
@@ -13065,7 +13069,8 @@
                   "description": "When you Stormstrike, you have a 100% chance to gain 50% mana regeneration while casting spells for 15 sec, and Stormstrike's cooldown has a 100% chance to reset each time you Dodge or Parry.",
                   "spellId": 1223031
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237581.jpg"
             },
             {
               "id": 104741,
@@ -13103,7 +13108,8 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
             },
             {
               "id": 104740,
@@ -13123,7 +13129,8 @@
                   "description": "Increases your attack speed by 30% for 25 sec.",
                   "spellId": 425336
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
             }
           ]
         },
