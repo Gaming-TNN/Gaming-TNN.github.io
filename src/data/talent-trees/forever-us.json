@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T08:16:05.253Z",
+  "fetchedAt": "2026-12-20T08:31:16.672Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3559,7 +3559,8 @@
                   "description": "Reduces the Energy cost of your Sinister Strike and Hemorrhage abilities by 5.",
                   "spellId": 13732
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136189.jpg"
             },
             {
               "id": 113398,
@@ -3597,7 +3598,8 @@
                   "description": "Increases your Dodge chance by 5%.",
                   "spellId": 13712
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg"
             },
             {
               "id": 105719,
@@ -3625,7 +3627,8 @@
                   "description": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
                   "spellId": 1224716
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
             },
             {
               "id": 105738,
@@ -5016,8 +5019,7 @@
                   "description": "For the next 15 sec, your spells deal 30% more damage while costing 30% more mana to cast.",
                   "spellId": 12042
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136048.jpg"
+              ]
             }
           ]
         },
@@ -5065,8 +5067,7 @@
                   "description": "Increases the critical strike chance of your Fire Blast, Ice Lance, Arcane Blast, and Scorch spells by 10%.",
                   "spellId": 18459
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135813.jpg"
+              ]
             },
             {
               "id": 105795,
@@ -5104,8 +5105,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -6457,7 +6457,8 @@
                   "description": "Launches a volley of holy light at the target, causing 81 Holy damage to an enemy, or 358 healing to an ally, instantly and every 1 sec for 2 sec.",
                   "spellId": 402174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237545.jpg"
             },
             {
               "id": 105835,
@@ -6497,7 +6498,8 @@
                   "description": "Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain 10% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by 5 sec.",
                   "spellId": 425280
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135923.jpg"
             },
             {
               "id": 105840,
@@ -6525,7 +6527,8 @@
                   "description": "Your non-periodic critical heals create a protective shield on the target, absorbing 15% of the amount healed. Shields up to 1,200 damage and lasts 12 sec.",
                   "spellId": 431622
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237539.jpg"
             },
             {
               "id": 105836,
@@ -8018,8 +8021,7 @@
                   "description": "Increases the damage dealt or life drained by your Shadow spells by 10%.",
                   "spellId": 18271
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136195.jpg"
+              ]
             },
             {
               "id": 105909,
@@ -8039,8 +8041,7 @@
                   "description": "Tears the target apart from within for 6 sec, inflicting 124 Shadow damage every 1 sec. While channeling, your Siphon Life, Corruption, and Bane of Agony effects on the target deal their periodic damage 100% faster.",
                   "spellId": 1316697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/460687.jpg"
+              ]
             }
           ]
         },
@@ -8073,8 +8074,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -9480,7 +9480,8 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
                   "spellId": 1290261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1085608.jpg"
             },
             {
               "id": 110858,
@@ -9503,7 +9504,8 @@
                   "description": "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing.",
                   "spellId": 12862
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
             },
             {
               "id": 105942,
@@ -9531,7 +9533,8 @@
                   "description": "Gives your Hamstring ability a 15% chance to immobilize the target for 5 sec.",
                   "spellId": 12289
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132316.jpg"
             },
             {
               "id": 105941,
@@ -11008,8 +11011,7 @@
                   "description": "Increases the Focus regeneration of your pets by 20% and allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 19590
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136006.jpg"
+              ]
             },
             {
               "id": 104962,
@@ -11049,8 +11051,7 @@
                   "description": "Gives your pet a 100% chance to gain a 30% attack speed increase for 8 sec after dealing a critical strike.",
                   "spellId": 19621
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134296.jpg"
+              ]
             },
             {
               "id": 104961,
@@ -11072,8 +11073,7 @@
                   "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
                   "spellId": 19574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg"
+              ]
             }
           ]
         },
@@ -12529,7 +12529,8 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
                   "spellId": 408438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg"
             },
             {
               "id": 104766,
@@ -12569,7 +12570,8 @@
                   "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
                   "spellId": 16089
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
             },
             {
               "id": 104758,
@@ -12589,7 +12591,8 @@
                   "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
                   "spellId": 16166
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136111.jpg"
             }
           ]
         },
