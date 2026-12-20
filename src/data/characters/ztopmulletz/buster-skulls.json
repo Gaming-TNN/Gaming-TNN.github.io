@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T18:00:56.426Z",
+  "fetchedAt": "2026-12-20T18:15:54.391Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797747236000,
+    "last_login_timestamp": 1797790139000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
