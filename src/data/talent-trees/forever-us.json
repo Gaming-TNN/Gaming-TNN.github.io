@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T14:01:14.379Z",
+  "fetchedAt": "2026-12-20T14:17:02.595Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3880,8 +3880,7 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 113635,
@@ -3904,8 +3903,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -9755,8 +9753,7 @@
                   "description": "Increases your chance to hit with off-hand attacks by 10%.",
                   "spellId": 1323963
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236309.jpg"
+              ]
             },
             {
               "id": 105935,
