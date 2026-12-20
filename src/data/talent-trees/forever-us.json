@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:55:03.193Z",
+  "fetchedAt": "2026-12-20T16:01:03.505Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3880,7 +3880,8 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
             },
             {
               "id": 113635,
@@ -3903,7 +3904,8 @@
                   "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
             },
             {
               "id": 105728,
@@ -3923,7 +3925,8 @@
                   "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
                   "spellId": 13877
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132350.jpg"
             },
             {
               "id": 105727,
@@ -8653,8 +8656,7 @@
                   "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by 20% for 12 sec.",
                   "spellId": 17793
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136197.jpg"
+              ]
             },
             {
               "id": 105888,
@@ -8692,8 +8694,7 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 105885,
@@ -8731,8 +8732,7 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
+              ]
             },
             {
               "id": 105887,
@@ -9771,7 +9771,8 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
             },
             {
               "id": 105934,
@@ -9801,7 +9802,8 @@
                   "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
                   "spellId": 16487
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
             },
             {
               "id": 105931,
@@ -9839,7 +9841,8 @@
                   "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg"
             },
             {
               "id": 105933,
@@ -11732,8 +11735,7 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 104992,
@@ -11771,8 +11773,7 @@
                   "description": "Increases your total Health by 10%.",
                   "spellId": 19255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 104990,
@@ -12819,7 +12820,8 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
             },
             {
               "id": 104749,
@@ -12837,7 +12839,8 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
             },
             {
               "id": 104748,
@@ -12865,7 +12868,8 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 104746,
