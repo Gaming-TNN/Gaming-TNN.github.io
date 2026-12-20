@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T15:46:15.047Z",
+  "fetchedAt": "2026-12-20T15:55:03.193Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3880,8 +3880,7 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 113635,
@@ -3904,8 +3903,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -3925,8 +3923,7 @@
                   "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
                   "spellId": 13877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132350.jpg"
+              ]
             },
             {
               "id": 105727,
@@ -4453,7 +4450,8 @@
                   "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
                   "spellId": 16511
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
             },
             {
               "id": 105750,
@@ -4491,7 +4489,8 @@
                   "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135342.jpg"
             },
             {
               "id": 110866,
@@ -4511,7 +4510,8 @@
                   "description": "Finishing move that marks the target, storing a portion of the damage dealt by your attacks per Combo Point. Garrote and Rupture damage is stored at twice the rate. After 6 sec, the stored damage is dealt, up to a maximum increased by Attack Power and Critical Strike chance:\r\n   1 point  : 12% stored, 323 damage cap\r\n   2 points: 24% stored, 540 damage cap\r\n   3 points: 36% stored, 757 damage cap\r\n   4 points: 48% stored, 974 damage cap\r\n   5 points: 60% stored, 1,190 damage cap",
                   "spellId": 1316709
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132094.jpg"
             }
           ]
         }
@@ -7441,7 +7441,8 @@
                   "description": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
                   "spellId": 15487
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg"
             },
             {
               "id": 105819,
@@ -7464,7 +7465,8 @@
                   "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
                   "spellId": 1309950
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg"
             },
             {
               "id": 110854,
@@ -7487,7 +7489,8 @@
                   "description": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
                   "spellId": 1310076
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136149.jpg"
             },
             {
               "id": 105818,
@@ -9768,8 +9771,7 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
+              ]
             },
             {
               "id": 105934,
@@ -9799,8 +9801,7 @@
                   "description": "Regenerates 3% of your total Health over 6 sec after being the victim of a critical strike or suffering more than 20% of your maximum Health from a single attack.",
                   "spellId": 16487
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105931,
@@ -9838,8 +9839,7 @@
                   "description": "Gives you a 30% chance to deal 10% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 25% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
                   "spellId": 12317
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136224.jpg"
+              ]
             },
             {
               "id": 105933,
@@ -10441,7 +10441,8 @@
                   "description": "Your Charge ability is now usable while in Defensive Stance.",
                   "spellId": 1310317
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4667427.jpg"
             },
             {
               "id": 105963,
@@ -10464,7 +10465,8 @@
                   "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
                   "spellId": 12311
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132357.jpg"
             },
             {
               "id": 105964,
@@ -10487,7 +10489,8 @@
                   "description": "Reduces the cooldown of your Shield Wall ability by 11.0 min.",
                   "spellId": 12312
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132362.jpg"
             },
             {
               "id": 105965,
@@ -12816,8 +12819,7 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
+              ]
             },
             {
               "id": 104749,
@@ -12835,8 +12837,7 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
+              ]
             },
             {
               "id": 104748,
@@ -12864,8 +12865,7 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 104746,
@@ -13534,7 +13534,8 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
             },
             {
               "id": 104726,
@@ -13552,7 +13553,8 @@
                   "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
                   "spellId": 16188
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
             },
             {
               "id": 104725,
@@ -13590,7 +13592,8 @@
                   "description": "Increases the effectiveness of your healing spells by 10% and reduces the cast time of Healing Wave and Chain Heal by 0.5 sec.",
                   "spellId": 16178
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135865.jpg"
             },
             {
               "id": 104724,
