@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-20T05:45:56.221Z",
+  "fetchedAt": "2026-12-20T06:00:58.318Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 46,
-    "experience": 80581,
+    "experience": 112231,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797726655000,
+    "last_login_timestamp": 1797745705000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -262,8 +262,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 70,
-          "display_string": "Durability 70 / 70"
+          "value": 48,
+          "display_string": "Durability 48 / 70"
         }
       },
       {
@@ -566,8 +566,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 59,
+          "display_string": "Durability 59 / 80"
         }
       },
       {
@@ -845,8 +845,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 135,
-          "display_string": "Durability 135 / 135"
+          "value": 111,
+          "display_string": "Durability 111 / 135"
         }
       },
       {
@@ -957,8 +957,8 @@
           }
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 32,
+          "display_string": "Durability 32 / 40"
         }
       },
       {
@@ -1168,8 +1168,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 81,
+          "display_string": "Durability 81 / 100"
         }
       },
       {
@@ -1296,8 +1296,8 @@
           }
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 60"
+          "value": 45,
+          "display_string": "Durability 45 / 60"
         }
       },
       {
@@ -1420,8 +1420,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 40"
+          "value": 28,
+          "display_string": "Durability 28 / 40"
         }
       },
       {
@@ -1615,8 +1615,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 40,
+          "display_string": "Durability 40 / 45"
         }
       },
       {
@@ -1952,26 +1952,26 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/279884?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10776?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279884
+          "id": 10776
         },
         "slot": {
           "type": "BACK",
           "name": "Back"
         },
         "quantity": 1,
-        "context": 11,
+        "context": 1,
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "South Seas Shroud",
+        "name": "Silky Spider Cape",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/279884?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10776?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 279884
+          "id": 10776
         },
         "item_class": {
           "key": {
@@ -1996,9 +1996,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 28,
+          "value": 30,
           "display": {
-            "display_string": "28 Armor",
+            "display_string": "30 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -2013,9 +2013,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 7,
+            "value": 10,
             "display": {
-              "display_string": "+7 Stamina",
+              "display_string": "+10 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -2023,49 +2023,33 @@
                 "a": 1
               }
             }
-          },
+          }
+        ],
+        "spells": [
           {
-            "type": {
-              "type": "DEFENSE_SKILL_RATING",
-              "name": "Defense"
+            "spell": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/spell/1293819?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Reduce Mechanic Duration - Snare/Root 07",
+              "id": 1293819
             },
-            "value": 3,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+3 Defense",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          },
-          {
-            "type": {
-              "type": "SPIRIT",
-              "name": "Spirit"
-            },
-            "value": 3,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+3 Spirit",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
+            "description": "Equip: Reduces the duration of all movement impairing effects on you by 7%."
           }
         ],
         "sell_price": {
-          "value": 4043,
+          "value": 4630,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "40",
-            "copper": "43"
+            "silver": "46",
+            "copper": "30"
+          }
+        },
+        "requirements": {
+          "level": {
+            "value": 37,
+            "display_string": "Requires Level 37"
           }
         },
         "is_subclass_hidden": true
@@ -2214,8 +2198,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 105,
-          "display_string": "Durability 105 / 105"
+          "value": 90,
+          "display_string": "Durability 90 / 105"
         }
       },
       {
@@ -2367,8 +2351,8 @@
           }
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 85,
+          "display_string": "Durability 85 / 100"
         }
       },
       {
@@ -3038,6 +3022,13 @@
                 },
                 "name": "Dazzling Mithril Rapier",
                 "id": 5347
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54760?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warder's Boots",
+                "id": 54760
               },
               {
                 "key": {
@@ -4076,6 +4067,7 @@
     "8159": "https://render.worldofwarcraft.com/forever-us/icons/56/132511.jpg",
     "9533": "https://render.worldofwarcraft.com/forever-us/icons/56/133345.jpg",
     "10711": "https://render.worldofwarcraft.com/forever-us/icons/56/133289.jpg",
+    "10776": "https://render.worldofwarcraft.com/forever-us/icons/56/133769.jpg",
     "11122": "https://render.worldofwarcraft.com/forever-us/icons/56/134010.jpg",
     "14944": "https://render.worldofwarcraft.com/forever-us/icons/56/132517.jpg",
     "270334": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
@@ -4083,14 +4075,13 @@
     "274642": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
     "274643": "https://render.worldofwarcraft.com/forever-us/icons/56/135422.jpg",
     "275005": "https://render.worldofwarcraft.com/forever-us/icons/56/132736.jpg",
-    "279884": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "280766": "https://render.worldofwarcraft.com/forever-us/icons/56/133633.jpg",
     "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
     "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 3886,
+    "health": 3931,
     "power": 100,
     "power_type": {
       "key": {
@@ -4118,7 +4109,7 @@
     },
     "stamina": {
       "base": 84,
-      "effective": 219
+      "effective": 222
     },
     "melee_crit": {
       "rating_bonus": 0,
@@ -4170,21 +4161,21 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 250,
-      "effective": 4349
+      "effective": 4351
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.7091002,
+      "value": 6.6291,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.771247,
+      "value": 7.691246,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.84,
+      "value": 11.759999,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -4204,11 +4195,11 @@
     },
     "spirit": {
       "base": 42,
-      "effective": 45
+      "effective": 42
     },
     "defense": {
-      "base": 229,
-      "effective": 276
+      "base": 230,
+      "effective": 274
     },
     "fire_resistance": {
       "base": 0,
