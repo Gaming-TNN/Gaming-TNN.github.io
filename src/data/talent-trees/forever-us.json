@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:46:14.058Z",
+  "fetchedAt": "2026-12-21T07:01:15.351Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4361,7 +4361,8 @@
                   "description": "A strike that deals 125% (180% if a Dagger is equipped in your Main Hand) weapon damage, increases your chance to dodge by 15% for 7 sec, and causes your next Ambush or Garrote cast within 7 sec to not require Stealth.  Awards 1 combo point.",
                   "spellId": 14278
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136136.jpg"
             },
             {
               "id": 110867,
@@ -4386,7 +4387,8 @@
                   "description": "Increases the maximum number of targets you may have Sapped by 1, and increases your movement speed by 30% for 3 sec after Sapping a target.",
                   "spellId": 1310728
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/458797.jpg"
             },
             {
               "id": 105747,
@@ -4409,7 +4411,8 @@
                   "description": "Increases your Stealth detection as if you were 3 levels higher and reduces your chance to be hit by spells and ranged attacks by 4%.",
                   "spellId": 30894
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132089.jpg"
             },
             {
               "id": 105746,
@@ -7333,7 +7336,8 @@
                   "description": "Each instance of damage of Mind Flay deals 35% more damage than its previous instance of damage.",
                   "spellId": 1225139
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136213.jpg"
             },
             {
               "id": 105823,
@@ -7371,7 +7375,8 @@
                   "description": "Your Mind Blast and fully channeled Mind Flay causes Dark Inspiration, increasing yours and your party's Spirit by 15% for 10 sec.",
                   "spellId": 1326159
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/463284.jpg"
             },
             {
               "id": 105820,
@@ -7391,7 +7396,8 @@
                   "description": "Afflicts your target with Shadow energy that causes all party members to be healed for 10% of any Shadow spell damage you deal for 30 sec. You receive 100% increased healing on yourself from this effect.",
                   "spellId": 15286
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
             },
             {
               "id": 105821,
@@ -10335,7 +10341,8 @@
                   "description": "Grants you a 100% chance to generate 5 Rage when you Dodge or Parry while a shield is equipped.",
                   "spellId": 1310316
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132359.jpg"
             },
             {
               "id": 105967,
@@ -10363,7 +10370,8 @@
                   "description": "Reduces the cooldown of your Disarm ability by 20 secs.",
                   "spellId": 12313
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132343.jpg"
             },
             {
               "id": 110856,
@@ -10391,7 +10399,8 @@
                   "description": "Increases all threat generated in Defensive stance by an additional 20% while a shield is equipped.",
                   "spellId": 12792
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132347.jpg"
             },
             {
               "id": 105968,
@@ -13406,7 +13415,8 @@
                   "description": "The caster is surrounded by 3 globes of water. When a spell, melee, or ranged attack hits the caster or when one of the caster's spells gets a critical result, 2% of maximum mana is restored to the caster, expending one water globe. Only one globe will activate every few seconds.  Lasts 10 min.\r\n\r\nOnly one Elemental Shield can be active on the Shaman at any one time.",
                   "spellId": 408510
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132315.jpg"
             },
             {
               "id": 104738,
@@ -13444,7 +13454,8 @@
                   "description": "Increases the critical effect chance of your healing spells by 5%.",
                   "spellId": 16194
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
             },
             {
               "id": 104730,
@@ -13482,7 +13493,8 @@
                   "description": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%.",
                   "spellId": 16187
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136053.jpg"
             },
             {
               "id": 104728,
