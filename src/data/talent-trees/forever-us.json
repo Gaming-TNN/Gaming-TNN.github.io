@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T05:47:12.624Z",
+  "fetchedAt": "2026-12-21T06:01:03.357Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -9347,8 +9347,7 @@
                   "description": "A brutal attack that generates 15 Rage and deals 75% weapon damage. Deals an additional 75% weapon damage against Giants, Dragonkin, mounted targets, and targets with an active Physical damage Absorb effect. Mounted targets are dismounted.",
                   "spellId": 1310222
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135124.jpg"
+              ]
             },
             {
               "id": 105948,
@@ -9376,8 +9375,7 @@
                   "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
                   "spellId": 12163
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg"
+              ]
             },
             {
               "id": 105947,
@@ -12388,8 +12386,7 @@
                   "description": "Reduces damage taken from Fire, Frost, and Nature effects by 10%.",
                   "spellId": 28996
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136094.jpg"
+              ]
             },
             {
               "id": 104764,
@@ -12412,8 +12409,7 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
+              ]
             },
             {
               "id": 104763,
