@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T06:30:55.062Z",
+  "fetchedAt": "2026-12-21T06:46:07.021Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 46,
-    "experience": 112231,
+    "level": 47,
+    "experience": 10347,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797790139000,
+    "last_login_timestamp": 1797835191000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -262,8 +262,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 70"
+          "value": 45,
+          "display_string": "Durability 45 / 70"
         }
       },
       {
@@ -566,8 +566,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 80"
+          "value": 52,
+          "display_string": "Durability 52 / 80"
         }
       },
       {
@@ -845,8 +845,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 111,
-          "display_string": "Durability 111 / 135"
+          "value": 108,
+          "display_string": "Durability 108 / 135"
         }
       },
       {
@@ -957,8 +957,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 40"
+          "value": 31,
+          "display_string": "Durability 31 / 40"
         }
       },
       {
@@ -1168,8 +1168,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 81,
-          "display_string": "Durability 81 / 100"
+          "value": 76,
+          "display_string": "Durability 76 / 100"
         }
       },
       {
@@ -1296,8 +1296,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 60"
+          "value": 44,
+          "display_string": "Durability 44 / 60"
         }
       },
       {
@@ -1615,8 +1615,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 45"
+          "value": 39,
+          "display_string": "Durability 39 / 45"
         }
       },
       {
@@ -2198,8 +2198,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 105"
+          "value": 84,
+          "display_string": "Durability 84 / 105"
         }
       },
       {
@@ -2351,8 +2351,8 @@
           }
         },
         "durability": {
-          "value": 85,
-          "display_string": "Durability 85 / 100"
+          "value": 82,
+          "display_string": "Durability 82 / 100"
         }
       },
       {
@@ -2471,8 +2471,8 @@
           }
         },
         "durability": {
-          "value": 240,
-          "display_string": "Durability 240 / 240"
+          "value": 238,
+          "display_string": "Durability 238 / 240"
         }
       }
     ],
@@ -2591,6 +2591,22 @@
             "talents": [
               {
                 "talent": {
+                  "name": "Booming Voice",
+                  "id": 135469
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Booming Voice",
+                    "id": 12321
+                  },
+                  "description": "Increases the area of effect of your Shouts by 10% and reduces the Rage cost by of your Shouts and Howls by 5%.",
+                  "cast_time": "Passive",
+                  "power_cost": null
+                },
+                "talent_rank": 1
+              },
+              {
+                "talent": {
                   "name": "Cruelty",
                   "id": 135470
                 },
@@ -2607,7 +2623,7 @@
               }
             ],
             "specialization_name": "Fury",
-            "spent_points": 5
+            "spent_points": 6
           },
           {
             "specialization": {
@@ -4081,7 +4097,7 @@
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 3931,
+    "health": 4000,
     "power": 100,
     "power_type": {
       "key": {
@@ -4096,24 +4112,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 89,
-      "effective": 145
+      "base": 91,
+      "effective": 147
     },
     "agility": {
-      "base": 59,
-      "effective": 73
+      "base": 61,
+      "effective": 75
     },
     "intellect": {
       "base": 25,
       "effective": 25
     },
     "stamina": {
-      "base": 84,
-      "effective": 222
+      "base": 85,
+      "effective": 223
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 9.869101,
+      "value": 9.747499,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -4141,11 +4157,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 420,
-    "main_hand_damage_min": 122.10001,
-    "main_hand_damage_max": 168.3,
+    "attack_power": 427,
+    "main_hand_damage_min": 123.255005,
+    "main_hand_damage_max": 169.455,
     "main_hand_speed": 2.1,
-    "main_hand_dps": 69.14287,
+    "main_hand_dps": 69.69286,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -4161,26 +4177,26 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 250,
-      "effective": 4351
+      "effective": 4355
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.6291,
+      "value": 6.4275002,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.691246,
+      "value": 7.4912467,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.759999,
+      "value": 11.559999,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.1491003,
+      "value": 3.9475002,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -4194,8 +4210,8 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 42,
-      "effective": 42
+      "base": 43,
+      "effective": 43
     },
     "defense": {
       "base": 230,
@@ -4222,9 +4238,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 184,
-    "ranged_damage_min": 72.91429,
-    "ranged_damage_max": 112.5143,
+    "ranged_attack_power": 189,
+    "ranged_damage_min": 73.700005,
+    "ranged_damage_max": 113.3,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
