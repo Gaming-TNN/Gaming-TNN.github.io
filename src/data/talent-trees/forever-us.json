@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-21T11:46:17.222Z",
+  "fetchedAt": "2026-12-21T12:01:23.343Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3627,7 +3627,8 @@
                   "description": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
                   "spellId": 1224716
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
             },
             {
               "id": 105738,
@@ -3657,7 +3658,8 @@
                   "description": "Increases your Parry chance by 6%.",
                   "spellId": 13713
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
             },
             {
               "id": 105737,
@@ -3687,7 +3689,8 @@
                   "description": "Improves your chance to hit by 3%.",
                   "spellId": 13705
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg"
             },
             {
               "id": 105732,
@@ -6527,7 +6530,8 @@
                   "description": "Your non-periodic critical heals create a protective shield on the target, absorbing 15% of the amount healed. Shields up to 1,200 damage and lasts 12 sec.",
                   "spellId": 431622
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237539.jpg"
             },
             {
               "id": 105836,
@@ -6547,7 +6551,8 @@
                   "description": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135939.jpg"
             }
           ]
         },
@@ -6585,7 +6590,8 @@
                   "description": "Gives your spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 14913
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135918.jpg"
             },
             {
               "id": 105866,
@@ -9480,7 +9486,8 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
                   "spellId": 1290261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1085608.jpg"
             },
             {
               "id": 110858,
@@ -9553,7 +9560,8 @@
                   "description": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
                   "spellId": 12294
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132355.jpg"
             }
           ]
         },
@@ -9601,7 +9609,8 @@
                   "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
                   "spellId": 12321
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136075.jpg"
             },
             {
               "id": 105939,
@@ -12591,7 +12600,8 @@
                   "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
                   "spellId": 16166
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136111.jpg"
             }
           ]
         },
@@ -12624,7 +12634,8 @@
                   "description": "Increases the health of your Stoneclaw Totem by 50% and the radius of your Earthbind Totem by 20%.",
                   "spellId": 16043
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
             },
             {
               "id": 104753,
@@ -12662,7 +12673,8 @@
                   "description": "Improves your chance to get a critical strike with all spells and attacks by 5%.",
                   "spellId": 16255
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132325.jpg"
             },
             {
               "id": 104756,
