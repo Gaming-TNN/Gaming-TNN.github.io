@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T22:31:02.768Z",
+  "fetchedAt": "2026-12-22T22:46:19.451Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4735,7 +4735,8 @@
                   "description": "Gives your Arcane Blast spell a 40% chance, and your Arcane Wrath, Fireball, Frostbolt, and Frostfire Bolt spells a 20% chance to reduce the channeled duration of your next Arcane Missiles spell by 50%, reduce the Mana cost by 100%, and missiles fire every 0.5 sec.",
                   "spellId": 400588
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236221.jpg"
             },
             {
               "id": 105808,
@@ -4758,7 +4759,8 @@
                   "description": "Increases the range of your Arcane spells by 6 yards.",
                   "spellId": 11247
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/6035311.jpg"
             },
             {
               "id": 105807,
@@ -4786,7 +4788,8 @@
                   "description": "Increases the critical strike chance of your Arcane spells by 6%.",
                   "spellId": 11242
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136116.jpg"
             },
             {
               "id": 105806,
@@ -5696,8 +5699,7 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
+              ]
             },
             {
               "id": 105776,
@@ -5725,8 +5727,7 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
+              ]
             },
             {
               "id": 105772,
@@ -5754,8 +5755,7 @@
                   "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
                   "spellId": 11160
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
+              ]
             },
             {
               "id": 105771,
@@ -8692,8 +8692,7 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 105885,
@@ -8731,8 +8730,7 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
+              ]
             },
             {
               "id": 105887,
@@ -8760,8 +8758,7 @@
                   "description": "Reduces the Mana cost of your Destruction spells by 10%.",
                   "spellId": 17778
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135831.jpg"
+              ]
             },
             {
               "id": 105886,
@@ -10602,7 +10599,8 @@
                   "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
                   "spellId": 23922
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg"
             }
           ]
         }
@@ -10657,7 +10655,8 @@
                   "description": "While Aspect of the Hawk is active, Auto Shot has a 10% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 10% chance of increasing melee attack speed by 30% for 12 sec.",
                   "spellId": 19552
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
             },
             {
               "id": 104976,
@@ -10695,7 +10694,8 @@
                   "description": "Increases the Health and Armor of your pets by 15%.",
                   "spellId": 19583
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
             },
             {
               "id": 104975,
@@ -11732,8 +11732,7 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 104992,
