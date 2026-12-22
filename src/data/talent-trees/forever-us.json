@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T04:14:16.632Z",
+  "fetchedAt": "2026-12-22T04:16:17.899Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5331,7 +5331,8 @@
                   "description": "Your Scorch spell has a 100% chance to cause your target to be vulnerable to Fire damage. This vulnerability increases all Fire damage you deal to your target by 3% and lasts 30 sec, stacking up to 5 times.",
                   "spellId": 11095
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
             },
             {
               "id": 105787,
@@ -5354,7 +5355,8 @@
                   "description": "Causes your Fire Ward to have a 20% chance to reflect Fire spells while active.",
                   "spellId": 11094
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135806.jpg"
             },
             {
               "id": 105786,
@@ -5374,7 +5376,8 @@
                   "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
                   "spellId": 400624
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135809.jpg"
             },
             {
               "id": 105785,
@@ -11224,7 +11227,8 @@
                   "description": "Increases the damage of your Serpent Sting ability by 20%, reduces the cooldown of your Viper Sting ability by 6 sec, and increases the duration of your Scorpid Sting ability by 45 sec.",
                   "spellId": 1310661
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132204.jpg"
             },
             {
               "id": 105009,
