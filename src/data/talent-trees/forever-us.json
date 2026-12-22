@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T23:31:24.430Z",
+  "fetchedAt": "2026-12-22T23:46:18.170Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -2891,7 +2891,8 @@
                   "description": "Reduces the cast time of your Turn Undead spell by 1.0 sec, its cooldown by 10 sec, and allows it to affect Demons.",
                   "spellId": 1328370
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135983.jpg"
             },
             {
               "id": 105694,
@@ -2911,7 +2912,8 @@
                   "description": "Puts the enemy target in a state of meditation, incapacitating them for up to 6 sec. Any damage caused will awaken the target. Only works against Humanoids.",
                   "spellId": 20066
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135942.jpg"
             },
             {
               "id": 105693,
@@ -3902,8 +3904,7 @@
                   "description": "Increases the damage done by your off-hand weapon by 100%.",
                   "spellId": 13715
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 105728,
@@ -3923,8 +3924,7 @@
                   "description": "Increases your melee attack speed by 20% and your melee attacks strike an additional nearby opponent. Lasts 15 sec.",
                   "spellId": 13877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132350.jpg"
+              ]
             },
             {
               "id": 105727,
@@ -3962,8 +3962,7 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Sword: Your successful\r\n    melee attacks have a 5% chance\r\n    to trigger an extra attack on the \r\n    target.\r\n\r\n    Dagger/Fist: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace: Your attacks ignore 15% of\r\n    your target's armor.",
                   "spellId": 13960
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135328.jpg"
+              ]
             },
             {
               "id": 105740,
@@ -5784,7 +5783,8 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
             },
             {
               "id": 105767,
@@ -5804,7 +5804,8 @@
                   "description": "Deals 28 to 33 Frost damage to an enemy target. Deals 300% increased damage to Frozen targets.",
                   "spellId": 1312002
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135844.jpg"
             },
             {
               "id": 105770,
@@ -5827,7 +5828,8 @@
                   "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
                   "spellId": 16757
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg"
             },
             {
               "id": 105769,
@@ -6863,8 +6865,7 @@
                   "description": "Reduces the Mana cost of your Lesser Heal, Heal, Greater Heal, Penance, and Prayer of Mending spells by 15%.",
                   "spellId": 14912
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135916.jpg"
+              ]
             },
             {
               "id": 105857,
@@ -6889,8 +6890,7 @@
                   "description": "Increases your Holy damage done by 5%, and gives a 10% chance each time your Holy Fire spell deals periodic damage for your next Holy Nova to cost no Mana.",
                   "spellId": 14909
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135973.jpg"
+              ]
             },
             {
               "id": 105856,
@@ -6908,8 +6908,7 @@
                   "description": "Each time you heal a target other than yourself with Flash Heal, you are healed for 50% as much. This healing generates no threat.",
                   "spellId": 1328569
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135883.jpg"
+              ]
             },
             {
               "id": 105855,
@@ -8797,7 +8796,8 @@
                   "description": "Increases the initial damage of your Immolate spell by 50% and your Conflagrate spell has a 100% chance to Daze the target, reducing the target's movement speed by 50% for 5 sec.",
                   "spellId": 18119
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
             },
             {
               "id": 105883,
@@ -8835,7 +8835,8 @@
                   "description": "Increases the critical strike damage bonus of your Destruction spells by 100%.",
                   "spellId": 17959
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
             },
             {
               "id": 105884,
@@ -8853,7 +8854,8 @@
                   "description": "Instantly blasts the target for 195 to 216 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136191.jpg"
             },
             {
               "id": 105882,
@@ -9894,8 +9896,7 @@
                   "description": "Your next 4 melee attacks generate 5 additional Rage. Lasts 8 sec.",
                   "spellId": 1329555
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132334.jpg"
+              ]
             },
             {
               "id": 105932,
@@ -9918,8 +9919,7 @@
                   "description": "Reduces the Rage cost of your Execute ability by 5.",
                   "spellId": 20502
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135358.jpg"
+              ]
             },
             {
               "id": 105978,
@@ -9942,8 +9942,7 @@
                   "description": "Your Berserker Rage ability will instantly generate 10 Rage and has a 100% chance to remove all movement impairing effects when activated.",
                   "spellId": 20500
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136009.jpg"
+              ]
             },
             {
               "id": 105927,
@@ -11851,7 +11850,8 @@
                   "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
                   "spellId": 19290
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 104986,
@@ -11871,7 +11871,8 @@
                   "description": "When activated, increases your Dodge and Parry chance by 25% for 10 sec.",
                   "spellId": 19263
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
             },
             {
               "id": 104988,
@@ -11894,7 +11895,8 @@
                   "description": "Increases your chance to hit with your Trap and Feign Death abilities by 10%.",
                   "spellId": 19376
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132149.jpg"
             },
             {
               "id": 110861,
@@ -12942,8 +12944,7 @@
                   "description": "Increases your attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 16256
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
+              ]
             },
             {
               "id": 104743,
@@ -12963,8 +12964,7 @@
                   "description": "Instantly strike for 100% weapon damage and increase the damage you deal to the target with your next Lightning Bolt, Chain Lightning, or Earth Shock spell by 20% for 12 sec.",
                   "spellId": 17364
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132314.jpg"
+              ]
             },
             {
               "id": 104752,
@@ -12987,8 +12987,7 @@
                   "description": "Reduces the cast time of your Ghost Wolf spell by 3.0 sec, and Ghost Wolf may be used indoors.",
                   "spellId": 16262
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136095.jpg"
+              ]
             },
             {
               "id": 104745,
