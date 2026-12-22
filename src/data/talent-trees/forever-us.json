@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T18:46:19.221Z",
+  "fetchedAt": "2026-12-22T19:01:19.646Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -10095,8 +10095,7 @@
                   "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
                   "spellId": 23881
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
+              ]
             }
           ]
         },
@@ -10238,8 +10237,7 @@
                   "description": "Increases your Defense Skill by 20.",
                   "spellId": 12297
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 105969,
@@ -10315,8 +10313,7 @@
                   "description": "When activated, this ability temporarily grants you 30% of your maximum health for 20 sec. After the effect expires, the health is lost.",
                   "spellId": 12975
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135871.jpg"
+              ]
             },
             {
               "id": 105971,
