@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T16:31:12.322Z",
+  "fetchedAt": "2026-12-22T16:46:22.283Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3422,8 +3422,7 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
+              ]
             },
             {
               "id": 105711,
@@ -3446,8 +3445,7 @@
                   "description": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
                   "spellId": 14174
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132298.jpg"
+              ]
             },
             {
               "id": 105710,
@@ -3475,8 +3473,7 @@
                   "description": "Your critical strikes from abilities that add Combo Points have a 100% chance to add an additional Combo Point.",
                   "spellId": 14186
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
+              ]
             },
             {
               "id": 105709,
@@ -6334,8 +6331,7 @@
                   "description": "Increases the damage absorbed by your Power Word: Shield by 20%.",
                   "spellId": 14748
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135940.jpg"
+              ]
             },
             {
               "id": 105843,
@@ -6363,8 +6359,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 14521
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 105841,
@@ -6392,8 +6387,7 @@
                   "description": "Increases the Armor bonus of your Inner Fire spell by 45% and increases its total charges by 12.",
                   "spellId": 14747
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135926.jpg"
+              ]
             },
             {
               "id": 105838,
@@ -9328,8 +9322,7 @@
                   "description": "Your critical strikes cause your opponent to Bleed, dealing 60% of your melee weapon's average damage over 12 sec.",
                   "spellId": 12834
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105949,
@@ -9376,8 +9369,7 @@
                   "description": "Increases the damage you deal with two-handed melee weapons by 6%.",
                   "spellId": 12163
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132400.jpg"
+              ]
             },
             {
               "id": 105947,
@@ -9402,8 +9394,7 @@
                   "description": "Increases the critical strike damage bonus of your abilities by 20%.",
                   "spellId": 16493
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132312.jpg"
+              ]
             },
             {
               "id": 110524,
@@ -12412,8 +12403,7 @@
                   "description": "Increases the damage done by your Fire Nova spell by 20% and reduces its cooldown by 4 sec, and increases the duration of your Magma Totem by 20 sec.",
                   "spellId": 16086
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135824.jpg"
+              ]
             },
             {
               "id": 104763,
@@ -12441,8 +12431,7 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 29062
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136032.jpg"
+              ]
             },
             {
               "id": 104762,
@@ -12460,8 +12449,7 @@
                   "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
                   "spellId": 1222988
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104761,
