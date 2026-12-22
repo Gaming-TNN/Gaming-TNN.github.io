@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T02:00:54.779Z",
+  "fetchedAt": "2026-12-22T02:15:54.092Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 47,
-    "experience": 10347,
+    "experience": 57251,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797835191000,
+    "last_login_timestamp": 1797905280000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -262,8 +262,8 @@
           "item_modified_appearance_id": 77344
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 70"
+          "value": 31,
+          "display_string": "Durability 31 / 70"
         }
       },
       {
@@ -566,8 +566,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 52,
-          "display_string": "Durability 52 / 80"
+          "value": 41,
+          "display_string": "Durability 41 / 80"
         }
       },
       {
@@ -845,8 +845,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 108,
-          "display_string": "Durability 108 / 135"
+          "value": 86,
+          "display_string": "Durability 86 / 135"
         }
       },
       {
@@ -957,8 +957,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 40"
+          "value": 24,
+          "display_string": "Durability 24 / 40"
         }
       },
       {
@@ -1168,8 +1168,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 100"
+          "value": 65,
+          "display_string": "Durability 65 / 100"
         }
       },
       {
@@ -1296,8 +1296,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 60"
+          "value": 34,
+          "display_string": "Durability 34 / 60"
         }
       },
       {
@@ -1420,8 +1420,8 @@
           "item_modified_appearance_id": 157014
         },
         "durability": {
-          "value": 28,
-          "display_string": "Durability 28 / 40"
+          "value": 25,
+          "display_string": "Durability 25 / 40"
         }
       },
       {
@@ -1615,8 +1615,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 34,
+          "display_string": "Durability 34 / 45"
         }
       },
       {
@@ -2198,8 +2198,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 84,
-          "display_string": "Durability 84 / 105"
+          "value": 70,
+          "display_string": "Durability 70 / 105"
         }
       },
       {
@@ -2351,8 +2351,8 @@
           }
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 100"
+          "value": 59,
+          "display_string": "Durability 59 / 100"
         }
       },
       {
@@ -2471,8 +2471,8 @@
           }
         },
         "durability": {
-          "value": 238,
-          "display_string": "Durability 238 / 240"
+          "value": 234,
+          "display_string": "Durability 234 / 240"
         }
       }
     ],
@@ -2821,7 +2821,7 @@
                     "name": "Bastion",
                     "id": 16538
                   },
-                  "description": "Increases all damage you deal by 10% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 10% while a shield is equipped.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
@@ -4129,7 +4129,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 9.747499,
+      "value": 9.827499,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -4181,17 +4181,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4275002,
+      "value": 6.5875,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.4912467,
+      "value": 7.6512465,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.559999,
+      "value": 11.719999,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -4214,8 +4214,8 @@
       "effective": 43
     },
     "defense": {
-      "base": 230,
-      "effective": 274
+      "base": 234,
+      "effective": 278
     },
     "fire_resistance": {
       "base": 0,
