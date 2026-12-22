@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T17:01:26.251Z",
+  "fetchedAt": "2026-12-22T17:16:21.795Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3737,7 +3737,8 @@
                   "description": "Reduces the cooldown of your Sprint and Evasion abilities by 60%.",
                   "spellId": 13742
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136205.jpg"
             },
             {
               "id": 105735,
@@ -3781,7 +3782,8 @@
                   "description": "Increases the Energy cost reduction of your Poised ability by 10.",
                   "spellId": 1329265
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132296.jpg"
             },
             {
               "id": 105733,
@@ -3804,7 +3806,8 @@
                   "description": "Gives your Kick ability a 100% chance to Silence the target for 2 sec.",
                   "spellId": 13754
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 108100,
@@ -6694,7 +6697,8 @@
                   "description": "Reduces all spell damage taken by 10%.",
                   "spellId": 27900
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135976.jpg"
             },
             {
               "id": 105863,
@@ -6734,7 +6738,8 @@
                   "description": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
                   "spellId": 18530
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135971.jpg"
             },
             {
               "id": 105862,
@@ -6752,7 +6757,8 @@
                   "description": "Causes an explosion of holy light around the caster, causing 46 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 105 to 114. These effects cause no threat.",
                   "spellId": 15237
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135922.jpg"
             },
             {
               "id": 105861,
@@ -12499,7 +12505,8 @@
                   "description": "Increases the critical strike chance of your Lightning Bolt and Chain Lightning spells by 5% and reduces their Mana cost by 50%.",
                   "spellId": 16120
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136014.jpg"
             },
             {
               "id": 104759,
@@ -12531,7 +12538,8 @@
                   "description": "Gives your Lightning Bolt and Chain Lightning spells a 30% chance to cast a second, similar spell on the same target at no additional cost that causes half damage and no threat.\r\n",
                   "spellId": 408438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136050.jpg"
             },
             {
               "id": 104766,
@@ -12571,7 +12579,8 @@
                   "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
                   "spellId": 16089
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
             },
             {
               "id": 104758,
