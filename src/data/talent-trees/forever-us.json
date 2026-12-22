@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-22T15:16:09.329Z",
+  "fetchedAt": "2026-12-22T15:32:02.120Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 208 to 223 Holy damage to an enemy, or 488 to 509 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 208 to 220 Holy damage to an enemy, or 483 to 504 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2019,7 +2019,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 397 to 416. Only one Vigil per Paladin may be active in each party.",
+                  "description": "Applies Light's Vigil to a friendly target for 30 sec. The caster's next Holy Shock on the target incurs no cooldown and heals the target and their party for 400 to 419. Only one Vigil per Paladin may be active in each party.",
                   "spellId": 1310911
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 109 to 113 Holy damage, 219 to 230 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 107 to 115 Holy damage, 216 to 231 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -4806,7 +4806,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 169 to 167 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 168 to 185 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4906,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 460 to 497 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 496 to 494 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5275,7 +5275,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 409 to 447 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 461 to 429 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5452,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 222 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6754,7 +6754,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 45 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 103 to 112. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 46 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 105 to 114. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8857,7 +8857,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 201 to 214 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 195 to 216 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8938,7 +8938,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 220 to 258 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 229 to 261 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9076,7 +9076,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 333 to 341 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 313 to 352 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -10561,27 +10561,27 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Increases all damage you deal by 2% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 2% while a shield is equipped.",
                   "spellId": 16538
                 },
                 {
                   "rank": 2,
-                  "description": "Increases all damage you deal by 4% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 4% while a shield is equipped.",
                   "spellId": 16538
                 },
                 {
                   "rank": 3,
-                  "description": "Increases all damage you deal by 6% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 6% while a shield is equipped.",
                   "spellId": 16538
                 },
                 {
                   "rank": 4,
-                  "description": "Increases all damage you deal by 8% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 8% while a shield is equipped.",
                   "spellId": 16538
                 },
                 {
                   "rank": 5,
-                  "description": "Increases all damage you deal by 10% while a shield is equipped.",
+                  "description": "Increases all Physical damage you deal by 10% while a shield is equipped.",
                   "spellId": 16538
                 }
               ],
