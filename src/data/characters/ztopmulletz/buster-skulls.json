@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-23T02:46:15.079Z",
+  "fetchedAt": "2026-12-23T03:00:57.722Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797924423000,
+    "last_login_timestamp": 1797994064000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -2922,38 +2922,10 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1599?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Smelt Silver",
-                "id": 1599
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/3324?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Smelt Copper",
-                "id": 3324
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1846?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Smelt Gold",
                 "id": 1846
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/8796?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Smelt Thorium",
-                "id": 8796
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5487?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mining",
-                "id": 5487
               },
               {
                 "key": {
@@ -2964,6 +2936,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1848?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Tin",
+                "id": 1848
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1570?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Mining",
@@ -2971,10 +2950,24 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5386?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5487?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Smelt Truesilver",
-                "id": 5386
+                "name": "Mining",
+                "id": 5487
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/8796?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Thorium",
+                "id": 8796
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1599?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Silver",
+                "id": 1599
               },
               {
                 "key": {
@@ -2985,13 +2978,6 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1848?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Smelt Tin",
-                "id": 1848
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/2037?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Smelt Steel",
@@ -2999,10 +2985,17 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52643?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/3324?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lodestone",
-                "id": 52643
+                "name": "Smelt Copper",
+                "id": 3324
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5386?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Smelt Truesilver",
+                "id": 5386
               },
               {
                 "key": {
@@ -3010,6 +3003,13 @@
                 },
                 "name": "Smelt Mithril",
                 "id": 5387
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52643?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lodestone",
+                "id": 52643
               }
             ]
           }
@@ -3034,353 +3034,10 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5347?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dazzling Mithril Rapier",
-                "id": 5347
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54760?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Warder's Boots",
-                "id": 54760
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54212?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Rod",
-                "id": 54212
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54730?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Veteran's Silvered Chain Shirt",
-                "id": 54730
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1994?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Green Iron Helm",
-                "id": 1994
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54714?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Crusader's Chain Helm",
-                "id": 54714
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5338?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Claymore",
-                "id": 5338
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5333?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Mithril Helm",
-                "id": 5333
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4285?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Copper Maul",
-                "id": 4285
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1984?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Big Bronze Knife",
                 "id": 1984
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1867?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Green Iron Gauntlets",
-                "id": 1867
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4390?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Silver Rod",
-                "id": 4390
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11185?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Truesilver Skeleton Key",
-                "id": 11185
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5312?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Solid Sharpening Stone",
-                "id": 5312
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1855?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Chain Boots",
-                "id": 1855
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11183?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Silver Skeleton Key",
-                "id": 11183
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4389?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Bronze Boots",
-                "id": 4389
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5343?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Blue Glittering Axe",
-                "id": 5343
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54694?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Glowing Copper Boots",
-                "id": 54694
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1863?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Silvered Bronze Shoulders",
-                "id": 1863
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54693?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Strange Copper Boots",
-                "id": 54693
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54751?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hard Gold Pauldrons",
-                "id": 54751
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1798?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Weightstone",
-                "id": 1798
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54703?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Acolyte's Chain Shirt",
-                "id": 54703
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1635?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Runed Copper Bracers",
-                "id": 1635
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1864?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Silvered Bronze Boots",
-                "id": 1864
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1652?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Shortsword",
-                "id": 1652
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1851?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Thick War Axe",
-                "id": 1851
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5314?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Solid Grinding Stone",
-                "id": 5314
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54721?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Guard's Gloves",
-                "id": 54721
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1642?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Patterned Bronze Bracers",
-                "id": 1642
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4207?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Iron Shield Spike",
-                "id": 4207
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1640?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Bronze Cuirass",
-                "id": 1640
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5328?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Mithril Breastplate",
-                "id": 5328
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1651?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Axe",
-                "id": 1651
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1636?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Coarse Sharpening Stone",
-                "id": 1636
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1862?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Bronze Shoulders",
-                "id": 1862
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4206?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Golden Scale Bracers",
-                "id": 4206
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2000?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Green Iron Hauberk",
-                "id": 2000
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11184?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Golden Skeleton Key",
-                "id": 11184
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5330?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mithril Spurs",
-                "id": 5330
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5329?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mithril Coif",
-                "id": 5329
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5313?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Solid Weightstone",
-                "id": 5313
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1637?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Runed Copper Belt",
-                "id": 1637
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1998?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Green Iron Leggings",
-                "id": 1998
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5340?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Bronze Greatsword",
-                "id": 5340
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5320?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mithril Plate Bracers",
-                "id": 5320
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/6636?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Copper Vest",
-                "id": 6636
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54707?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Protector's Chain Leggings",
-                "id": 54707
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1634?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Bracers",
-                "id": 1634
               },
               {
                 "key": {
@@ -3391,59 +3048,31 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54769?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1993?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Sentinel's Belt",
-                "id": 54769
+                "name": "Green Iron Bracers",
+                "id": 1993
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54736?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1994?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Guard's Silvered Chain Leggings",
-                "id": 54736
+                "name": "Green Iron Helm",
+                "id": 1994
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/3972?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1998?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Pearl-handled Dagger",
-                "id": 3972
+                "name": "Green Iron Leggings",
+                "id": 1998
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5316?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2000?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Heavy Mithril Gauntlet",
-                "id": 5316
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1650?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Bronze Axe",
-                "id": 1650
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54740?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Veteran's Silvered Chain Helm",
-                "id": 54740
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5339?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Bronze Warhammer",
-                "id": 5339
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54710?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Veteran's Chain Helm",
-                "id": 54710
+                "name": "Green Iron Hauberk",
+                "id": 2000
               },
               {
                 "key": {
@@ -3454,6 +3083,20 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/7837?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Truesilver Rod",
+                "id": 7837
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5316?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Mithril Gauntlet",
+                "id": 5316
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/12136?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Edge of Winter",
@@ -3461,10 +3104,10 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/9158?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1798?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Dense Grinding Stone",
-                "id": 9158
+                "name": "Rough Weightstone",
+                "id": 1798
               },
               {
                 "key": {
@@ -3475,108 +3118,10 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1645?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Shining Silver Breastplate",
-                "id": 1645
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1644?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Sharpening Stone",
-                "id": 1644
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1800?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Coarse Weightstone",
                 "id": 1800
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1856?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Grinding Stone",
-                "id": 1856
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1639?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Bronze Leggings",
-                "id": 1639
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1858?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Runed Copper Gauntlets",
-                "id": 1858
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52645?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Sharpening Wheel",
-                "id": 52645
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54708?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Acolyte's Chain Leggings",
-                "id": 54708
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4208?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Iron Counterweight",
-                "id": 4208
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1632?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Chain Belt",
-                "id": 1632
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1646?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Copper Mace",
-                "id": 1646
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/7837?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Truesilver Rod",
-                "id": 7837
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1631?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rough Sharpening Stone",
-                "id": 1631
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54726?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Guard's Chain Belt",
-                "id": 54726
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1868?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Grinding Stone",
-                "id": 1868
               },
               {
                 "key": {
@@ -3587,38 +3132,38 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4847?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1850?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Iron Buckle",
-                "id": 4847
+                "name": "Copper Battle Axe",
+                "id": 1850
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1861?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1851?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Coarse Grinding Stone",
-                "id": 1861
+                "name": "Thick War Axe",
+                "id": 1851
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1649?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1855?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Bronze Mace",
-                "id": 1649
+                "name": "Copper Chain Boots",
+                "id": 1855
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54704?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1856?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Crusader's Chain Shirt",
-                "id": 54704
+                "name": "Rough Grinding Stone",
+                "id": 1856
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/58811?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1858?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Rough Copper Chain Boots",
-                "id": 58811
+                "name": "Runed Copper Gauntlets",
+                "id": 1858
               },
               {
                 "key": {
@@ -3629,10 +3174,248 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1861?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Coarse Grinding Stone",
+                "id": 1861
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1862?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Shoulders",
+                "id": 1862
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1863?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silvered Bronze Shoulders",
+                "id": 1863
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1864?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silvered Bronze Boots",
+                "id": 1864
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1867?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Green Iron Gauntlets",
+                "id": 1867
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1868?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Grinding Stone",
+                "id": 1868
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5329?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Coif",
+                "id": 5329
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5343?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Blue Glittering Axe",
+                "id": 5343
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/6636?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Copper Vest",
+                "id": 6636
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1631?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Sharpening Stone",
+                "id": 1631
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1632?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Chain Belt",
+                "id": 1632
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1633?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Chain Pants",
+                "id": 1633
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1634?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Bracers",
+                "id": 1634
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1635?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Runed Copper Bracers",
+                "id": 1635
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1636?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Coarse Sharpening Stone",
+                "id": 1636
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1637?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Runed Copper Belt",
+                "id": 1637
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1639?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Leggings",
+                "id": 1639
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Cuirass",
+                "id": 1640
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1642?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Patterned Bronze Bracers",
+                "id": 1642
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1644?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Sharpening Stone",
+                "id": 1644
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1645?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shining Silver Breastplate",
+                "id": 1645
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1646?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Mace",
+                "id": 1646
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1649?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bronze Mace",
+                "id": 1649
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1650?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bronze Axe",
+                "id": 1650
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1651?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Axe",
+                "id": 1651
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1652?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Shortsword",
+                "id": 1652
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1653?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Bronze Shortsword",
                 "id": 1653
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4847?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Iron Buckle",
+                "id": 4847
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4389?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Bronze Boots",
+                "id": 4389
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4390?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silver Rod",
+                "id": 4390
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/9158?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dense Grinding Stone",
+                "id": 9158
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11183?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Silver Skeleton Key",
+                "id": 11183
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11184?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Golden Skeleton Key",
+                "id": 11184
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11185?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Truesilver Skeleton Key",
+                "id": 11185
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/3972?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Pearl-handled Dagger",
+                "id": 3972
               },
               {
                 "key": {
@@ -3643,17 +3426,115 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54757?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5312?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Shining Mithril Gauntlet",
-                "id": 54757
+                "name": "Solid Sharpening Stone",
+                "id": 5312
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1993?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5313?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Green Iron Bracers",
-                "id": 1993
+                "name": "Solid Weightstone",
+                "id": 5313
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5314?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Solid Grinding Stone",
+                "id": 5314
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5320?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Plate Bracers",
+                "id": 5320
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5328?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Mithril Breastplate",
+                "id": 5328
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5330?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Spurs",
+                "id": 5330
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5333?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Mithril Helm",
+                "id": 5333
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5338?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Claymore",
+                "id": 5338
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5339?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bronze Warhammer",
+                "id": 5339
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5340?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bronze Greatsword",
+                "id": 5340
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5347?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dazzling Mithril Rapier",
+                "id": 5347
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4206?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Golden Scale Bracers",
+                "id": 4206
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4207?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Iron Shield Spike",
+                "id": 4207
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4208?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Iron Counterweight",
+                "id": 4208
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4285?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Copper Maul",
+                "id": 4285
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52645?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sharpening Wheel",
+                "id": 52645
               },
               {
                 "key": {
@@ -3664,17 +3545,136 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1850?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54693?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Copper Battle Axe",
-                "id": 1850
+                "name": "Strange Copper Boots",
+                "id": 54693
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1633?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54694?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Copper Chain Pants",
-                "id": 1633
+                "name": "Glowing Copper Boots",
+                "id": 54694
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54703?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Acolyte's Chain Shirt",
+                "id": 54703
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54704?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Crusader's Chain Shirt",
+                "id": 54704
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54707?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Protector's Chain Leggings",
+                "id": 54707
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54708?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Acolyte's Chain Leggings",
+                "id": 54708
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54710?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Veteran's Chain Helm",
+                "id": 54710
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54714?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Crusader's Chain Helm",
+                "id": 54714
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54721?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Guard's Gloves",
+                "id": 54721
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54726?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Guard's Chain Belt",
+                "id": 54726
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54730?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Veteran's Silvered Chain Shirt",
+                "id": 54730
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54736?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Guard's Silvered Chain Leggings",
+                "id": 54736
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54740?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Veteran's Silvered Chain Helm",
+                "id": 54740
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54751?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Hard Gold Pauldrons",
+                "id": 54751
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54757?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Shining Mithril Gauntlet",
+                "id": 54757
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54760?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Warder's Boots",
+                "id": 54760
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54769?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Sentinel's Belt",
+                "id": 54769
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54212?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Copper Rod",
+                "id": 54212
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/58811?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rough Copper Chain Boots",
+                "id": 58811
               }
             ]
           }
@@ -3701,94 +3701,10 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11977?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Gingerbread Cookie",
-                "id": 11977
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4354?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Slitherskin Mackerel",
-                "id": 4354
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Herb Baked Egg",
-                "id": 4786
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10246?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Grilled Squid",
-                "id": 10246
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4392?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rockscale Cod",
-                "id": 4392
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Basic Campfire",
-                "id": 52640
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/2499?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Barbecued Buzzard Wing",
                 "id": 2499
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10244?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Spotted Yellowtail",
-                "id": 10244
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Spiced Wolf Meat",
-                "id": 1536
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/12905?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Crocolisk Stew",
-                "id": 12905
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4353?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Brilliant Smallfish",
-                "id": 4353
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10252?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Baked Salmon",
-                "id": 10252
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Charred Wolf Meat",
-                "id": 1535
               },
               {
                 "key": {
@@ -3799,59 +3715,24 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10249?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/12905?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Poached Sunscale Salmon",
-                "id": 10249
+                "name": "Heavy Crocolisk Stew",
+                "id": 12905
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11740?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Undermine Clam Chowder",
-                "id": 11740
+                "name": "Charred Wolf Meat",
+                "id": 1535
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/58468?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Briny Seafood Stew",
-                "id": 58468
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/8623?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dragonbreath Chili",
-                "id": 8623
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4359?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Bristle Whisker Catfish",
-                "id": 4359
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54502?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Twice-Spiced Raptor Slice",
-                "id": 54502
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4355?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Longjaw Mud Snapper",
-                "id": 4355
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54504?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Tasty Raptor Bites",
-                "id": 54504
+                "name": "Spiced Wolf Meat",
+                "id": 1536
               },
               {
                 "key": {
@@ -3862,10 +3743,129 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11977?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Gingerbread Cookie",
+                "id": 11977
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/8623?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Dragonbreath Chili",
+                "id": 8623
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10244?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Spotted Yellowtail",
+                "id": 10244
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/10245?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Filet of Redgill",
                 "id": 10245
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10246?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Grilled Squid",
+                "id": 10246
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10249?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Poached Sunscale Salmon",
+                "id": 10249
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10252?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Baked Salmon",
+                "id": 10252
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11740?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Undermine Clam Chowder",
+                "id": 11740
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4353?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Brilliant Smallfish",
+                "id": 4353
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4354?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Slitherskin Mackerel",
+                "id": 4354
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4355?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Longjaw Mud Snapper",
+                "id": 4355
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4359?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bristle Whisker Catfish",
+                "id": 4359
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4392?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rockscale Cod",
+                "id": 4392
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herb Baked Egg",
+                "id": 4786
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Basic Campfire",
+                "id": 52640
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54502?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Twice-Spiced Raptor Slice",
+                "id": 54502
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54504?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Tasty Raptor Bites",
+                "id": 54504
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/58468?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Briny Seafood Stew",
+                "id": 58468
               }
             ]
           }
@@ -3925,129 +3925,10 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10488?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Runecloth Bandage",
-                "id": 10488
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4414?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Silk Bandage",
                 "id": 4414
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54196?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Major Healing Potion",
-                "id": 54196
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Lesser Healing Potion",
-                "id": 54192
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Wool Bandage",
-                "id": 1841
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/10489?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Runecloth Bandage",
-                "id": 10489
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1839?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Linen Bandage",
-                "id": 1839
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54194?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Greater Healing Potion",
-                "id": 54194
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/5767?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mageweave Bandage",
-                "id": 5767
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54195?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Superior Healing Potion",
-                "id": 54195
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Healing Potion",
-                "id": 54193
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4417?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Anti-Venom",
-                "id": 4417
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55743?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Woolen Tourniquet",
-                "id": 55743
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1840?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Wool Bandage",
-                "id": 1840
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/57024?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Toxin Study",
-                "id": 57024
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52641?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "First Aid Kit",
-                "id": 52641
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Linen Bandage",
-                "id": 1838
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54191?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Minor Healing Potion",
-                "id": 54191
               },
               {
                 "key": {
@@ -4058,6 +3939,62 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4417?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Anti-Venom",
+                "id": 4417
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Linen Bandage",
+                "id": 1838
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1839?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Linen Bandage",
+                "id": 1839
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1840?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Wool Bandage",
+                "id": 1840
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Wool Bandage",
+                "id": 1841
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10488?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Runecloth Bandage",
+                "id": 10488
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/10489?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Runecloth Bandage",
+                "id": 10489
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/5767?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mageweave Bandage",
+                "id": 5767
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/5768?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Heavy Mageweave Bandage",
@@ -4065,10 +4002,73 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52641?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "First Aid Kit",
+                "id": 52641
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54191?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Minor Healing Potion",
+                "id": 54191
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Lesser Healing Potion",
+                "id": 54192
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Healing Potion",
+                "id": 54193
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54194?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Greater Healing Potion",
+                "id": 54194
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54195?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Superior Healing Potion",
+                "id": 54195
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54196?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Major Healing Potion",
+                "id": 54196
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55743?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Woolen Tourniquet",
+                "id": 55743
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/55747?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Simple Poultice",
                 "id": 55747
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/57024?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Toxin Study",
+                "id": 57024
               }
             ]
           }
