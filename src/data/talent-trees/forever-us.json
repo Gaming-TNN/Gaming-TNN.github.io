@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T02:16:04.657Z",
+  "fetchedAt": "2026-12-24T02:31:18.699Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8239,7 +8239,8 @@
                   "description": "Increases the effectiveness of your Voidwalker's Torment, Consume Shadows, Sacrifice, and Suffering spells by 30%.",
                   "spellId": 18705
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136221.jpg"
             },
             {
               "id": 105903,
