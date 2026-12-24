@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:46:00.395Z",
+  "fetchedAt": "2026-12-24T19:01:11.917Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3362,7 +3362,8 @@
                   "description": "Increases the chance to apply Poisons to your target by 10%, and gives Poison applications a 50% chance to not consume a charge.",
                   "spellId": 14113
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132273.jpg"
             },
             {
               "id": 113633,
@@ -3400,7 +3401,8 @@
                   "description": "Your finishing moves have a 20% chance per Combo Point to restore 25 Energy.",
                   "spellId": 14179
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
             },
             {
               "id": 105712,
@@ -3420,7 +3422,8 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
             },
             {
               "id": 105711,
@@ -6281,7 +6284,8 @@
                   "description": "Reduces the mana cost of your Smite, Holy Fire, and instant cast spells by 10%.",
                   "spellId": 14520
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132156.jpg"
             },
             {
               "id": 105844,
@@ -6299,7 +6303,8 @@
                   "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
                   "spellId": 14751
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg"
             },
             {
               "id": 105846,
@@ -6329,7 +6334,8 @@
                   "description": "Increases the damage absorbed by your Power Word: Shield by 20%.",
                   "spellId": 14748
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135940.jpg"
             },
             {
               "id": 105843,
@@ -9289,7 +9295,8 @@
                   "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
                   "spellId": 12296
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135881.jpg"
             },
             {
               "id": 105950,
@@ -12304,7 +12311,8 @@
                   "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.50 sec.",
                   "spellId": 16578
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135990.jpg"
             },
             {
               "id": 104770,
@@ -12332,7 +12340,8 @@
                   "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
                   "spellId": 16038
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
             },
             {
               "id": 104768,
@@ -12350,7 +12359,8 @@
                   "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 16164
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
             },
             {
               "id": 104765,
