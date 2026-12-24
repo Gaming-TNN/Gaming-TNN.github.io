@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-24T18:16:12.914Z",
+  "fetchedAt": "2026-12-24T18:31:03.745Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -8108,8 +8108,7 @@
                   "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
                   "spellId": 18694
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105907,
@@ -8147,8 +8146,7 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
+              ]
             },
             {
               "id": 105906,
@@ -8186,8 +8184,7 @@
                   "description": "Increases all damage done by your Imp, Voidwalker, Succubus, Incubus, and Felhunter pets by 10%.",
                   "spellId": 18769
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
+              ]
             },
             {
               "id": 105902,
@@ -11120,8 +11117,7 @@
                   "description": "Increases the range of your ranged weapons by 6 yards.",
                   "spellId": 19498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132327.jpg"
+              ]
             },
             {
               "id": 105012,
@@ -11159,8 +11155,7 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
+              ]
             },
             {
               "id": 105011,
