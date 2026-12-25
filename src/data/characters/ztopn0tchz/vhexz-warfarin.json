@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T18:30:55.206Z",
+  "fetchedAt": "2026-12-25T18:45:54.406Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1797625183000,
+    "last_login_timestamp": 1798224216000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -2210,87 +2210,17 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55157?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1353?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Mystic Heavy Armor Kit",
-                "id": 55157
+                "name": "Handstitched Leather Boots",
+                "id": 1353
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55160?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1355?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Totemic Leather Tunic",
-                "id": 55160
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55142?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Prowler's Leather Belt",
-                "id": 55142
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4987?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Handstitched Leather Cloak",
-                "id": 4987
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55207?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Black Whelp Slippers",
-                "id": 55207
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55205?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Murloc Scale Shoes",
-                "id": 55205
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1708?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Light Leather",
-                "id": 1708
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11756?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Medium Leather",
-                "id": 11756
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55174?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Defender's Leather Pants",
-                "id": 55174
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52647?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Camp Tent",
-                "id": 52647
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2164?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Embossed Leather Gloves",
-                "id": 2164
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4156?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Handstitched Leather Vest",
-                "id": 4156
+                "name": "Handstitched Leather Pants",
+                "id": 1355
               },
               {
                 "key": {
@@ -2301,45 +2231,31 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55194?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Totemic Leather Armor",
-                "id": 55194
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2196?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Cured Medium Hide",
-                "id": 2196
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11757?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Leather",
-                "id": 11757
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4993?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Light Leather Pants",
-                "id": 4993
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2177?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Hillman's Shoulders",
-                "id": 2177
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1369?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Gray Leather Boots",
                 "id": 1369
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1708?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Light Leather",
+                "id": 1708
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2164?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Embossed Leather Gloves",
+                "id": 2164
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4987?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Handstitched Leather Cloak",
+                "id": 4987
               },
               {
                 "key": {
@@ -2350,10 +2266,10 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2195?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4993?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Cured Light Hide",
-                "id": 2195
+                "name": "Light Leather Pants",
+                "id": 4993
               },
               {
                 "key": {
@@ -2378,17 +2294,24 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/55168?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2177?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Defender's Leather Hood",
-                "id": 55168
+                "name": "Hillman's Shoulders",
+                "id": 2177
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/2199?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2195?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Heavy Armor Kit",
-                "id": 2199
+                "name": "Cured Light Hide",
+                "id": 2195
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2196?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Cured Medium Hide",
+                "id": 2196
               },
               {
                 "key": {
@@ -2399,17 +2322,31 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1355?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2199?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Handstitched Leather Pants",
-                "id": 1355
+                "name": "Heavy Armor Kit",
+                "id": 2199
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1353?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11756?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Handstitched Leather Boots",
-                "id": 1353
+                "name": "Medium Leather",
+                "id": 11756
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11757?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Leather",
+                "id": 11757
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4156?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Handstitched Leather Vest",
+                "id": 4156
               },
               {
                 "key": {
@@ -2417,6 +2354,69 @@
                 },
                 "name": "Guardian Gloves",
                 "id": 4165
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52647?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Camp Tent",
+                "id": 52647
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55142?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Prowler's Leather Belt",
+                "id": 55142
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55157?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mystic Heavy Armor Kit",
+                "id": 55157
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55160?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Totemic Leather Tunic",
+                "id": 55160
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55168?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defender's Leather Hood",
+                "id": 55168
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55174?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Defender's Leather Pants",
+                "id": 55174
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55194?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Totemic Leather Armor",
+                "id": 55194
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55205?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Murloc Scale Shoes",
+                "id": 55205
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/55207?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Black Whelp Slippers",
+                "id": 55207
               }
             ]
           }
@@ -2441,17 +2441,17 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52644?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Camp Chair",
-                "id": 52644
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/5746?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Skinning",
                 "id": 5746
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52644?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Camp Chair",
+                "id": 52644
               }
             ]
           }
@@ -2478,80 +2478,10 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4391?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rainbow Fin Albacore",
-                "id": 4391
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1545?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Dry Pork Ribs",
-                "id": 1545
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1901?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Big Bear Steak",
                 "id": 1901
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Herb Baked Egg",
-                "id": 4786
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4392?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Rockscale Cod",
-                "id": 4392
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Basic Campfire",
-                "id": 52640
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Spiced Wolf Meat",
-                "id": 1536
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/3964?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Boiled Clams",
-                "id": 3964
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Charred Wolf Meat",
-                "id": 1535
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/11873?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Mithril Headed Trout",
-                "id": 11873
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1543?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Crab Cake",
-                "id": 1543
               },
               {
                 "key": {
@@ -2562,6 +2492,34 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/11873?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Mithril Headed Trout",
+                "id": 11873
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1535?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Charred Wolf Meat",
+                "id": 1535
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1536?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Spiced Wolf Meat",
+                "id": 1536
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1537?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Roasted Boar Meat",
+                "id": 1537
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1538?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Coyote Steak",
@@ -2569,24 +2527,17 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4359?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1543?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Bristle Whisker Catfish",
-                "id": 4359
+                "name": "Crab Cake",
+                "id": 1543
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/3963?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1545?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Goblin Deviled Clams",
-                "id": 3963
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/4355?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Longjaw Mud Snapper",
-                "id": 4355
+                "name": "Dry Pork Ribs",
+                "id": 1545
               },
               {
                 "key": {
@@ -2597,10 +2548,59 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1537?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4355?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Roasted Boar Meat",
-                "id": 1537
+                "name": "Longjaw Mud Snapper",
+                "id": 4355
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4359?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Bristle Whisker Catfish",
+                "id": 4359
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4391?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rainbow Fin Albacore",
+                "id": 4391
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4392?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Rockscale Cod",
+                "id": 4392
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/3963?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Goblin Deviled Clams",
+                "id": 3963
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/3964?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Boiled Clams",
+                "id": 3964
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/4786?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Herb Baked Egg",
+                "id": 4786
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52640?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Basic Campfire",
+                "id": 52640
               }
             ]
           }
@@ -2625,17 +2625,17 @@
             "known_recipes": [
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/52639?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Fish Bowl",
-                "id": 52639
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/4346?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Fishing",
                 "id": 4346
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/52639?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Fish Bowl",
+                "id": 52639
               }
             ]
           }
@@ -2667,17 +2667,10 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Lesser Healing Potion",
-                "id": 54192
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Heavy Wool Bandage",
-                "id": 1841
+                "name": "Linen Bandage",
+                "id": 1838
               },
               {
                 "key": {
@@ -2688,24 +2681,17 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54194?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Greater Healing Potion",
-                "id": 54194
-              },
-              {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Healing Potion",
-                "id": 54193
-              },
-              {
-                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1840?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Wool Bandage",
                 "id": 1840
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/1841?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Heavy Wool Bandage",
+                "id": 1841
               },
               {
                 "key": {
@@ -2716,10 +2702,24 @@
               },
               {
                 "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/recipe/1838?namespace=static-1.60.1_70399-forever-us"
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54192?namespace=static-1.60.1_70399-forever-us"
                 },
-                "name": "Linen Bandage",
-                "id": 1838
+                "name": "Lesser Healing Potion",
+                "id": 54192
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54193?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Healing Potion",
+                "id": 54193
+              },
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54194?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Greater Healing Potion",
+                "id": 54194
               },
               {
                 "key": {
