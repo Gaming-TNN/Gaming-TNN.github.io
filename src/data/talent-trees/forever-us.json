@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-25T22:46:11.815Z",
+  "fetchedAt": "2026-12-25T23:01:19.031Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4432,8 +4432,7 @@
                   "description": "When activated, this ability immediately finishes the cooldown on your other Rogue abilities.",
                   "spellId": 14185
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136121.jpg"
+              ]
             },
             {
               "id": 105748,
@@ -4453,8 +4452,7 @@
                   "description": "An instant strike that deals 145% weapon damage (210% if a Dagger is equipped) and causes the target to take 40% increased Rupture and Garrote damage from the Rogue. Lasts 15 sec. Awards 1 Combo Point.",
                   "spellId": 16511
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105750,
@@ -4492,8 +4490,7 @@
                   "description": "Grants your Shank ability a 100% chance to add 2 Combo Points to the target and cause your next Finishing Move to cost 10 less Energy.",
                   "spellId": 1329286
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135342.jpg"
+              ]
             },
             {
               "id": 110866,
@@ -7425,8 +7422,7 @@
                   "description": "Your Shadow damage spells have a 100% chance to increase the Shadow damage the target takes from you by 3% for 15 sec, stacking up to 5 times.",
                   "spellId": 15257
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136123.jpg"
+              ]
             },
             {
               "id": 105824,
@@ -7444,8 +7440,7 @@
                   "description": "Silences the target, preventing them from casting spells for 5 sec and interrupting their spellcasts for 3 sec.",
                   "spellId": 15487
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg"
+              ]
             },
             {
               "id": 105819,
@@ -7468,8 +7463,7 @@
                   "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
                   "spellId": 1309950
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg"
+              ]
             },
             {
               "id": 110854,
@@ -10428,8 +10422,7 @@
                   "description": "Reduces the Rage cost of your Sunder Armor ability by 3.",
                   "spellId": 12308
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132363.jpg"
+              ]
             },
             {
               "id": 105966,
@@ -10447,8 +10440,7 @@
                   "description": "Your Charge ability is now usable while in Defensive Stance.",
                   "spellId": 1310317
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4667427.jpg"
+              ]
             },
             {
               "id": 105963,
@@ -10471,8 +10463,7 @@
                   "description": "Gives your Shield Bash ability a 100% chance to Silence the target for 3 sec.",
                   "spellId": 12311
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132357.jpg"
+              ]
             },
             {
               "id": 105964,
@@ -13512,8 +13503,7 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
+              ]
             },
             {
               "id": 104727,
@@ -13543,8 +13533,7 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
+              ]
             },
             {
               "id": 104726,
@@ -13562,8 +13551,7 @@
                   "description": "When activated, your next Nature spell with a casting time less than 10 sec. becomes an instant cast spell.",
                   "spellId": 16188
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
+              ]
             },
             {
               "id": 104725,
