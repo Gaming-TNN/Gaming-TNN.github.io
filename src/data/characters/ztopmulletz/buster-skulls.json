@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T21:30:59.797Z",
+  "fetchedAt": "2026-12-26T21:45:58.041Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798274576000,
+    "last_login_timestamp": 1798321483000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -250,8 +250,8 @@
           }
         },
         "durability": {
-          "value": 47,
-          "display_string": "Durability 47 / 70"
+          "value": 68,
+          "display_string": "Durability 68 / 70"
         }
       },
       {
@@ -554,8 +554,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 60,
-          "display_string": "Durability 60 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -833,8 +833,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 107,
-          "display_string": "Durability 107 / 135"
+          "value": 134,
+          "display_string": "Durability 134 / 135"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 40"
+          "value": 39,
+          "display_string": "Durability 39 / 40"
         }
       },
       {
@@ -1156,8 +1156,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 78,
-          "display_string": "Durability 78 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -1304,8 +1304,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1436,8 +1436,8 @@
           }
         },
         "durability": {
-          "value": 30,
-          "display_string": "Durability 30 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1631,8 +1631,8 @@
           "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 38,
-          "display_string": "Durability 38 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2238,8 +2238,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 83,
-          "display_string": "Durability 83 / 105"
+          "value": 103,
+          "display_string": "Durability 103 / 105"
         }
       },
       {
@@ -2391,8 +2391,8 @@
           }
         },
         "durability": {
-          "value": 69,
-          "display_string": "Durability 69 / 100"
+          "value": 99,
+          "display_string": "Durability 99 / 100"
         }
       },
       {
@@ -2511,8 +2511,8 @@
           }
         },
         "durability": {
-          "value": 210,
-          "display_string": "Durability 210 / 240"
+          "value": 236,
+          "display_string": "Durability 236 / 240"
         }
       },
       {
@@ -4329,7 +4329,7 @@
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.8003,
+      "value": 4.8403,
       "rating_normalized": 0
     },
     "ranged_haste": {
