@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T08:01:06.778Z",
+  "fetchedAt": "2026-12-26T08:16:14.919Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4646,7 +4646,8 @@
                   "description": "Reduces your target's resistance to all your spells by 15 and reduces the threat caused by your Arcane spells by 30%.",
                   "spellId": 11210
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135894.jpg"
             },
             {
               "id": 105811,
@@ -4669,7 +4670,8 @@
                   "description": "Increases all your resistances by 10 and causes all spells you fully resist to restore 2% of your total mana. Cannot trigger more often than 1 time per sec.",
                   "spellId": 29441
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136011.jpg"
             },
             {
               "id": 105810,
@@ -4709,7 +4711,8 @@
                   "description": "Gives you a 10% chance of entering a Clearcasting state after any damage spell hits a target.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 11213
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
             },
             {
               "id": 105809,
@@ -7629,7 +7632,8 @@
                   "description": "Improves your chance to hit by 5% and reduces all threat you generate by 20%.",
                   "spellId": 18174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136230.jpg"
             },
             {
               "id": 105924,
@@ -7667,7 +7671,8 @@
                   "description": "Reduces the casting time of your Corruption spell by 2 sec and increases the damage it deals by 10%.",
                   "spellId": 17810
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136118.jpg"
             },
             {
               "id": 105923,
@@ -7690,7 +7695,8 @@
                   "description": "Increases the range of your Affliction spells by 20%.",
                   "spellId": 18218
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136127.jpg"
             },
             {
               "id": 105922,
@@ -10599,7 +10605,8 @@
                   "description": "Slam the target with your shield, causing 421 to 439 damage, increased by your Block Value, and has a 50% chance of dispelling 1 magic effect on the target. Causes a very high amount of threat.",
                   "spellId": 23922
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg"
             }
           ]
         }
@@ -10654,7 +10661,8 @@
                   "description": "While Aspect of the Hawk is active, Auto Shot has a 10% chance of increasing ranged attack speed by 30% for 12 sec. While Aspect of the Beast is active, all melee auto attacks have a 10% chance of increasing melee attack speed by 30% for 12 sec.",
                   "spellId": 19552
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136076.jpg"
             },
             {
               "id": 104976,
@@ -10692,7 +10700,8 @@
                   "description": "Increases the Health and Armor of your pets by 15%.",
                   "spellId": 19583
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136080.jpg"
             },
             {
               "id": 104975,
