@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T17:31:10.240Z",
+  "fetchedAt": "2026-12-26T17:46:14.220Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3758,7 +3758,8 @@
                   "description": "A strike that becomes active after parrying an opponent's attack.  This attack deals 150% weapon damage and disarms the target for 6 sec.",
                   "spellId": 14251
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
             },
             {
               "id": 105759,
@@ -3781,7 +3782,8 @@
                   "description": "Increases the Energy cost reduction of your Poised ability by 10.",
                   "spellId": 1329265
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132296.jpg"
             },
             {
               "id": 105733,
@@ -3804,7 +3806,8 @@
                   "description": "Gives your Kick ability a 100% chance to Silence the target for 2 sec.",
                   "spellId": 13754
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 108100,
@@ -6694,7 +6697,8 @@
                   "description": "Reduces all spell damage taken by 10%.",
                   "spellId": 27900
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135976.jpg"
             },
             {
               "id": 105863,
@@ -6734,7 +6738,8 @@
                   "description": "Reduces the casting time of your Smite, Holy Fire, Heal, and Greater Heal spells by 0.5 sec.",
                   "spellId": 18530
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135971.jpg"
             },
             {
               "id": 105862,
@@ -6752,7 +6757,8 @@
                   "description": "Causes an explosion of holy light around the caster, causing 46 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 105 to 114. These effects cause no threat.",
                   "spellId": 15237
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135922.jpg"
             },
             {
               "id": 105861,
@@ -9720,7 +9726,8 @@
                   "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
                   "spellId": 12322
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
             },
             {
               "id": 105953,
@@ -9748,7 +9755,8 @@
                   "description": "Increases your chance to hit with off-hand attacks by 10%.",
                   "spellId": 1323963
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236309.jpg"
             },
             {
               "id": 105935,
@@ -9766,7 +9774,8 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
             },
             {
               "id": 105934,
@@ -12758,7 +12767,8 @@
                   "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
                   "spellId": 415140
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136055.jpg"
             },
             {
               "id": 104751,
@@ -12786,7 +12796,8 @@
                   "description": "Increases the damage done by your Lightning Shield orbs by 15%.",
                   "spellId": 16261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136051.jpg"
             },
             {
               "id": 104750,
@@ -12814,7 +12825,8 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
             },
             {
               "id": 104749,
