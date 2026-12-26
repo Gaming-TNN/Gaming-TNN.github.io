@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T02:01:21.503Z",
+  "fetchedAt": "2026-12-26T02:16:21.235Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3598,8 +3598,7 @@
                   "description": "Increases your Dodge chance by 5%.",
                   "spellId": 13712
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136047.jpg"
+              ]
             },
             {
               "id": 105719,
@@ -3627,8 +3626,7 @@
                   "description": "Increases the critical strike chance of your Backstab by 30% and your Mutilate by 15%, and gives Backstab a 45% chance to add an additional Combo Point.",
                   "spellId": 1224716
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132090.jpg"
+              ]
             },
             {
               "id": 105738,
@@ -3658,8 +3656,7 @@
                   "description": "Increases your Parry chance by 6%.",
                   "spellId": 13713
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
+              ]
             },
             {
               "id": 105737,
@@ -5376,7 +5373,8 @@
                   "description": "Non-periodic critical strikes with Fireball, Frostfire Bolt, Fire Blast, and Scorch reduce the cast time of your next Pyroblast cast within 20 sec by 25%, stacking up to 3 times. Fire Blast grants an additional stack every time it deals damage.",
                   "spellId": 400624
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135809.jpg"
             },
             {
               "id": 105785,
@@ -5404,7 +5402,8 @@
                   "description": "Your Fire and Frost critical strikes will refund 30% of their base mana cost.",
                   "spellId": 29074
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135820.jpg"
             },
             {
               "id": 105784,
@@ -5434,7 +5433,8 @@
                   "description": "Increases the critical strike chance of your Fire spells by 6%.",
                   "spellId": 11115
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg"
             },
             {
               "id": 105783,
@@ -6498,8 +6498,7 @@
                   "description": "Your heals from Flash Heal, Lesser Heal, Heal, Greater Heal, and Penance gain 10% increased critical strike chance when cast on targets with Weakened Soul, and reduce the remaining duration of Weakened Soul on their target by 5 sec.",
                   "spellId": 425280
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135923.jpg"
+              ]
             },
             {
               "id": 105840,
@@ -6527,8 +6526,7 @@
                   "description": "Your non-periodic critical heals create a protective shield on the target, absorbing 15% of the amount healed. Shields up to 1,200 damage and lasts 12 sec.",
                   "spellId": 431622
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237539.jpg"
+              ]
             },
             {
               "id": 105836,
@@ -6548,8 +6546,7 @@
                   "description": "Infuses the Priest and their target with power, increasing their spell damage and healing done by 20% for 15 sec.",
                   "spellId": 10060
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135939.jpg"
+              ]
             }
           ]
         },
@@ -8365,7 +8362,8 @@
                   "description": "Reduces the casting time of your Imp, Voidwalker, Succubus, Incubus, and Felhunter Summoning spells by 4 sec and the Mana cost by 40%.",
                   "spellId": 18709
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136164.jpg"
             },
             {
               "id": 105897,
@@ -8409,7 +8407,8 @@
                   "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
                   "spellId": 18708
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg"
             },
             {
               "id": 105896,
@@ -9481,8 +9480,7 @@
                   "description": "Gives your melee weapon attacks a benefit depending on the weapon.\r\n\r\n    Axe/Polearm: Increases your\r\n    critical strike chance by 5%.\r\n\r\n    Mace/Staff: Your attacks ignore\r\n    15% of your target's armor.\r\n\r\n    Sword: Your successful melee \r\n    attacks have a 5% chance to \r\n    trigger an extra attack on the \r\n    target.",
                   "spellId": 1290261
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1085608.jpg"
+              ]
             },
             {
               "id": 110858,
@@ -9505,8 +9503,7 @@
                   "description": "Reduces the cooldown of your Slam ability by 5.0 sec, the cast time and global cooldown by 0.50 sec, and Slam no longer interrupts or delays your melee swing.",
                   "spellId": 12862
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
+              ]
             },
             {
               "id": 105942,
@@ -9555,8 +9552,7 @@
                   "description": "A vicious strike that deals 150% weapon damage plus 127 and wounds the target, reducing the effectiveness of any healing by 50% for 10 sec.",
                   "spellId": 12294
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132355.jpg"
+              ]
             }
           ]
         },
@@ -11386,7 +11382,8 @@
                   "description": "You deal 15% increased damage with all attacks while you do not have an active pet.",
                   "spellId": 415370
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132266.jpg"
             },
             {
               "id": 105004,
@@ -11406,7 +11403,8 @@
                   "description": "Increases the Ranged Attack Power of party or raid members within 45 yds by 15.",
                   "spellId": 1299346
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132329.jpg"
             },
             {
               "id": 105002,
@@ -11446,7 +11444,8 @@
                   "description": "Increases the critical strike damage bonus on all ranged abilities by 30%.",
                   "spellId": 19485
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132271.jpg"
             },
             {
               "id": 104999,
@@ -12571,8 +12570,7 @@
                   "description": "Increases the critical strike damage bonus of your Searing and Magma Totems and your Fire, Frost, and Nature spells by 100%.",
                   "spellId": 16089
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
+              ]
             },
             {
               "id": 104758,
@@ -12592,8 +12590,7 @@
                   "description": "Gain mastery over Lightning, reducing the cast time of your Lightning Bolt spell by 0.5 sec, and removing the cooldown from your Chain Lightning spell. Lasts 15 sec.",
                   "spellId": 16166
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136111.jpg"
+              ]
             }
           ]
         },
@@ -12626,8 +12623,7 @@
                   "description": "Increases the health of your Stoneclaw Totem by 50% and the radius of your Earthbind Totem by 20%.",
                   "spellId": 16043
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
+              ]
             },
             {
               "id": 104753,
