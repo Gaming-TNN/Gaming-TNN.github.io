@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T22:16:21.997Z",
+  "fetchedAt": "2026-12-26T22:25:08.394Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6255,8 +6255,7 @@
                   "description": "Gives you a 100% chance to gain Focused Casting for 6 sec after being the victim of a melee or ranged critical strike. The Focused Casting effect prevents you from losing casting time when taking damage and increases your resistance to Interrupt effects by 20%.",
                   "spellId": 14531
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136107.jpg"
+              ]
             },
             {
               "id": 105842,
@@ -6303,8 +6302,7 @@
                   "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
                   "spellId": 14751
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg"
+              ]
             },
             {
               "id": 105846,
@@ -9250,8 +9248,7 @@
                   "description": "Tactical Mastery lets you retain up to an additional 15 Rage when you change stances.",
                   "spellId": 12295
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
+              ]
             },
             {
               "id": 105952,
@@ -9274,8 +9271,7 @@
                   "description": "Increases the critical strike chance of your Overpower ability by 50%.",
                   "spellId": 12290
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135275.jpg"
+              ]
             },
             {
               "id": 105951,
@@ -9295,8 +9291,7 @@
                   "description": "Generates 1 Rage every 3 sec while in combat, and reduces Rage loss while out of combat by 30%.",
                   "spellId": 12296
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135881.jpg"
+              ]
             },
             {
               "id": 105950,
@@ -12340,8 +12335,7 @@
                   "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
                   "spellId": 16038
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
+              ]
             },
             {
               "id": 104768,
@@ -12359,8 +12353,7 @@
                   "description": "Gives you a 10% chance to enter a Clearcasting state after casting any Fire, Frost, or Nature damage spell.  The Clearcasting state reduces the mana cost of your next damage spell by 100%.",
                   "spellId": 16164
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136170.jpg"
+              ]
             },
             {
               "id": 104765,
