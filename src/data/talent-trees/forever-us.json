@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-26T18:01:03.251Z",
+  "fetchedAt": "2026-12-26T18:16:15.141Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3825,7 +3825,8 @@
                   "description": "Reduces the Energy cost of your Eviscerate ability by 15.",
                   "spellId": 1310711
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135345.jpg"
             },
             {
               "id": 105726,
@@ -3850,7 +3851,8 @@
                   "description": "Reduces the chance for your attacks to be Dodged or Parried by 2%.",
                   "spellId": 30919
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135882.jpg"
             },
             {
               "id": 105730,
@@ -3878,7 +3880,8 @@
                   "description": "Increases the damage of your Sinister Strike and Eviscerate abilities by 30%.",
                   "spellId": 18427
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
             },
             {
               "id": 113635,
@@ -9723,7 +9726,8 @@
                   "description": "Gives you a 60% chance to generate 1 additional Rage when you deal melee damage with a weapon.",
                   "spellId": 12322
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136097.jpg"
             },
             {
               "id": 105953,
@@ -9751,7 +9755,8 @@
                   "description": "Increases your chance to hit with off-hand attacks by 10%.",
                   "spellId": 1323963
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236309.jpg"
             },
             {
               "id": 105935,
@@ -9769,7 +9774,8 @@
                   "description": "Causes all enemies within 10 yds to be Dazed, reducing movement speed by 50% for 6 sec.",
                   "spellId": 12323
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136147.jpg"
             },
             {
               "id": 105934,
@@ -12761,7 +12767,8 @@
                   "description": "Increases your Attack Power by an amount equal to 100% of your Intellect.",
                   "spellId": 415140
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136055.jpg"
             },
             {
               "id": 104751,
@@ -12789,7 +12796,8 @@
                   "description": "Increases the damage done by your Lightning Shield orbs by 15%.",
                   "spellId": 16261
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136051.jpg"
             },
             {
               "id": 104750,
