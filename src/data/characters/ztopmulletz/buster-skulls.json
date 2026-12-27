@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T20:30:59.494Z",
+  "fetchedAt": "2026-12-27T20:45:57.526Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 49,
-    "experience": 24555,
+    "experience": 25509,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798361506000,
+    "last_login_timestamp": 1798404267000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -332,8 +332,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 48,
-          "display_string": "Durability 48 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -653,8 +653,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -934,8 +934,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 73,
-          "display_string": "Durability 73 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1065,8 +1065,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1278,8 +1278,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 50,
-          "display_string": "Durability 50 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1426,8 +1426,8 @@
           }
         },
         "durability": {
-          "value": 22,
-          "display_string": "Durability 22 / 55"
+          "value": 55,
+          "display_string": "Durability 55 / 55"
         }
       },
       {
@@ -1558,8 +1558,8 @@
           }
         },
         "durability": {
-          "value": 16,
-          "display_string": "Durability 16 / 40"
+          "value": 40,
+          "display_string": "Durability 40 / 40"
         }
       },
       {
@@ -1755,8 +1755,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 26,
-          "display_string": "Durability 26 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2288,23 +2288,6 @@
           },
           "id": 9639
         },
-        "enchantments": [
-          {
-            "display_string": "Weighted +6",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Solid Weightstone",
-              "id": 7965
-            },
-            "enchantment_id": 484,
-            "enchantment_slot": {
-              "id": 1,
-              "type": "TEMPORARY"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2402,8 +2385,8 @@
           "item_modified_appearance_id": 317388
         },
         "durability": {
-          "value": 76,
-          "display_string": "Durability 76 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2555,8 +2538,8 @@
           }
         },
         "durability": {
-          "value": 62,
-          "display_string": "Durability 62 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2675,8 +2658,8 @@
           }
         },
         "durability": {
-          "value": 172,
-          "display_string": "Durability 172 / 240"
+          "value": 240,
+          "display_string": "Durability 240 / 240"
         }
       },
       {
@@ -4463,16 +4446,16 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 483,
-    "main_hand_damage_min": 178.36502,
-    "main_hand_damage_max": 237.76501,
+    "attack_power": 511,
+    "main_hand_damage_min": 177.70502,
+    "main_hand_damage_max": 237.10503,
     "main_hand_speed": 2.7,
-    "main_hand_dps": 77.06112,
+    "main_hand_dps": 76.81667,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
     "off_hand_dps": 0,
-    "spell_power": 8,
+    "spell_power": 24,
     "spell_penetration": 0,
     "spell_crit": {
       "rating_bonus": 0.5,
@@ -4544,13 +4527,13 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 227,
-    "ranged_damage_min": 79.67143,
-    "ranged_damage_max": 119.27143,
+    "ranged_attack_power": 255,
+    "ranged_damage_min": 84.071434,
+    "ranged_damage_max": 123.67143,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
-    "spell_healing": 8,
+    "spell_healing": 24,
     "melee_hit": {
       "rating_bonus": 2.2,
       "value": 2.2,
