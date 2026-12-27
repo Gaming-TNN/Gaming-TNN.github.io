@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T16:01:05.702Z",
+  "fetchedAt": "2026-12-27T16:16:06.207Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5257,7 +5257,8 @@
                   "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
                   "spellId": 11108
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg"
             },
             {
               "id": 105790,
@@ -11713,8 +11714,7 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104993,
