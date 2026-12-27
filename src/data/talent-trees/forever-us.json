@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-27T15:46:13.125Z",
+  "fetchedAt": "2026-12-27T16:01:05.702Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5257,8 +5257,7 @@
                   "description": "Increases the critical strike chance of your Flamestrike spell by 15%.",
                   "spellId": 11108
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135826.jpg"
+              ]
             },
             {
               "id": 105790,
