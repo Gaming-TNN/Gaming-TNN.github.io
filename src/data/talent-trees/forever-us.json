@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T13:01:16.376Z",
+  "fetchedAt": "2026-12-28T13:16:05.133Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4287,8 +4287,7 @@
                   "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
                   "spellId": 14183
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136183.jpg"
+              ]
             },
             {
               "id": 105752,
@@ -4318,8 +4317,7 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
+              ]
             },
             {
               "id": 105753,
@@ -4342,8 +4340,7 @@
                   "description": "Reduces the cooldown of your Vanish and Blind abilities by 90 sec.",
                   "spellId": 13981
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135994.jpg"
+              ]
             },
             {
               "id": 105754,
@@ -10170,8 +10167,7 @@
                   "description": "Increases your chance to Block attacks with your shield by 5% and grants you a 100% chance to generate 5 Rage when you Block.",
                   "spellId": 12298
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134952.jpg"
+              ]
             },
             {
               "id": 113570,
@@ -13178,8 +13174,7 @@
                   "description": "Reduces the casting time of your Healing Wave spell by 0.5 sec.",
                   "spellId": 16182
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136052.jpg"
+              ]
             },
             {
               "id": 104729,
@@ -13217,8 +13212,7 @@
                   "description": "Reduces the Mana cost of your healing spells by 10% and improves your chance to hit by 5%.",
                   "spellId": 16179
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135859.jpg"
+              ]
             },
             {
               "id": 104734,
@@ -13246,8 +13240,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 1223033
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136090.jpg"
+              ]
             },
             {
               "id": 104736,
