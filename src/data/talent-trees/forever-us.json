@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T15:46:17.780Z",
+  "fetchedAt": "2026-12-28T16:01:04.048Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -7468,8 +7468,7 @@
                   "description": "Reduces the mana cost of your Devouring Plague by 50%.\r\n\r\nTargets that die while Devouring Plague is active spreads it, jumping to 2 nearby enemies within 10 yds for the remaining duration.\r\n",
                   "spellId": 1309950
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/252996.jpg"
+              ]
             },
             {
               "id": 110854,
@@ -7492,8 +7491,7 @@
                   "description": "Increases Shadow Word: Death's critical strike chance on targets at or below 20% health by 30%.",
                   "spellId": 1310076
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136149.jpg"
+              ]
             },
             {
               "id": 105818,
@@ -7531,8 +7529,7 @@
                   "description": "Increases your Shadow damage done by 10%.",
                   "spellId": 15259
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 105817,
@@ -13493,8 +13490,7 @@
                   "description": "Increases the effect of your Mana Spring Totem by 25% and increases the effect of your Healing Stream Totem by 50%.",
                   "spellId": 16187
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136053.jpg"
+              ]
             },
             {
               "id": 104728,
@@ -13512,8 +13508,7 @@
                   "description": "Summons a Mana Tide Totem with 5 health at the feet of the caster for 12 sec that restores 110 mana every 3 seconds to group members within 30 yards.",
                   "spellId": 16190
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135861.jpg"
+              ]
             },
             {
               "id": 104727,
@@ -13543,8 +13538,7 @@
                   "description": "Increases the amount healed by your Healing Wave spell by 25%.",
                   "spellId": 29206
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136044.jpg"
+              ]
             },
             {
               "id": 104726,
