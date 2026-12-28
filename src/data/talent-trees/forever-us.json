@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-28T08:16:22.136Z",
+  "fetchedAt": "2026-12-28T08:32:02.863Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -6958,8 +6958,7 @@
                   "description": "Upon death, the priest becomes the Spirit of Redemption for 15 sec.  The Spirit of Redemption cannot move, attack, be attacked or targeted by any spells or effects.  While in this form the priest can cast any healing spell free of cost.  When the effect ends, the priest dies.",
                   "spellId": 20711
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132864.jpg"
+              ]
             },
             {
               "id": 105853,
@@ -6997,8 +6996,7 @@
                   "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
                   "spellId": 14901
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg"
+              ]
             },
             {
               "id": 105852,
