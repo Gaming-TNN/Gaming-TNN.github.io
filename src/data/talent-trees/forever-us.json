@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T01:46:10.951Z",
+  "fetchedAt": "2026-12-29T02:01:03.331Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3658,8 +3658,7 @@
                   "description": "Increases your Parry chance by 6%.",
                   "spellId": 13713
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132269.jpg"
+              ]
             },
             {
               "id": 105737,
@@ -3689,8 +3688,7 @@
                   "description": "Improves your chance to hit by 3%.",
                   "spellId": 13705
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132222.jpg"
+              ]
             },
             {
               "id": 105732,
@@ -3713,8 +3711,7 @@
                   "description": "Gives a 100% chance to remove all movement impairing effects when you activate your Sprint ability.",
                   "spellId": 13743
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132307.jpg"
+              ]
             },
             {
               "id": 105736,
@@ -12460,8 +12457,7 @@
                   "description": "Your Earthbind Totem Immobilizes nearby targets for 5 sec when cast.",
                   "spellId": 1222988
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104761,
