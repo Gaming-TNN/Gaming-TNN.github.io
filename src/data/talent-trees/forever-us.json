@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T15:16:13.190Z",
+  "fetchedAt": "2026-12-29T15:31:10.546Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -1933,7 +1933,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with Holy energy, causing 211 to 220 Holy damage to an enemy, or 480 to 501 healing to an ally.",
+                  "description": "Blasts the target with Holy energy, causing 209 to 218 Holy damage to an enemy, or 479 to 500 healing to an ally.",
                   "spellId": 1311606
                 }
               ],
@@ -2768,7 +2768,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 108 to 115 Holy damage, 217 to 226 if the target is stunned or incapacitated.",
+                  "description": "Gives the Paladin a chance to deal additional Holy damage equal to 70% of normal weapon damage.  Only one Seal can be active on the Paladin at any one time.  Lasts 30 sec.\r\n\r\nUnleashing this Seal's energy will judge an enemy, instantly causing 108 to 114 Holy damage, 221 to 226 if the target is stunned or incapacitated.",
                   "spellId": 20375
                 }
               ],
@@ -4806,7 +4806,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Blasts the target with energy, dealing 175 to 179 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
+                  "description": "Blasts the target with energy, dealing 183 to 189 Arcane damage. Each time you cast Arcane Blast, you gain 12% of your Intellect as Spell Damage and the mana cost of Arcane Blast is increased by 100%. Effect stacks up to 4 times and lasts 18 sec from time of initial application.",
                   "spellId": 400574
                 }
               ],
@@ -4906,7 +4906,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 479 to 490 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
+                  "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 451 to 494 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
               ],
@@ -5107,8 +5107,7 @@
                   "description": "Reduces the casting time of your Fireball, Frostfire Bolt, and Arcane Wrath spells by 0.5 sec.",
                   "spellId": 11069
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135812.jpg"
+              ]
             },
             {
               "id": 105794,
@@ -5146,8 +5145,7 @@
                   "description": "Your critical strikes from Fire damage spells cause the target to burn for an additional 40% of your spell's damage over 4 sec.",
                   "spellId": 11119
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135818.jpg"
+              ]
             },
             {
               "id": 105793,
@@ -5170,8 +5168,7 @@
                   "description": "Increases the range of your Fire spells by 6 yards.",
                   "spellId": 11100
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135815.jpg"
+              ]
             },
             {
               "id": 105792,
@@ -5275,7 +5272,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Hurls an immense fiery boulder that causes 456 to 472 Fire damage and an additional 236 Fire damage over 12 sec.",
+                  "description": "Hurls an immense fiery boulder that causes 438 to 456 Fire damage and an additional 236 Fire damage over 12 sec.",
                   "spellId": 11366
                 }
               ],
@@ -5452,7 +5449,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 191 to 222 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
+                  "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
               ],
@@ -6754,7 +6751,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Causes an explosion of holy light around the caster, causing 46 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 106 to 115. These effects cause no threat.",
+                  "description": "Causes an explosion of holy light around the caster, causing 47 to 52 Holy damage to all enemy targets within 10 yards and healing all party members within 10 yards for 104 to 113. These effects cause no threat.",
                   "spellId": 15237
                 }
               ],
@@ -8079,8 +8076,7 @@
                   "description": "Increases the amount of health transferred by your Health Funnel spell by 40%, reduces its health cost by 30%, and reduces all threat your Health Funnel generates by 100%. Allows Health Funnel to be used regardless of your demon's health.",
                   "spellId": 18703
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136168.jpg"
+              ]
             },
             {
               "id": 105908,
@@ -8108,8 +8104,7 @@
                   "description": "Increases the damage of your Imp's Firebolt spell by 30% and the effect of its Fire Shield spell by 30%.",
                   "spellId": 18694
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136218.jpg"
+              ]
             },
             {
               "id": 105907,
@@ -8147,8 +8142,7 @@
                   "description": "Increases your total Stamina by 15%.",
                   "spellId": 18697
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136172.jpg"
+              ]
             },
             {
               "id": 105906,
@@ -8857,7 +8851,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Instantly blasts the target for 203 to 221 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
+                  "description": "Instantly blasts the target for 197 to 218 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
               ],
@@ -8938,7 +8932,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 215 to 263 Fire damage and consuming your Immolate effect.",
+                  "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 234 to 234 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
               ],
@@ -9076,7 +9070,7 @@
               "ranks": [
                 {
                   "rank": 1,
-                  "description": "Deals 317 to 358 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
+                  "description": "Deals 335 to 360 Fire damage to your target and an additional 25% damage if the target is afflicted by Immolate.",
                   "spellId": 412758
                 }
               ],
@@ -11081,8 +11075,7 @@
                   "description": "Send your pet into a rage causing 50% additional damage for 18 sec.  While enraged, the beast does not feel pity or remorse or fear and it cannot be stopped unless killed.",
                   "spellId": 19574
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132127.jpg"
+              ]
             }
           ]
         },
@@ -11120,8 +11113,7 @@
                   "description": "Increases the range of your ranged weapons by 6 yards.",
                   "spellId": 19498
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132327.jpg"
+              ]
             },
             {
               "id": 105012,
@@ -11159,8 +11151,7 @@
                   "description": "Gives your Concussive Shot a 20% chance to stun the target for 3 sec.",
                   "spellId": 19407
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
+              ]
             },
             {
               "id": 105011,
