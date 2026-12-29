@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T14:46:32.568Z",
+  "fetchedAt": "2026-12-29T15:01:04.488Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5831,8 +5831,7 @@
                   "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
                   "spellId": 16757
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg"
+              ]
             },
             {
               "id": 105769,
@@ -5850,8 +5849,7 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
+              ]
             },
             {
               "id": 105768,
@@ -5879,8 +5877,7 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
+              ]
             },
             {
               "id": 105765,
@@ -8860,8 +8857,7 @@
                   "description": "Instantly blasts the target for 203 to 221 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136191.jpg"
+              ]
             },
             {
               "id": 105882,
@@ -11859,8 +11855,7 @@
                   "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
                   "spellId": 19290
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
+              ]
             },
             {
               "id": 104986,
@@ -11880,8 +11875,7 @@
                   "description": "When activated, increases your Dodge and Parry chance by 25% for 10 sec.",
                   "spellId": 19263
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
+              ]
             },
             {
               "id": 104988,
@@ -11904,8 +11898,7 @@
                   "description": "Increases your chance to hit with your Trap and Feign Death abilities by 10%.",
                   "spellId": 19376
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132149.jpg"
+              ]
             },
             {
               "id": 110861,
