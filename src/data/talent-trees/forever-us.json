@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T22:46:05.708Z",
+  "fetchedAt": "2026-12-29T23:01:20.429Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -2891,8 +2891,7 @@
                   "description": "Reduces the cast time of your Turn Undead spell by 1.0 sec, its cooldown by 10 sec, and allows it to affect Demons.",
                   "spellId": 1328370
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135983.jpg"
+              ]
             },
             {
               "id": 105694,
@@ -2943,8 +2942,7 @@
                   "description": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
                   "spellId": 20049
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
+              ]
             },
             {
               "id": 110882,
@@ -2982,8 +2980,7 @@
                   "description": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
                   "spellId": 1311084
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg"
+              ]
             },
             {
               "id": 105692,
@@ -4930,7 +4927,8 @@
                   "description": "When activated, your next Mage spell with a casting time less than 10 sec becomes an instant cast spell.",
                   "spellId": 12043
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136031.jpg"
             },
             {
               "id": 105800,
@@ -4968,7 +4966,8 @@
                   "description": "Increases your Intellect by 10% and increases the critical strike damage bonus of your Arcane spells by 100%.",
                   "spellId": 11232
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
             },
             {
               "id": 105799,
@@ -4996,7 +4995,8 @@
                   "description": "Increases the damage done by your spells by 3% and your critical strike chance by 3%.",
                   "spellId": 15058
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136222.jpg"
             },
             {
               "id": 105798,
@@ -5828,8 +5828,7 @@
                   "description": "Increases the range of your Frostbolt, Ice Lance, and Blizzard spells and the radius of your Frost Nova and Cone of Cold spells by 20%.",
                   "spellId": 16757
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136141.jpg"
+              ]
             },
             {
               "id": 105769,
@@ -5847,8 +5846,7 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
+              ]
             },
             {
               "id": 105768,
@@ -5876,8 +5874,7 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
+              ]
             },
             {
               "id": 105765,
@@ -7932,7 +7929,8 @@
                   "description": "Reduces the target's movement speed by 30% for 12 sec.  Only one Curse per Warlock can be active on any one target.",
                   "spellId": 18223
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136162.jpg"
             },
             {
               "id": 105912,
@@ -7952,7 +7950,8 @@
                   "description": "Transfers 27 health from the target to the caster every 3 sec.  Lasts 30 sec.",
                   "spellId": 18265
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136188.jpg"
             },
             {
               "id": 105911,
@@ -8855,8 +8854,7 @@
                   "description": "Instantly blasts the target for 197 to 218 Shadow damage.  If a non-trivial target dies within 8 sec of being hit with Shadowburn, the caster gains a Soul Shard.",
                   "spellId": 17877
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136191.jpg"
+              ]
             },
             {
               "id": 105882,
@@ -8886,8 +8884,7 @@
                   "description": "Gives your Destruction spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 18135
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg"
+              ]
             },
             {
               "id": 105879,
@@ -8915,8 +8912,7 @@
                   "description": "Increases the critical strike chance of your Searing Pain spell by 10% and the damage done by all your Destruction spells by 10%.",
                   "spellId": 17927
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
+              ]
             },
             {
               "id": 105880,
@@ -10921,7 +10917,8 @@
                   "description": "Increases the critical strike chance of your pets and hawks by 10%.",
                   "spellId": 19598
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134297.jpg"
             },
             {
               "id": 104966,
@@ -10939,7 +10936,8 @@
                   "description": "Command a hawk to dive-bomb your targeted enemy, dealing 44 Physical damage and continuing its assault for 18 sec. Only 2 hawks can be active at once. Summon Hawk shares its cooldown with Arcane Shot.",
                   "spellId": 1293241
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132158.jpg"
             },
             {
               "id": 104965,
@@ -10962,7 +10960,8 @@
                   "description": "While your pet is active, you and your pet will regenerate 1% of total health every 5 sec.",
                   "spellId": 19578
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132121.jpg"
             },
             {
               "id": 104964,
@@ -11896,8 +11895,7 @@
                   "description": "Increases your chance to hit with your Trap and Feign Death abilities by 10%.",
                   "spellId": 19376
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132149.jpg"
+              ]
             },
             {
               "id": 110861,
@@ -11935,8 +11933,7 @@
                   "description": "Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%.",
                   "spellId": 1310627
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
+              ]
             },
             {
               "id": 104989,
@@ -11956,8 +11953,7 @@
                   "description": "A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 13 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
                   "spellId": 19306
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
+              ]
             },
             {
               "id": 104983,
