@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-29T20:46:20.421Z",
+  "fetchedAt": "2026-12-29T21:01:18.565Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -2943,7 +2943,8 @@
                   "description": "Increases your Physical and Holy damage dealt by 3% for 30 sec after landing a non-periodic critical strike.  Stacks up to 5 times.",
                   "spellId": 20049
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132275.jpg"
             },
             {
               "id": 110882,
@@ -2981,7 +2982,8 @@
                   "description": "Increases your spell damage by up to 60% of your Intellect, and reduces the cast time of your Hammer of Wrath by 1.0 sec.",
                   "spellId": 1311084
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236251.jpg"
             },
             {
               "id": 105692,
@@ -3001,7 +3003,8 @@
                   "description": "Your melee attacks store a copy of your active Seal for 15 sec, stacking up to 3 times. Landing an attack with a different Seal consumes all stacks, giving the stored Seal its normal chance to activate once per stack.",
                   "spellId": 1310735
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135878.jpg"
             }
           ]
         }
@@ -5433,8 +5436,7 @@
                   "description": "Increases the critical strike chance of your Fire spells by 6%.",
                   "spellId": 11115
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136115.jpg"
+              ]
             },
             {
               "id": 105783,
@@ -5452,8 +5454,7 @@
                   "description": "A wave of flame radiates outward from the caster, damaging all enemies caught within the blast for 193 to 228 Fire damage, and Dazing them for 50% reduced movement speed for 6 sec.",
                   "spellId": 11113
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135903.jpg"
+              ]
             },
             {
               "id": 105782,
@@ -5481,8 +5482,7 @@
                   "description": "Increases the damage done by your Fire spells by 3% per your Fire effects on the target, up to a maximum increase of 12%. Effects which mix multiple schools of magic do not qualify.",
                   "spellId": 11124
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
+              ]
             },
             {
               "id": 105781,
@@ -5847,7 +5847,8 @@
                   "description": "You become encased in a block of ice, protecting you from all physical attacks and spells for 10 sec, but during that time you cannot attack, move, or cast spells.",
                   "spellId": 11958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135841.jpg"
             },
             {
               "id": 105768,
@@ -5875,7 +5876,8 @@
                   "description": "Increases the critical strike chance of all your spells against Frozen targets by 50%.",
                   "spellId": 11170
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135849.jpg"
             },
             {
               "id": 105765,
@@ -5903,7 +5905,8 @@
                   "description": "Increases the damage dealt by your Cone of Cold spell by 35%.",
                   "spellId": 11190
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135852.jpg"
             },
             {
               "id": 105766,
@@ -8407,8 +8410,7 @@
                   "description": "Your next Imp, Voidwalker, Succubus, Incubus, or Felhunter Summon spell has its casting time reduced by 5.5 sec and its Mana cost reduced by 50%.",
                   "spellId": 18708
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136082.jpg"
+              ]
             },
             {
               "id": 105896,
@@ -8436,8 +8438,7 @@
                   "description": "Your Searing Pain generates 50% less threat and brands the target for 10 sec. Your pet's next 6 attacks against the target deal 90 to 93 Fire or Shadow damage based on the pet. If Shadow damage is dealt, it has high threat.",
                   "spellId": 1293695
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/4226151.jpg"
+              ]
             },
             {
               "id": 105894,
@@ -8465,8 +8466,7 @@
                   "description": "Increases the Attack Power reduction of your Felhunter's Tainted Blood, the healing of its Devour Magic, and the detection level of its Paranoia by 30%, and reduces the cooldown of its Spell Lock by 6 sec.",
                   "spellId": 1225217
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136217.jpg"
+              ]
             },
             {
               "id": 105892,
@@ -8885,7 +8885,8 @@
                   "description": "Gives your Destruction spells a 70% chance to not lose casting time when you take damage.",
                   "spellId": 18135
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135819.jpg"
             },
             {
               "id": 105879,
@@ -8913,7 +8914,8 @@
                   "description": "Increases the critical strike chance of your Searing Pain spell by 10% and the damage done by all your Destruction spells by 10%.",
                   "spellId": 17927
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135827.jpg"
             },
             {
               "id": 105880,
@@ -8933,7 +8935,8 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 234 to 234 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
             },
             {
               "id": 105878,
@@ -11470,8 +11473,7 @@
                   "description": "Afflicting a target with Serpent Sting allows 50% of your Mana Regeneration to continue while casting for 15 sec, increased to 100% when Rapid Killing is consumed.",
                   "spellId": 1223987
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236201.jpg"
+              ]
             },
             {
               "id": 105001,
@@ -11499,8 +11501,7 @@
                   "description": "Increases the damage done by your Multi-Shot, Aimed Shot, and Volley abilities by 15%.",
                   "spellId": 19461
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132330.jpg"
+              ]
             },
             {
               "id": 105000,
@@ -11518,8 +11519,7 @@
                   "description": "A short-range shot that deals 50% weapon damage and disorients the target for 4 sec.  Any damage caused will remove the effect.  Turns off your attack when used.",
                   "spellId": 19503
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132153.jpg"
+              ]
             },
             {
               "id": 104998,
@@ -11934,7 +11934,8 @@
                   "description": "Increases your melee ability critical strike damage by 30% and your Off Hand weapon damage by 50%.",
                   "spellId": 1310627
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132147.jpg"
             },
             {
               "id": 104989,
@@ -11954,7 +11955,8 @@
                   "description": "A strike that becomes active after parrying an opponent's attack. This attack deals 50% weapon damage plus 13 and immobilizes the target for 5 sec. Counterattack cannot be blocked, dodged, or parried.",
                   "spellId": 19306
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132336.jpg"
             },
             {
               "id": 104983,
@@ -11977,7 +11979,8 @@
                   "description": "Reduces the Mana cost of your Trap and melee abilities by 60%, and grants your melee and ranged ability Critical Strikes a 100% chance to allow 50% of your Mana Regeneration to continue while casting for 30 sec.",
                   "spellId": 440529
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132207.jpg"
             },
             {
               "id": 104985,
