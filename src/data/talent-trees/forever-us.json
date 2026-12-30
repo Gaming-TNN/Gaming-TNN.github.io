@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T16:16:16.905Z",
+  "fetchedAt": "2026-12-30T16:31:04.768Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4857,8 +4857,7 @@
                   "description": "Your Counterspell also Silences the target for 4 sec.",
                   "spellId": 11255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135856.jpg"
+              ]
             },
             {
               "id": 105803,
@@ -4888,8 +4887,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 18462
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 113627,
