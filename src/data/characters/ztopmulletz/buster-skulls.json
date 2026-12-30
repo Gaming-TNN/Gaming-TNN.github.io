@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T01:45:54.759Z",
+  "fetchedAt": "2026-12-30T02:00:57.831Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 50,
-    "experience": 95885,
+    "experience": 97035,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798593523000,
+    "last_login_timestamp": 1798595957000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -4602,16 +4602,16 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 518,
-    "main_hand_damage_min": 179.19002,
-    "main_hand_damage_max": 238.59001,
+    "attack_power": 546,
+    "main_hand_damage_min": 185.13002,
+    "main_hand_damage_max": 244.53003,
     "main_hand_speed": 2.7,
-    "main_hand_dps": 77.36667,
+    "main_hand_dps": 79.56667,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
     "off_hand_dps": 0,
-    "spell_power": 8,
+    "spell_power": 24,
     "spell_penetration": 0,
     "spell_crit": {
       "rating_bonus": 0.5,
@@ -4683,13 +4683,13 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 246,
-    "ranged_damage_min": 82.65715,
-    "ranged_damage_max": 122.25715,
+    "ranged_attack_power": 274,
+    "ranged_damage_min": 87.05715,
+    "ranged_damage_max": 126.65715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
-    "spell_healing": 8,
+    "spell_healing": 24,
     "melee_hit": {
       "rating_bonus": 2.2,
       "value": 2.2,
