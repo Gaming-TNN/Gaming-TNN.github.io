@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-30T04:45:54.782Z",
+  "fetchedAt": "2026-12-30T05:00:58.474Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 41,
-    "experience": 27842,
+    "experience": 41801,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798265476000,
+    "last_login_timestamp": 1798606443000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -813,8 +813,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 35"
+          "value": 31,
+          "display_string": "Durability 31 / 35"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 58,
-          "display_string": "Durability 58 / 65"
+          "value": 57,
+          "display_string": "Durability 57 / 65"
         }
       },
       {
@@ -1073,8 +1073,8 @@
           }
         },
         "durability": {
-          "value": 44,
-          "display_string": "Durability 44 / 50"
+          "value": 42,
+          "display_string": "Durability 42 / 50"
         }
       },
       {
@@ -1674,6 +1674,21 @@
             }
           },
           {
+            "display_string": "Weighted +6",
+            "source_item": {
+              "key": {
+                "href": "https://us.api.blizzard.com/data/wow/item/7965?namespace=static-1.60.1_70399-forever-us"
+              },
+              "name": "Solid Weightstone",
+              "id": 7965
+            },
+            "enchantment_id": 484,
+            "enchantment_slot": {
+              "id": 1,
+              "type": "TEMPORARY"
+            }
+          },
+          {
             "display_string": "Windfury 2",
             "enchantment_id": 284,
             "enchantment_slot": {
@@ -1788,8 +1803,8 @@
           }
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 100"
+          "value": 88,
+          "display_string": "Durability 88 / 100"
         }
       },
       {
@@ -2432,7 +2447,7 @@
         },
         "tiers": [
           {
-            "skill_points": 255,
+            "skill_points": 256,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2784,7 +2799,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 11.5543995,
+      "value": 11.594399,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2813,10 +2828,10 @@
       "rating_normalized": 0
     },
     "attack_power": 584,
-    "main_hand_damage_min": 228.48572,
-    "main_hand_damage_max": 276.48572,
+    "main_hand_damage_min": 234.48572,
+    "main_hand_damage_max": 282.48572,
     "main_hand_speed": 3.2,
-    "main_hand_dps": 78.90179,
+    "main_hand_dps": 80.77679,
     "off_hand_damage_min": 42.214287,
     "off_hand_damage_max": 42.214287,
     "off_hand_speed": 2,
@@ -2836,17 +2851,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4343996,
+      "value": 6.4743996,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.6800003,
+      "value": 4.7200003,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.6800003,
+      "value": 4.7200003,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2869,8 +2884,8 @@
       "effective": 75
     },
     "defense": {
-      "base": 197,
-      "effective": 197
+      "base": 198,
+      "effective": 198
     },
     "fire_resistance": {
       "base": 0,
