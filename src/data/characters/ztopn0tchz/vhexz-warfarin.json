@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:30:54.057Z",
+  "fetchedAt": "2026-12-31T00:45:55.057Z",
   "memberSlug": "ztopn0tchz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 41,
-    "experience": 43019,
+    "experience": 89924,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798673069000,
+    "last_login_timestamp": 1798677075000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/vhexz-warfarin/specializations?namespace=profile-forever-us"
     },
@@ -234,8 +234,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -485,8 +485,8 @@
           }
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 60"
+          "value": 52,
+          "display_string": "Durability 52 / 60"
         }
       },
       {
@@ -670,8 +670,8 @@
           }
         },
         "durability": {
-          "value": 87,
-          "display_string": "Durability 87 / 100"
+          "value": 86,
+          "display_string": "Durability 86 / 100"
         }
       },
       {
@@ -813,8 +813,8 @@
           }
         },
         "durability": {
-          "value": 31,
-          "display_string": "Durability 31 / 35"
+          "value": 30,
+          "display_string": "Durability 30 / 35"
         }
       },
       {
@@ -945,8 +945,8 @@
           }
         },
         "durability": {
-          "value": 57,
-          "display_string": "Durability 57 / 65"
+          "value": 53,
+          "display_string": "Durability 53 / 65"
         }
       },
       {
@@ -1073,8 +1073,8 @@
           }
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 50"
+          "value": 41,
+          "display_string": "Durability 41 / 50"
         }
       },
       {
@@ -1205,8 +1205,8 @@
           }
         },
         "durability": {
-          "value": 27,
-          "display_string": "Durability 27 / 30"
+          "value": 25,
+          "display_string": "Durability 25 / 30"
         }
       },
       {
@@ -1334,8 +1334,8 @@
           }
         },
         "durability": {
-          "value": 36,
-          "display_string": "Durability 36 / 40"
+          "value": 35,
+          "display_string": "Durability 35 / 40"
         }
       },
       {
@@ -1803,8 +1803,8 @@
           }
         },
         "durability": {
-          "value": 88,
-          "display_string": "Durability 88 / 100"
+          "value": 85,
+          "display_string": "Durability 85 / 100"
         }
       },
       {
@@ -2447,7 +2447,7 @@
         },
         "tiers": [
           {
-            "skill_points": 257,
+            "skill_points": 259,
             "max_skill_points": 300,
             "tier": {
               "name": "Skinning",
@@ -2491,6 +2491,13 @@
               "id": 2939
             },
             "known_recipes": [
+              {
+                "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/2499?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Barbecued Buzzard Wing",
+                "id": 2499
+              },
               {
                 "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/1901?namespace=static-1.60.1_70399-forever-us"
@@ -2799,7 +2806,7 @@
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 11.594399,
+      "value": 11.634399,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -2851,17 +2858,17 @@
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 6.4743996,
+      "value": 6.5143995,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 0,
-      "value": 4.7200003,
+      "value": 4.76,
       "rating_normalized": 0
     },
     "block": {
       "rating_bonus": 0,
-      "value": 4.7200003,
+      "value": 4.76,
       "rating_normalized": 0
     },
     "ranged_crit": {
@@ -2884,8 +2891,8 @@
       "effective": 75
     },
     "defense": {
-      "base": 198,
-      "effective": 198
+      "base": 199,
+      "effective": 199
     },
     "fire_resistance": {
       "base": 0,

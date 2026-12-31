@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T00:31:02.379Z",
+  "fetchedAt": "2026-12-31T00:46:14.846Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3401,7 +3401,8 @@
                   "description": "Your finishing moves have a 20% chance per Combo Point to restore 25 Energy.",
                   "spellId": 14179
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132340.jpg"
             },
             {
               "id": 105712,
@@ -3421,7 +3422,8 @@
                   "description": "Causes your Shank ability to increase your Poison damage by 30% and your chance to apply Poisons by 20% for 6 sec.",
                   "spellId": 1329328
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135341.jpg"
             },
             {
               "id": 105711,
@@ -3444,7 +3446,8 @@
                   "description": "Enemies Stunned by your Kidney Shot ability take 10% increased damage from your poisons and attacks.",
                   "spellId": 14174
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132298.jpg"
             },
             {
               "id": 105710,
@@ -6300,7 +6303,8 @@
                   "description": "When activated, reduces the Mana cost of your next spell by 100% and increases its critical effect chance by 25% if it is a non-periodic spell and capable of a critical effect.",
                   "spellId": 14751
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135863.jpg"
             },
             {
               "id": 105846,
