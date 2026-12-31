@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T14:17:01.582Z",
+  "fetchedAt": "2026-12-31T14:30:59.506Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5607,8 +5607,7 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
+              ]
             },
             {
               "id": 105777,
@@ -5646,8 +5645,7 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
+              ]
             },
             {
               "id": 105774,
@@ -5698,7 +5696,8 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
             },
             {
               "id": 105776,
@@ -5726,7 +5725,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -11563,8 +11563,7 @@
                   "description": "Increases the damage you deal with ranged weapons by 5%.",
                   "spellId": 19507
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135615.jpg"
+              ]
             },
             {
               "id": 104997,
@@ -11584,8 +11583,7 @@
                   "description": "A long-range shot that deals ranged damage plus 320 and increases the range of your next 3 Shots by 10 yards for 10 sec.",
                   "spellId": 1310687
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/1412205.jpg"
+              ]
             }
           ]
         },
@@ -11633,8 +11631,7 @@
                   "description": "While tracking Beasts, Demons, Dragonkin, Elementals, Giants, Humanoids, or Undead, all damage you deal to the tracked creature type is increased by 5%.",
                   "spellId": 24293
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134154.jpg"
+              ]
             },
             {
               "id": 104995,
