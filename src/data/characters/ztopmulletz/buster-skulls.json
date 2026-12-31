@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T07:15:57.519Z",
+  "fetchedAt": "2026-12-31T07:30:59.500Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 50,
-    "experience": 135242,
+    "level": 51,
+    "experience": 48206,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798688683000,
+    "last_login_timestamp": 1798701596000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -343,8 +343,8 @@
           "item_modified_appearance_id": 310904
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 80"
+          "value": 45,
+          "display_string": "Durability 45 / 80"
         }
       },
       {
@@ -683,8 +683,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 65,
-          "display_string": "Durability 65 / 80"
+          "value": 43,
+          "display_string": "Durability 43 / 80"
         }
       },
       {
@@ -964,36 +964,32 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 115,
-          "display_string": "Durability 115 / 135"
+          "value": 75,
+          "display_string": "Durability 75 / 135"
         }
       },
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/10243?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/250571?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10243
+          "id": 250571
         },
         "slot": {
           "type": "WAIST",
           "name": "Waist"
         },
         "quantity": 1,
-        "context": 0,
-        "bonus_list": [
-          12752
-        ],
         "quality": {
-          "type": "UNCOMMON",
-          "name": "Uncommon"
+          "type": "RARE",
+          "name": "Rare"
         },
-        "name": "Heavy Lamellar Girdle of the Beast",
+        "name": "Officer's Waistguard",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/10243?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/250571?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 10243
+          "id": 250571
         },
         "item_class": {
           "key": {
@@ -1014,13 +1010,13 @@
           "name": "Waist"
         },
         "binding": {
-          "type": "ON_EQUIP",
-          "name": "Binds when equipped"
+          "type": "ON_ACQUIRE",
+          "name": "Binds when picked up"
         },
         "armor": {
-          "value": 275,
+          "value": 324,
           "display": {
-            "display_string": "275 Armor",
+            "display_string": "324 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -1035,9 +1031,9 @@
               "type": "AGILITY",
               "name": "Agility"
             },
-            "value": 7,
+            "value": 10,
             "display": {
-              "display_string": "+7 Agility",
+              "display_string": "+10 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1051,9 +1047,9 @@
               "type": "STRENGTH",
               "name": "Strength"
             },
-            "value": 5,
+            "value": 14,
             "display": {
-              "display_string": "+5 Strength",
+              "display_string": "+14 Strength",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1067,9 +1063,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 12,
+            "value": 13,
             "display": {
-              "display_string": "+12 Stamina",
+              "display_string": "+13 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -1080,18 +1076,18 @@
           }
         ],
         "sell_price": {
-          "value": 5035,
+          "value": 13177,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "0",
-            "silver": "50",
-            "copper": "35"
+            "gold": "1",
+            "silver": "31",
+            "copper": "77"
           }
         },
         "requirements": {
           "level": {
-            "value": 46,
-            "display_string": "Requires Level 46"
+            "value": 50,
+            "display_string": "Requires Level 50"
           }
         },
         "transmog": {
@@ -1106,8 +1102,8 @@
           "item_modified_appearance_id": 159951
         },
         "durability": {
-          "value": 34,
-          "display_string": "Durability 34 / 40"
+          "value": 42,
+          "display_string": "Durability 42 / 45"
         }
       },
       {
@@ -1319,8 +1315,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 82,
-          "display_string": "Durability 82 / 100"
+          "value": 61,
+          "display_string": "Durability 61 / 100"
         }
       },
       {
@@ -1474,8 +1470,8 @@
           "item_modified_appearance_id": 297973
         },
         "durability": {
-          "value": 55,
-          "display_string": "Durability 55 / 65"
+          "value": 40,
+          "display_string": "Durability 40 / 65"
         }
       },
       {
@@ -1601,8 +1597,8 @@
           }
         },
         "durability": {
-          "value": 41,
-          "display_string": "Durability 41 / 45"
+          "value": 32,
+          "display_string": "Durability 32 / 45"
         }
       },
       {
@@ -1809,8 +1805,8 @@
           "item_modified_appearance_id": 94331
         },
         "durability": {
-          "value": 39,
-          "display_string": "Durability 39 / 45"
+          "value": 29,
+          "display_string": "Durability 29 / 45"
         }
       },
       {
@@ -2467,8 +2463,8 @@
           "item_modified_appearance_id": 159446
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 90"
+          "value": 59,
+          "display_string": "Durability 59 / 90"
         }
       },
       {
@@ -2631,8 +2627,8 @@
           "item_modified_appearance_id": 308649
         },
         "durability": {
-          "value": 79,
-          "display_string": "Durability 79 / 100"
+          "value": 54,
+          "display_string": "Durability 54 / 100"
         }
       },
       {
@@ -2751,8 +2747,8 @@
           }
         },
         "durability": {
-          "value": 215,
-          "display_string": "Durability 215 / 240"
+          "value": 214,
+          "display_string": "Durability 214 / 240"
         }
       },
       {
@@ -2945,11 +2941,11 @@
                     "name": "Booming Voice",
                     "id": 12321
                   },
-                  "description": "Increases the area of effect of your Shouts by 40% and reduces the Rage cost by of your Shouts and Howls by 20%.",
+                  "description": "Increases the area of effect of your Shouts by 50% and reduces the Rage cost by of your Shouts and Howls by 25%.",
                   "cast_time": "Passive",
                   "power_cost": null
                 },
-                "talent_rank": 4
+                "talent_rank": 5
               },
               {
                 "talent": {
@@ -2969,7 +2965,7 @@
               }
             ],
             "specialization_name": "Fury",
-            "spent_points": 9
+            "spent_points": 10
           },
           {
             "specialization": {
@@ -3371,7 +3367,7 @@
         },
         "tiers": [
           {
-            "skill_points": 248,
+            "skill_points": 252,
             "max_skill_points": 300,
             "tier": {
               "name": "Blacksmithing",
@@ -4080,6 +4076,13 @@
               },
               {
                 "key": {
+                  "href": "https://us.api.blizzard.com/data/wow/recipe/54783?namespace=static-1.60.1_70399-forever-us"
+                },
+                "name": "Officer's Waistguard",
+                "id": 54783
+              },
+              {
+                "key": {
                   "href": "https://us.api.blizzard.com/data/wow/recipe/54793?namespace=static-1.60.1_70399-forever-us"
                 },
                 "name": "Officer's Wristguards",
@@ -4545,11 +4548,11 @@
     "5976": "https://render.worldofwarcraft.com/forever-us/icons/56/135026.jpg",
     "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "9639": "https://render.worldofwarcraft.com/forever-us/icons/56/133486.jpg",
-    "10243": "https://render.worldofwarcraft.com/forever-us/icons/56/132499.jpg",
     "14300": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "19120": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
     "19159": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
     "250561": "https://render.worldofwarcraft.com/forever-us/icons/56/457761.jpg",
+    "250571": "https://render.worldofwarcraft.com/forever-us/icons/56/132509.jpg",
     "250581": "https://render.worldofwarcraft.com/forever-us/icons/56/236960.jpg",
     "270225": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
     "270334": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
@@ -4563,7 +4566,7 @@
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 4399,
+    "health": 4496,
     "power": 100,
     "power_type": {
       "key": {
@@ -4578,24 +4581,24 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 97,
-      "effective": 181
+      "base": 99,
+      "effective": 192
     },
     "agility": {
-      "base": 64,
-      "effective": 95
+      "base": 66,
+      "effective": 100
     },
     "intellect": {
       "base": 26,
       "effective": 26
     },
     "stamina": {
-      "base": 91,
-      "effective": 240
+      "base": 93,
+      "effective": 243
     },
     "melee_crit": {
       "rating_bonus": 0.5,
-      "value": 11.295,
+      "value": 11.41,
       "rating_normalized": 7
     },
     "melee_haste": {
@@ -4623,11 +4626,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 518,
-    "main_hand_damage_min": 179.19002,
-    "main_hand_damage_max": 238.59001,
+    "attack_power": 543,
+    "main_hand_damage_min": 184.49358,
+    "main_hand_damage_max": 243.89359,
     "main_hand_speed": 2.7,
-    "main_hand_dps": 77.36667,
+    "main_hand_dps": 79.33095,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -4643,11 +4646,11 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 150,
-      "effective": 4789
+      "effective": 4848
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 7.035,
+      "value": 7.19,
       "rating_normalized": 0
     },
     "parry": {
@@ -4662,7 +4665,7 @@
     },
     "ranged_crit": {
       "rating_bonus": 0.5,
-      "value": 5.6549997,
+      "value": 5.6099997,
       "rating_normalized": 7
     },
     "ranged_haste": {
@@ -4676,12 +4679,12 @@
       "rating_normalized": 0
     },
     "spirit": {
-      "base": 44,
-      "effective": 54
+      "base": 45,
+      "effective": 55
     },
     "defense": {
-      "base": 249,
-      "effective": 281
+      "base": 254,
+      "effective": 286
     },
     "fire_resistance": {
       "base": 0,
@@ -4704,9 +4707,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 246,
-    "ranged_damage_min": 82.65715,
-    "ranged_damage_max": 122.25715,
+    "ranged_attack_power": 257,
+    "ranged_damage_min": 84.38573,
+    "ranged_damage_max": 123.985725,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
