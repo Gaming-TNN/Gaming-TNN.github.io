@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T21:31:10.306Z",
+  "fetchedAt": "2026-12-31T21:45:53.566Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -47,8 +47,8 @@
       },
       "slug": "wipe-collar-criminals"
     },
-    "level": 51,
-    "experience": 48206,
+    "level": 52,
+    "experience": 18363,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798701596000,
+    "last_login_timestamp": 1798753484000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -343,8 +343,8 @@
           "item_modified_appearance_id": 310904
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -683,8 +683,8 @@
           "second_item_modified_appearance_id": 310905
         },
         "durability": {
-          "value": 43,
-          "display_string": "Durability 43 / 80"
+          "value": 80,
+          "display_string": "Durability 80 / 80"
         }
       },
       {
@@ -964,8 +964,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 75,
-          "display_string": "Durability 75 / 135"
+          "value": 135,
+          "display_string": "Durability 135 / 135"
         }
       },
       {
@@ -1102,8 +1102,8 @@
           "item_modified_appearance_id": 159951
         },
         "durability": {
-          "value": 42,
-          "display_string": "Durability 42 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1315,8 +1315,8 @@
           "display_string": "Krol'dok Battlegear (5/5)"
         },
         "durability": {
-          "value": 61,
-          "display_string": "Durability 61 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -1470,8 +1470,8 @@
           "item_modified_appearance_id": 297973
         },
         "durability": {
-          "value": 40,
-          "display_string": "Durability 40 / 65"
+          "value": 65,
+          "display_string": "Durability 65 / 65"
         }
       },
       {
@@ -1597,8 +1597,8 @@
           }
         },
         "durability": {
-          "value": 32,
-          "display_string": "Durability 32 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -1805,8 +1805,8 @@
           "item_modified_appearance_id": 94331
         },
         "durability": {
-          "value": 29,
-          "display_string": "Durability 29 / 45"
+          "value": 45,
+          "display_string": "Durability 45 / 45"
         }
       },
       {
@@ -2116,9 +2116,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/270225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/17774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270225
+          "id": 17774
         },
         "slot": {
           "type": "TRINKET_2",
@@ -2130,12 +2130,12 @@
           "type": "UNCOMMON",
           "name": "Uncommon"
         },
-        "name": "Jewel of the Guard Captain",
+        "name": "Mark of the Chosen",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/270225?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/17774?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 270225
+          "id": 17774
         },
         "item_class": {
           "key": {
@@ -2160,44 +2160,25 @@
           "name": "Binds when picked up"
         },
         "unique_equipped": "Unique-Equipped",
-        "stats": [
-          {
-            "type": {
-              "type": "CRIT_RATING",
-              "name": "Critical Strike"
-            },
-            "value": 7,
-            "is_equip_bonus": true,
-            "display": {
-              "display_string": "+7 Critical Strike",
-              "color": {
-                "r": 0,
-                "g": 255,
-                "b": 0,
-                "a": 1
-              }
-            }
-          }
-        ],
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/1287561?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/21969?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Stolen Power",
-              "id": 1287561
+              "name": "Mark of the Chosen",
+              "id": 21969
             },
-            "description": "Equip: Increases damage and healing done by magical spells and effects by up to 8. This effect is tripled in Forest and Grassland areas."
+            "description": "Equip: Has a 2% chance when struck in combat of increasing all stats by 21 for 1 min."
           }
         ],
         "sell_price": {
-          "value": 9911,
+          "value": 8164,
           "display_strings": {
             "header": "Sell Price:",
             "gold": "0",
-            "silver": "99",
-            "copper": "11"
+            "silver": "81",
+            "copper": "64"
           }
         },
         "is_subclass_hidden": true
@@ -2463,8 +2444,8 @@
           "item_modified_appearance_id": 159446
         },
         "durability": {
-          "value": 59,
-          "display_string": "Durability 59 / 90"
+          "value": 90,
+          "display_string": "Durability 90 / 90"
         }
       },
       {
@@ -2476,15 +2457,15 @@
         },
         "enchantments": [
           {
-            "display_string": "Enchanted: Mithril Spike (16-20)",
+            "display_string": "Enchanted: Thorium Spike (20-30)",
             "source_item": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/7967?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/item/12645?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Mithril Shield Spike",
-              "id": 7967
+              "name": "Thorium Shield Spike",
+              "id": 12645
             },
-            "enchantment_id": 463,
+            "enchantment_id": 1704,
             "enchantment_slot": {
               "id": 0,
               "type": "PERMANENT"
@@ -2627,8 +2608,8 @@
           "item_modified_appearance_id": 308649
         },
         "durability": {
-          "value": 54,
-          "display_string": "Durability 54 / 100"
+          "value": 100,
+          "display_string": "Durability 100 / 100"
         }
       },
       {
@@ -2747,8 +2728,8 @@
           }
         },
         "durability": {
-          "value": 214,
-          "display_string": "Durability 214 / 240"
+          "value": 240,
+          "display_string": "Durability 240 / 240"
         }
       },
       {
@@ -2962,10 +2943,26 @@
                   "power_cost": null
                 },
                 "talent_rank": 5
+              },
+              {
+                "talent": {
+                  "name": "Enrage",
+                  "id": 135462
+                },
+                "spell_tooltip": {
+                  "spell": {
+                    "name": "Enrage",
+                    "id": 12317
+                  },
+                  "description": "Gives you a 30% chance to deal 2% increased Physical damage after being the victim of any damaging attack, and a 100% chance to deal 5% increased Physical damage after being the victim of a Critical Strike. Lasts 12 sec.",
+                  "cast_time": "Passive",
+                  "power_cost": null
+                },
+                "talent_rank": 1
               }
             ],
             "specialization_name": "Fury",
-            "spent_points": 10
+            "spent_points": 11
           },
           {
             "specialization": {
@@ -3255,7 +3252,7 @@
         },
         "tiers": [
           {
-            "skill_points": 292,
+            "skill_points": 299,
             "max_skill_points": 300,
             "tier": {
               "name": "Mining",
@@ -4549,12 +4546,12 @@
     "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
     "9639": "https://render.worldofwarcraft.com/forever-us/icons/56/133486.jpg",
     "14300": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
+    "17774": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
     "19120": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
     "19159": "https://render.worldofwarcraft.com/forever-us/icons/56/134196.jpg",
     "250561": "https://render.worldofwarcraft.com/forever-us/icons/56/457761.jpg",
     "250571": "https://render.worldofwarcraft.com/forever-us/icons/56/132509.jpg",
     "250581": "https://render.worldofwarcraft.com/forever-us/icons/56/236960.jpg",
-    "270225": "https://render.worldofwarcraft.com/forever-us/icons/56/134891.jpg",
     "270334": "https://render.worldofwarcraft.com/forever-us/icons/56/135009.jpg",
     "274642": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
     "274643": "https://render.worldofwarcraft.com/forever-us/icons/56/135422.jpg",
@@ -4566,7 +4563,7 @@
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 4496,
+    "health": 4580,
     "power": 100,
     "power_type": {
       "key": {
@@ -4581,25 +4578,25 @@
       "rating_normalized": 0
     },
     "strength": {
-      "base": 99,
-      "effective": 192
+      "base": 101,
+      "effective": 194
     },
     "agility": {
-      "base": 66,
-      "effective": 100
+      "base": 67,
+      "effective": 101
     },
     "intellect": {
       "base": 26,
       "effective": 26
     },
     "stamina": {
-      "base": 93,
-      "effective": 243
+      "base": 95,
+      "effective": 245
     },
     "melee_crit": {
-      "rating_bonus": 0.5,
-      "value": 11.41,
-      "rating_normalized": 7
+      "rating_bonus": 0,
+      "value": 10.8588,
+      "rating_normalized": 0
     },
     "melee_haste": {
       "rating_bonus": 0,
@@ -4626,47 +4623,47 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 543,
-    "main_hand_damage_min": 184.49358,
-    "main_hand_damage_max": 243.89359,
+    "attack_power": 578,
+    "main_hand_damage_min": 191.91858,
+    "main_hand_damage_max": 251.31859,
     "main_hand_speed": 2.7,
-    "main_hand_dps": 79.33095,
+    "main_hand_dps": 82.080956,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
     "off_hand_dps": 0,
-    "spell_power": 8,
+    "spell_power": 0,
     "spell_penetration": 0,
     "spell_crit": {
-      "rating_bonus": 0.5,
-      "value": 0.5,
-      "rating_normalized": 7
+      "rating_bonus": 0,
+      "value": 0,
+      "rating_normalized": 0
     },
     "mana_regen": 0,
     "mana_regen_combat": 0,
     "armor": {
       "base": 150,
-      "effective": 4848
+      "effective": 4850
     },
     "dodge": {
       "rating_bonus": 0,
-      "value": 7.19,
+      "value": 7.0588,
       "rating_normalized": 0
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.1712465,
+      "value": 7.0512466,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.24,
+      "value": 11.12,
       "rating_normalized": 0
     },
     "ranged_crit": {
-      "rating_bonus": 0.5,
-      "value": 5.6099997,
-      "rating_normalized": 7
+      "rating_bonus": 0,
+      "value": 4.9788003,
+      "rating_normalized": 0
     },
     "ranged_haste": {
       "rating_bonus": 0,
@@ -4683,8 +4680,8 @@
       "effective": 55
     },
     "defense": {
-      "base": 254,
-      "effective": 286
+      "base": 256,
+      "effective": 288
     },
     "fire_resistance": {
       "base": 0,
@@ -4707,13 +4704,13 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 257,
-    "ranged_damage_min": 84.38573,
-    "ranged_damage_max": 123.985725,
+    "ranged_attack_power": 288,
+    "ranged_damage_min": 89.25715,
+    "ranged_damage_max": 128.85715,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
-    "spell_healing": 8,
+    "spell_healing": 0,
     "melee_hit": {
       "rating_bonus": 2.2,
       "value": 2.2,
