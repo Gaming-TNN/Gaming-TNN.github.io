@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T03:46:15.423Z",
+  "fetchedAt": "2026-12-31T04:01:04.376Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5728,7 +5728,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -5756,7 +5757,8 @@
                   "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
                   "spellId": 11160
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105771,
@@ -5784,7 +5786,8 @@
                   "description": "Adds a Chill effect to your Blizzard spell. This effect lowers the target's movement speed by 40% for 1.5 sec.",
                   "spellId": 11185
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135857.jpg"
             },
             {
               "id": 105767,
@@ -6331,8 +6334,7 @@
                   "description": "Increases the damage absorbed by your Power Word: Shield by 20%.",
                   "spellId": 14748
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135940.jpg"
+              ]
             },
             {
               "id": 105843,
@@ -8731,7 +8733,8 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
             },
             {
               "id": 105887,
@@ -8759,7 +8762,8 @@
                   "description": "Reduces the Mana cost of your Destruction spells by 10%.",
                   "spellId": 17778
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135831.jpg"
             },
             {
               "id": 105886,
@@ -8797,7 +8801,8 @@
                   "description": "Increases the initial damage of your Immolate spell by 50% and your Conflagrate spell has a 100% chance to Daze the target, reducing the target's movement speed by 50% for 5 sec.",
                   "spellId": 18119
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135805.jpg"
             },
             {
               "id": 105883,
@@ -11800,7 +11805,8 @@
                   "description": "Gives your Wing Clip ability a 20% chance to immobilize the target for 5 sec.",
                   "spellId": 19228
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132309.jpg"
             },
             {
               "id": 104991,
@@ -11823,7 +11829,8 @@
                   "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
                   "spellId": 19239
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg"
             },
             {
               "id": 104987,
@@ -11851,7 +11858,8 @@
                   "description": "Increases your hit chance by 3% and reduces the duration of movement impairing effects on you by 30%.",
                   "spellId": 19290
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132219.jpg"
             },
             {
               "id": 104986,
@@ -12271,8 +12279,7 @@
                   "description": "Reduces the cooldown of your Shock spells by 1.0 sec.",
                   "spellId": 16040
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135850.jpg"
+              ]
             },
             {
               "id": 104771,
@@ -12302,8 +12309,7 @@
                   "description": "Reduces the cast time of your Lightning Bolt and Chain Lightning spells by 0.50 sec.",
                   "spellId": 16578
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135990.jpg"
+              ]
             },
             {
               "id": 104770,
@@ -12331,8 +12337,7 @@
                   "description": "Increases the damage done by your Fire Totems and by your Flame Shock and Fire Nova spells by 15%, as well as increases the duration of your Flame Shock spell by 9 sec.",
                   "spellId": 16038
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135817.jpg"
+              ]
             },
             {
               "id": 104768,
