@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T09:15:59.129Z",
+  "fetchedAt": "2027-01-01T09:31:03.416Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4287,7 +4287,8 @@
                   "description": "Adds 2 Combo Points to your target. You must add to or use those combo points within 20 sec or the combo points are lost.",
                   "spellId": 14183
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136183.jpg"
             },
             {
               "id": 105752,
@@ -4317,7 +4318,8 @@
                   "description": "Causes your attacks to ignore 9% of your target's Armor and increases the damage dealt by your Rupture ability by 30%.",
                   "spellId": 14171
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135315.jpg"
             },
             {
               "id": 105753,
@@ -5644,8 +5646,7 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
+              ]
             },
             {
               "id": 105774,
@@ -5673,8 +5674,7 @@
                   "description": "Gives your Chill effects a 15% chance to Freeze the target for 5 sec.",
                   "spellId": 11071
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135842.jpg"
+              ]
             },
             {
               "id": 105775,
@@ -5697,8 +5697,7 @@
                   "description": "Reduces the cooldown of your Frost Nova spell by 4 sec.",
                   "spellId": 11165
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135840.jpg"
+              ]
             },
             {
               "id": 105776,
@@ -7237,7 +7236,8 @@
                   "description": "Increases the duration of your Shadow Word: Pain spell by 6 sec.",
                   "spellId": 15275
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136207.jpg"
             },
             {
               "id": 105829,
@@ -7260,7 +7260,8 @@
                   "description": "Increases the range of your offensive Shadow spells by 20%.",
                   "spellId": 17322
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136130.jpg"
             },
             {
               "id": 105828,
@@ -7285,7 +7286,8 @@
                   "description": "Reduces the cooldown of your Psychic Scream spell by 4 sec.",
                   "spellId": 15392
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136184.jpg"
             },
             {
               "id": 105826,
@@ -8612,8 +8614,7 @@
                   "description": "Increases the range of your Destruction spells by 20%.",
                   "spellId": 17917
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136133.jpg"
+              ]
             },
             {
               "id": 105889,
@@ -8651,8 +8652,7 @@
                   "description": "Your Shadow Bolt critical strikes increase Shadow damage taken by the target from your attacks by 20% for 12 sec.",
                   "spellId": 17793
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136197.jpg"
+              ]
             },
             {
               "id": 105888,
@@ -8690,8 +8690,7 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
+              ]
             },
             {
               "id": 105885,
@@ -10233,7 +10232,8 @@
                   "description": "Increases your Defense Skill by 20.",
                   "spellId": 12297
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
             },
             {
               "id": 105969,
@@ -10261,7 +10261,8 @@
                   "description": "Increases damage dealt by your Revenge ability by 60%.",
                   "spellId": 12797
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132353.jpg"
             },
             {
               "id": 105972,
@@ -11707,8 +11708,7 @@
                   "description": "When your traps are triggered, all affected targets are Entrapped, preventing them from moving for 5 sec.",
                   "spellId": 19184
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136100.jpg"
+              ]
             },
             {
               "id": 104993,
@@ -11731,8 +11731,7 @@
                   "description": "Increases the critical strike chance of all your melee abilities by 4%.",
                   "spellId": 19159
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 104992,
@@ -11770,8 +11769,7 @@
                   "description": "Increases your total Health by 10%.",
                   "spellId": 19255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 104990,
