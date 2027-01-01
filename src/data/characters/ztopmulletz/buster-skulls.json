@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:30:54.269Z",
+  "fetchedAt": "2027-01-01T02:45:52.549Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798766767000,
+    "last_login_timestamp": 1798771074000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -4623,11 +4623,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 578,
-    "main_hand_damage_min": 191.91858,
-    "main_hand_damage_max": 251.31859,
+    "attack_power": 550,
+    "main_hand_damage_min": 185.97859,
+    "main_hand_damage_max": 245.37859,
     "main_hand_speed": 2.7,
-    "main_hand_dps": 82.080956,
+    "main_hand_dps": 79.88096,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -4704,9 +4704,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 288,
-    "ranged_damage_min": 89.25715,
-    "ranged_damage_max": 128.85715,
+    "ranged_attack_power": 260,
+    "ranged_damage_min": 84.85715,
+    "ranged_damage_max": 124.457146,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
