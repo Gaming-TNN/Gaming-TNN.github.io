@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T16:31:22.127Z",
+  "fetchedAt": "2027-01-01T16:46:05.609Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4092,7 +4092,8 @@
                   "description": "Reduces the chance enemies have to detect you while in Stealth mode as if you were 3 levels higher.",
                   "spellId": 13958
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136129.jpg"
             },
             {
               "id": 105760,
@@ -4130,7 +4131,8 @@
                   "description": "Increases the damage dealt by your Backstab, Garrote, Ambush, and Mutilate abilities by 20%.",
                   "spellId": 14057
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132366.jpg"
             },
             {
               "id": 105745,
@@ -4153,7 +4155,8 @@
                   "description": "Reduces the Energy cost of your Cheap Shot and Garrote abilities by 20, and your Garrote ability no longer requires you to be behind your target.",
                   "spellId": 14082
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136220.jpg"
             },
             {
               "id": 105756,
@@ -6994,7 +6997,8 @@
                   "description": "Increases your spell healing by up to 25% of your total Spirit and your spell damage by up to 8% of your total Spirit.",
                   "spellId": 14901
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135977.jpg"
             },
             {
               "id": 105852,
@@ -7043,7 +7047,8 @@
                   "description": "Places a spell on the target that heals them for 395 the next time they take damage or receive non-periodic healing. When the heal occurs, Prayer of Mending jumps to a party or raid member within 20 yards. Jumps up to 5 times and lasts 30 sec after each jump. This spell can only be placed on one target at a time per caster.",
                   "spellId": 401859
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135944.jpg"
             }
           ]
         },
@@ -7091,7 +7096,8 @@
                   "description": "Improves your chance to hit with Shadow spells by 5%.",
                   "spellId": 15260
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136126.jpg"
             },
             {
               "id": 105832,
@@ -10039,7 +10045,8 @@
                   "description": "Reduces the cooldown of your Whirlwind ability by 2 sec and increases the damage it deals to the closest enemy by 30%.",
                   "spellId": 1310315
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132369.jpg"
             },
             {
               "id": 105928,
@@ -10067,7 +10074,8 @@
                   "description": "Increases your melee attack speed by 30% for your next 3 swings after dealing a melee critical strike.",
                   "spellId": 12319
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132152.jpg"
             },
             {
               "id": 105930,
@@ -10087,7 +10095,8 @@
                   "description": "Instantly attack the target causing damage equal to 45% of your Attack Power plus 30 and increasing your movement speed by 10% for 10 sec.",
                   "spellId": 23881
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
             }
           ]
         },
@@ -13099,7 +13108,8 @@
                   "description": "Increases your chance to hit with spells by 9% and when you deal damage with a melee attack, you have a 27% chance (based on weapon speed) to reduce the cast time and Mana cost of your next Lightning Bolt spell by 20% and to increase its damage by 15%. Stacks up to 5 times. Lasts 30 sec.",
                   "spellId": 408498
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/237584.jpg"
             },
             {
               "id": 104740,
@@ -13119,7 +13129,8 @@
                   "description": "Increases your attack speed by 30% for 25 sec.",
                   "spellId": 425336
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136012.jpg"
             }
           ]
         },
@@ -13167,7 +13178,8 @@
                   "description": "Reduces the casting time of your Healing Wave spell by 0.5 sec.",
                   "spellId": 16182
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136052.jpg"
             },
             {
               "id": 104729,
