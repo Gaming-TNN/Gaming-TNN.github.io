@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:16:01.474Z",
+  "fetchedAt": "2027-01-01T02:32:06.459Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3114,7 +3114,8 @@
                   "description": "Increases your critical strike chance with all attacks and Poisons by 5%.",
                   "spellId": 14138
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
             },
             {
               "id": 105721,
@@ -3142,7 +3143,8 @@
                   "description": "Gives your finishing moves a 60% chance to add a Combo Point to your target.",
                   "spellId": 14156
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132122.jpg"
             },
             {
               "id": 105717,
@@ -3165,7 +3167,8 @@
                   "description": "Reduces the Energy cost of your Expose Armor ability by 10, and refunds 2 Combo Points when cast with 5 Combo Points.",
                   "spellId": 14168
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132354.jpg"
             },
             {
               "id": 105739,
@@ -8938,7 +8941,8 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 234 to 234 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
             },
             {
               "id": 105878,
@@ -8963,7 +8967,8 @@
                   "description": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
                   "spellId": 18073
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
             },
             {
               "id": 105876,
