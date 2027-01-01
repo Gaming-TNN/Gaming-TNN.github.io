@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T07:47:15.778Z",
+  "fetchedAt": "2027-01-01T08:01:12.386Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -5578,7 +5578,8 @@
                   "description": "Reduces the casting time of your Frostbolt spell by 0.5 sec.",
                   "spellId": 11070
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135846.jpg"
             },
             {
               "id": 105778,
@@ -5606,7 +5607,8 @@
                   "description": "Improves your chance to hit with all spells by 6%.",
                   "spellId": 29438
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135989.jpg"
             },
             {
               "id": 105777,
@@ -5644,7 +5646,8 @@
                   "description": "Increases the critical strike damage bonus of your Frost spells by 100%.",
                   "spellId": 11207
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135855.jpg"
             },
             {
               "id": 105774,

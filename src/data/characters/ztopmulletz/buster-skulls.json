@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T07:46:10.929Z",
+  "fetchedAt": "2027-01-01T08:00:55.205Z",
   "memberSlug": "ztopmulletz",
   "region": "us",
   "namespace": "profile-forever-us",
@@ -48,7 +48,7 @@
       "slug": "wipe-collar-criminals"
     },
     "level": 52,
-    "experience": 23813,
+    "experience": 62123,
     "achievement_points": 0,
     "achievements": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/achievements?namespace=profile-forever-us"
@@ -65,7 +65,7 @@
     "media": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/character-media?namespace=profile-forever-us"
     },
-    "last_login_timestamp": 1798771074000,
+    "last_login_timestamp": 1798790236000,
     "specializations": {
       "href": "https://us.api.blizzard.com/profile/wow/character/buster-skulls/specializations?namespace=profile-forever-us"
     },
@@ -283,8 +283,7 @@
                 },
                 "name": "Krol'dok Warplate Chest",
                 "id": 275005
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -324,12 +323,11 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-              "required_count": 5,
-              "is_active": true
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (5/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "transmog": {
           "item": {
@@ -343,8 +341,8 @@
           "item_modified_appearance_id": 310904
         },
         "durability": {
-          "value": 80,
-          "display_string": "Durability 80 / 80"
+          "value": 79,
+          "display_string": "Durability 79 / 80"
         }
       },
       {
@@ -615,8 +613,7 @@
                 },
                 "name": "Krol'dok Warplate Chest",
                 "id": 275005
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -656,12 +653,11 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-              "required_count": 5,
-              "is_active": true
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (5/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "transmog": {
           "item": {
@@ -758,9 +754,9 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/275005?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10845?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275005
+          "id": 10845
         },
         "slot": {
           "type": "CHEST",
@@ -772,12 +768,12 @@
           "type": "RARE",
           "name": "Rare"
         },
-        "name": "Krol'dok Warplate Chest",
+        "name": "Warrior's Embrace",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/275005?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10845?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 275005
+          "id": 10845
         },
         "item_class": {
           "key": {
@@ -802,9 +798,9 @@
           "name": "Binds when picked up"
         },
         "armor": {
-          "value": 490,
+          "value": 567,
           "display": {
-            "display_string": "490 Armor",
+            "display_string": "567 Armor",
             "color": {
               "r": 255,
               "g": 255,
@@ -816,12 +812,12 @@
         "stats": [
           {
             "type": {
-              "type": "STRENGTH",
-              "name": "Strength"
+              "type": "AGILITY",
+              "name": "Agility"
             },
-            "value": 10,
+            "value": 6,
             "display": {
-              "display_string": "+10 Strength",
+              "display_string": "+6 Agility",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -835,9 +831,9 @@
               "type": "STAMINA",
               "name": "Stamina"
             },
-            "value": 10,
+            "value": 14,
             "display": {
-              "display_string": "+10 Stamina",
+              "display_string": "+14 Stamina",
               "color": {
                 "r": 255,
                 "g": 255,
@@ -851,10 +847,27 @@
               "type": "DEFENSE_SKILL_RATING",
               "name": "Defense"
             },
-            "value": 13,
+            "value": 8,
             "is_equip_bonus": true,
             "display": {
-              "display_string": "+13 Defense",
+              "display_string": "+8 Defense",
+              "color": {
+                "r": 0,
+                "g": 255,
+                "b": 0,
+                "a": 1
+              }
+            }
+          },
+          {
+            "type": {
+              "type": "DODGE_RATING",
+              "name": "Dodge"
+            },
+            "value": 18,
+            "is_equip_bonus": true,
+            "display": {
+              "display_string": "+18 Dodge",
               "color": {
                 "r": 0,
                 "g": 255,
@@ -865,107 +878,23 @@
           }
         ],
         "sell_price": {
-          "value": 15018,
+          "value": 25016,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "1",
+            "gold": "2",
             "silver": "50",
-            "copper": "18"
+            "copper": "16"
           }
         },
         "requirements": {
           "level": {
-            "value": 41,
-            "display_string": "Requires Level 41"
+            "value": 49,
+            "display_string": "Requires Level 49"
           }
         },
-        "set": {
-          "item_set": {
-            "key": {
-              "href": "https://us.api.blizzard.com/data/wow/item-set/2135?namespace=static-1.60.1_70399-forever-us"
-            },
-            "name": "Krol'dok Battlegear",
-            "id": 2135
-          },
-          "items": [
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/275006?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Krol'dok Warplate Helmet",
-                "id": 275006
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287014?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Krol'dok Warplate Pauldrons",
-                "id": 287014
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/275005?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Krol'dok Warplate Chest",
-                "id": 275005
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287013?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Krol'dok Warplate Legplates",
-                "id": 287013
-              },
-              "is_equipped": true
-            },
-            {
-              "item": {
-                "key": {
-                  "href": "https://us.api.blizzard.com/data/wow/item/287012?namespace=static-1.60.1_70399-forever-us"
-                },
-                "name": "Krol'dok Warplate Gauntlets",
-                "id": 287012
-              },
-              "is_equipped": true
-            }
-          ],
-          "effects": [
-            {
-              "display_string": "Set: +100 Armor.",
-              "required_count": 2,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Increased Defense +5.",
-              "required_count": 3,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Chance on block to heal for 14 to 23. Healing is doubled in Strongholds and Cities.",
-              "required_count": 4,
-              "is_active": true
-            },
-            {
-              "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-              "required_count": 5,
-              "is_active": true
-            }
-          ],
-          "display_string": "Krol'dok Battlegear (5/5)"
-        },
         "durability": {
-          "value": 135,
-          "display_string": "Durability 135 / 135"
+          "value": 132,
+          "display_string": "Durability 132 / 135"
         }
       },
       {
@@ -1102,8 +1031,8 @@
           "item_modified_appearance_id": 159951
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1266,8 +1195,7 @@
                 },
                 "name": "Krol'dok Warplate Chest",
                 "id": 275005
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -1307,16 +1235,15 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-              "required_count": 5,
-              "is_active": true
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (5/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "durability": {
-          "value": 100,
-          "display_string": "Durability 100 / 100"
+          "value": 98,
+          "display_string": "Durability 98 / 100"
         }
       },
       {
@@ -1597,8 +1524,8 @@
           }
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 43,
+          "display_string": "Durability 43 / 45"
         }
       },
       {
@@ -1745,8 +1672,7 @@
                 },
                 "name": "Krol'dok Warplate Chest",
                 "id": 275005
-              },
-              "is_equipped": true
+              }
             },
             {
               "item": {
@@ -1786,12 +1712,11 @@
               "is_active": true
             },
             {
-              "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-              "required_count": 5,
-              "is_active": true
+              "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+              "required_count": 5
             }
           ],
-          "display_string": "Krol'dok Battlegear (5/5)"
+          "display_string": "Krol'dok Battlegear (4/5)"
         },
         "transmog": {
           "item": {
@@ -1805,8 +1730,8 @@
           "item_modified_appearance_id": 94331
         },
         "durability": {
-          "value": 45,
-          "display_string": "Durability 45 / 45"
+          "value": 44,
+          "display_string": "Durability 44 / 45"
         }
       },
       {
@@ -2326,27 +2251,10 @@
       {
         "item": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item/9639?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item/10847?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9639
+          "id": 10847
         },
-        "enchantments": [
-          {
-            "display_string": "Enchanted: Recovery",
-            "source_item": {
-              "key": {
-                "href": "https://us.api.blizzard.com/data/wow/item/273628?namespace=static-1.60.1_70399-forever-us"
-              },
-              "name": "Enchant Weapon - Recovery",
-              "id": 273628
-            },
-            "enchantment_id": 8721,
-            "enchantment_slot": {
-              "id": 0,
-              "type": "PERMANENT"
-            }
-          }
-        ],
         "slot": {
           "type": "MAIN_HAND",
           "name": "Main Hand"
@@ -2354,15 +2262,15 @@
         "quantity": 1,
         "context": 1,
         "quality": {
-          "type": "RARE",
-          "name": "Rare"
+          "type": "EPIC",
+          "name": "Epic"
         },
-        "name": "The Hand of Antu'sul",
+        "name": "Dragon's Call",
         "media": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/media/item/9639?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/media/item/10847?namespace=static-1.60.1_70399-forever-us"
           },
-          "id": 9639
+          "id": 10847
         },
         "item_class": {
           "key": {
@@ -2373,14 +2281,14 @@
         },
         "item_subclass": {
           "key": {
-            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/4?namespace=static-1.60.1_70399-forever-us"
+            "href": "https://us.api.blizzard.com/data/wow/item-class/2/item-subclass/7?namespace=static-1.60.1_70399-forever-us"
           },
-          "name": "Mace",
-          "id": 4
+          "name": "Sword",
+          "id": 7
         },
         "inventory_type": {
-          "type": "WEAPONMAINHAND",
-          "name": "Main Hand"
+          "type": "WEAPON",
+          "name": "One-Hand"
         },
         "binding": {
           "type": "ON_ACQUIRE",
@@ -2388,48 +2296,48 @@
         },
         "weapon": {
           "damage": {
-            "min_value": 63,
-            "max_value": 117,
-            "display_string": "63 - 117 Damage",
+            "min_value": 72,
+            "max_value": 135,
+            "display_string": "72 - 135 Damage",
             "damage_class": {
               "type": "PHYSICAL",
               "name": "Physical"
             }
           },
           "attack_speed": {
-            "value": 2700,
-            "display_string": "Speed 2.70"
+            "value": 2500,
+            "display_string": "Speed 2.50"
           },
           "dps": {
-            "value": 33.333332,
-            "display_string": "(33.3 damage per second)"
+            "value": 41.4,
+            "display_string": "(41.4 damage per second)"
           }
         },
         "spells": [
           {
             "spell": {
               "key": {
-                "href": "https://us.api.blizzard.com/data/wow/spell/13532?namespace=static-1.60.1_70399-forever-us"
+                "href": "https://us.api.blizzard.com/data/wow/spell/13049?namespace=static-1.60.1_70399-forever-us"
               },
-              "name": "Thunder Clap",
-              "id": 13532
+              "name": "Dragon's Call",
+              "id": 13049
             },
-            "description": "Chance on hit: Blasts nearby enemies with thunder increasing the time between their attacks by 11% for 10 sec and doing 42 Nature damage to them.  Will affect up to 4 targets."
+            "description": "Chance on hit: Calls forth an Emerald Dragon Whelp to protect you in battle for a short period of time."
           }
         ],
         "sell_price": {
-          "value": 28042,
+          "value": 56751,
           "display_strings": {
             "header": "Sell Price:",
-            "gold": "2",
-            "silver": "80",
-            "copper": "42"
+            "gold": "5",
+            "silver": "67",
+            "copper": "51"
           }
         },
         "requirements": {
           "level": {
-            "value": 45,
-            "display_string": "Requires Level 45"
+            "value": 52,
+            "display_string": "Requires Level 52"
           }
         },
         "transmog": {
@@ -2444,8 +2352,8 @@
           "item_modified_appearance_id": 159446
         },
         "durability": {
-          "value": 90,
-          "display_string": "Durability 90 / 90"
+          "value": 103,
+          "display_string": "Durability 103 / 105"
         }
       },
       {
@@ -2834,8 +2742,7 @@
               },
               "name": "Krol'dok Warplate Chest",
               "id": 275005
-            },
-            "is_equipped": true
+            }
           },
           {
             "item": {
@@ -2875,12 +2782,11 @@
             "is_active": true
           },
           {
-            "display_string": "Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
-            "required_count": 5,
-            "is_active": true
+            "display_string": "(5) Set: Taking damage has a high chance to increase your Stamina by 1 for 30 sec, stacking up to 20 times.",
+            "required_count": 5
           }
         ],
-        "display_string": "Krol'dok Battlegear (5/5)"
+        "display_string": "Krol'dok Battlegear (4/5)"
       }
     ]
   },
@@ -4544,7 +4450,8 @@
   "itemIcons": {
     "5976": "https://render.worldofwarcraft.com/forever-us/icons/56/135026.jpg",
     "7726": "https://render.worldofwarcraft.com/forever-us/icons/56/134951.jpg",
-    "9639": "https://render.worldofwarcraft.com/forever-us/icons/56/133486.jpg",
+    "10845": "https://render.worldofwarcraft.com/forever-us/icons/56/132743.jpg",
+    "10847": "https://render.worldofwarcraft.com/forever-us/icons/56/135348.jpg",
     "14300": "https://render.worldofwarcraft.com/forever-us/icons/56/133754.jpg",
     "17774": "https://render.worldofwarcraft.com/forever-us/icons/56/133441.jpg",
     "19120": "https://render.worldofwarcraft.com/forever-us/icons/56/134420.jpg",
@@ -4556,14 +4463,13 @@
     "274642": "https://render.worldofwarcraft.com/forever-us/icons/56/133367.jpg",
     "274643": "https://render.worldofwarcraft.com/forever-us/icons/56/135422.jpg",
     "275000": "https://render.worldofwarcraft.com/forever-us/icons/56/133359.jpg",
-    "275005": "https://render.worldofwarcraft.com/forever-us/icons/56/132736.jpg",
     "275006": "https://render.worldofwarcraft.com/forever-us/icons/56/133122.jpg",
     "287012": "https://render.worldofwarcraft.com/forever-us/icons/56/132956.jpg",
     "287013": "https://render.worldofwarcraft.com/forever-us/icons/56/134584.jpg",
     "287014": "https://render.worldofwarcraft.com/forever-us/icons/56/135053.jpg"
   },
   "statistics": {
-    "health": 4580,
+    "health": 4640,
     "power": 100,
     "power_type": {
       "key": {
@@ -4579,11 +4485,11 @@
     },
     "strength": {
       "base": 101,
-      "effective": 194
+      "effective": 184
     },
     "agility": {
       "base": 67,
-      "effective": 101
+      "effective": 107
     },
     "intellect": {
       "base": 26,
@@ -4591,11 +4497,11 @@
     },
     "stamina": {
       "base": 95,
-      "effective": 245
+      "effective": 249
     },
     "melee_crit": {
       "rating_bonus": 0,
-      "value": 10.8588,
+      "value": 9.6116,
       "rating_normalized": 0
     },
     "melee_haste": {
@@ -4623,11 +4529,11 @@
       "value": 0,
       "rating_normalized": 0
     },
-    "attack_power": 550,
-    "main_hand_damage_min": 185.97859,
-    "main_hand_damage_max": 245.37859,
-    "main_hand_speed": 2.7,
-    "main_hand_dps": 79.88096,
+    "attack_power": 558,
+    "main_hand_damage_min": 188.80714,
+    "main_hand_damage_max": 258.10715,
+    "main_hand_speed": 2.5,
+    "main_hand_dps": 89.38286,
     "off_hand_damage_min": 0,
     "off_hand_damage_max": 0,
     "off_hand_speed": 2,
@@ -4643,26 +4549,26 @@
     "mana_regen_combat": 0,
     "armor": {
       "base": 150,
-      "effective": 4850
+      "effective": 4939
     },
     "dodge": {
-      "rating_bonus": 0,
-      "value": 7.0588,
-      "rating_normalized": 0
+      "rating_bonus": 1.5,
+      "value": 8.721994,
+      "rating_normalized": 18
     },
     "parry": {
       "rating_bonus": 1,
-      "value": 7.0512466,
+      "value": 6.9712467,
       "rating_normalized": 15
     },
     "block": {
       "rating_bonus": 0,
-      "value": 11.12,
+      "value": 11.04,
       "rating_normalized": 0
     },
     "ranged_crit": {
       "rating_bonus": 0,
-      "value": 4.9788003,
+      "value": 5.3716,
       "rating_normalized": 0
     },
     "ranged_haste": {
@@ -4680,8 +4586,8 @@
       "effective": 55
     },
     "defense": {
-      "base": 256,
-      "effective": 288
+      "base": 259,
+      "effective": 286
     },
     "fire_resistance": {
       "base": 0,
@@ -4704,9 +4610,9 @@
       "effective": 0
     },
     "movement_speed": 100,
-    "ranged_attack_power": 260,
-    "ranged_damage_min": 84.85715,
-    "ranged_damage_max": 124.457146,
+    "ranged_attack_power": 300,
+    "ranged_damage_min": 91.14286,
+    "ranged_damage_max": 130.74286,
     "expertise": 0,
     "off_hand_expertise": 0,
     "armor_penetration": 0,
