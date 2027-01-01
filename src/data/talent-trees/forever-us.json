@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T02:00:59.503Z",
+  "fetchedAt": "2027-01-01T02:16:01.474Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -3114,8 +3114,7 @@
                   "description": "Increases your critical strike chance with all attacks and Poisons by 5%.",
                   "spellId": 14138
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132277.jpg"
+              ]
             },
             {
               "id": 105721,
@@ -3143,8 +3142,7 @@
                   "description": "Gives your finishing moves a 60% chance to add a Combo Point to your target.",
                   "spellId": 14156
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132122.jpg"
+              ]
             },
             {
               "id": 105717,
@@ -3167,8 +3165,7 @@
                   "description": "Reduces the Energy cost of your Expose Armor ability by 10, and refunds 2 Combo Points when cast with 5 Combo Points.",
                   "spellId": 14168
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132354.jpg"
+              ]
             },
             {
               "id": 105739,
@@ -5728,7 +5725,8 @@
                   "description": "Increases the duration of your Chill effects by 33% and reduces the target's speed by an additional 10%.",
                   "spellId": 11175
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135864.jpg"
             },
             {
               "id": 105772,
@@ -5756,7 +5754,8 @@
                   "description": "Reduces the mana cost of your Frost spells by 15% and reduces the threat caused by your Frost spells by 30%.",
                   "spellId": 11160
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135860.jpg"
             },
             {
               "id": 105771,
@@ -8693,7 +8692,8 @@
                   "description": "Reduces the casting time of your Shadow Bolt, Immolate, and Incinerate spells by 0.5 sec and your Soul Fire spell by 2 sec.",
                   "spellId": 17788
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136146.jpg"
             },
             {
               "id": 105885,
@@ -8731,7 +8731,8 @@
                   "description": "Reduces all damage taken by 10%.",
                   "spellId": 1225220
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132221.jpg"
             },
             {
               "id": 105887,
@@ -8759,7 +8760,8 @@
                   "description": "Reduces the Mana cost of your Destruction spells by 10%.",
                   "spellId": 17778
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135831.jpg"
             },
             {
               "id": 105886,
@@ -8936,8 +8938,7 @@
                   "description": "Ignites a target that is already afflicted by your Immolate spell, dealing 234 to 234 Fire damage and consuming your Immolate effect.",
                   "spellId": 1293817
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135807.jpg"
+              ]
             },
             {
               "id": 105878,
@@ -8962,8 +8963,7 @@
                   "description": "Gives your Soul Fire spell a 26% chance to Stun the target for 3 sec, and your Rain of Fire and Hellfire spells a 26% chance over their duration to Stun targets they damage for 3 sec.",
                   "spellId": 18073
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135830.jpg"
+              ]
             },
             {
               "id": 105876,
@@ -11772,7 +11772,8 @@
                   "description": "Increases your total Health by 10%.",
                   "spellId": 19255
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
             },
             {
               "id": 104990,
@@ -11800,7 +11801,8 @@
                   "description": "Gives your Wing Clip ability a 20% chance to immobilize the target for 5 sec.",
                   "spellId": 19228
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132309.jpg"
             },
             {
               "id": 104991,
@@ -11823,7 +11825,8 @@
                   "description": "Increases the duration of Freezing and Frost trap effects by 30% and the damage of Immolation and Explosive trap effects by 30%.",
                   "spellId": 19239
                 }
-              ]
+              ],
+              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136106.jpg"
             },
             {
               "id": 104987,
