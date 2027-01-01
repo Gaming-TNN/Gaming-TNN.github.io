@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T06:01:12.613Z",
+  "fetchedAt": "2027-01-01T06:16:18.607Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4857,8 +4857,7 @@
                   "description": "Your Counterspell also Silences the target for 4 sec.",
                   "spellId": 11255
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135856.jpg"
+              ]
             },
             {
               "id": 105803,
@@ -4888,8 +4887,7 @@
                   "description": "Allows 50% of your Mana regeneration to continue while casting.",
                   "spellId": 18462
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136208.jpg"
+              ]
             },
             {
               "id": 113627,
@@ -4909,8 +4907,7 @@
                   "description": "Launches a projectile of pure Arcane energy at the enemy target, causing 451 to 494 Arcane damage. This spell gains additional Spell Damage equal to 5% of your maximum Mana.",
                   "spellId": 1326079
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/236222.jpg"
+              ]
             },
             {
               "id": 105801,
@@ -7851,8 +7848,7 @@
                   "description": "Increases the critical strike damage bonus of your Corruption, Bane of Agony, Bane of Doom, Drain Soul, Drain Life, Siphon Life, and Wrack spells by 100%.",
                   "spellId": 427712
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136227.jpg"
+              ]
             },
             {
               "id": 110876,
@@ -7890,8 +7886,7 @@
                   "description": "Increases the critical effect chance of your Shadow spells by 5%.",
                   "spellId": 1310949
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136158.jpg"
+              ]
             },
             {
               "id": 105914,
@@ -7914,8 +7909,7 @@
                   "description": "Gives your Corruption, Drain Soul, Drain Life, and Wrack spells a 4% chance to cause you to enter a Shadow Trance after damaging the opponent. The Shadow Trance reduces the casting time of your next Shadow Bolt spell by 100%.",
                   "spellId": 18094
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136223.jpg"
+              ]
             },
             {
               "id": 105913,
@@ -10861,8 +10855,7 @@
                   "description": "Increases the damage done by your pets and hawks by 15%.",
                   "spellId": 19616
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132091.jpg"
+              ]
             },
             {
               "id": 104968,
@@ -10885,8 +10878,7 @@
                   "description": "Gives your Mend Pet spell a 50% chance of cleansing 1 Curse, Disease, Magic, or Poison effect from your pet each time it heals and reduces the Mana cost by 20%.",
                   "spellId": 19572
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/132179.jpg"
+              ]
             },
             {
               "id": 104967,
@@ -10926,8 +10918,7 @@
                   "description": "Increases the critical strike chance of your pets and hawks by 10%.",
                   "spellId": 19598
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/134297.jpg"
+              ]
             },
             {
               "id": 104966,
