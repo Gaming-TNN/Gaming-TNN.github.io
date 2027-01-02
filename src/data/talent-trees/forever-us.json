@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T01:16:13.380Z",
+  "fetchedAt": "2027-01-02T01:30:59.356Z",
   "namespace": "static-forever-us",
   "locale": "en_US",
   "source": "https://us.api.blizzard.com/data/wow/talent-tree/index?namespace=static-forever-us",
@@ -4024,8 +4024,7 @@
                   "description": "Increases your Energy regeneration rate by 100% for 15 sec.",
                   "spellId": 13750
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136206.jpg"
+              ]
             }
           ]
         },
@@ -4063,8 +4062,7 @@
                   "description": "Gives you a 45% chance to add a Combo Point to your target after Dodging their attack or fully resisting one of their spells.",
                   "spellId": 13983
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 105761,
@@ -12825,8 +12823,7 @@
                   "description": "Increases the melee attack power bonus of your Rockbiter Weapon by 20%, your Windfury Weapon effect by 40% and increases the damage caused by your Flametongue Weapon and Frostbrand Weapon by 15%.",
                   "spellId": 16266
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/135814.jpg"
+              ]
             },
             {
               "id": 104749,
@@ -12844,8 +12841,7 @@
                   "description": "Reduces the mana cost of your Shock and Lightning Shield spells by 45%.",
                   "spellId": 1223030
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136027.jpg"
+              ]
             },
             {
               "id": 104748,
@@ -12873,8 +12869,7 @@
                   "description": "Increases your chance to dodge by an additional 6%.",
                   "spellId": 16254
                 }
-              ],
-              "icon": "https://render.worldofwarcraft.com/forever-us/icons/56/136056.jpg"
+              ]
             },
             {
               "id": 104746,
